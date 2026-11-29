@@ -1,8 +1,9 @@
 import React from "react";
 import { Stack } from "react-bootstrap";
+import { Combo as ComboProps } from "../data/hooks";
 import Loading from "../data/Loading";
 import Wip from "../Wip";
-import Combo, { ComboProps } from "./Combo";
+import Combo from "./Combo";
 
 export interface CombosProps {
   combos?: ComboProps[];
@@ -19,6 +20,6 @@ const Combos: React.FC<CombosProps> = ({ combos }: CombosProps) => {
       </Loading>
     </React.Fragment>
   );
-}
+};
 
 export default Combos;

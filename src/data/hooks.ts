@@ -79,7 +79,6 @@ export interface Combo {
 
   // secondary props (additional details)
 
-
   // meta props
   id: string;
 }
