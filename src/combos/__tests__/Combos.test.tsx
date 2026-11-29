@@ -7,10 +7,22 @@ describe("Combos", () => {
     {
       name: "combo 1",
       id: "1",
+      recipes: [
+        {
+          first: "1",
+          second: "2",
+        },
+      ],
     },
     {
       name: "combo 2",
       id: "2",
+      recipes: [
+        {
+          first: "foo",
+          second: "bar",
+        },
+      ],
     },
   ] satisfies CombosProps["combos"];
 
@@ -20,10 +32,12 @@ describe("Combos", () => {
     const combo1 = within(screen.getByRole("article", { name: "combo 1" }));
     expect(combo1.getByText("combo 1")).toBeInTheDocument();
     expect(combo1.getByText("id: 1")).toBeInTheDocument();
+    expect(combo1.getByText("1 + 2")).toBeInTheDocument();
 
     const combo2 = within(screen.getByRole("article", { name: "combo 2" }));
     expect(combo2.getByText("combo 2")).toBeInTheDocument();
     expect(combo2.getByText("id: 2")).toBeInTheDocument();
+    expect(combo2.getByText("foo + bar")).toBeInTheDocument();
   });
 
   test("renders as expected given no combos", () => {

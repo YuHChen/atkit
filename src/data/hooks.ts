@@ -28,10 +28,10 @@ export interface Card {
   id: string;
 }
 
-const transformCardDataToCards = (result: ApiResult): Card[] => {
-  console.debug(`result: ${JSON.stringify(result)}`);
+export type CardsIndex = Map<Card["id"], Card>;
 
-  const transformed: Card[] = [];
+const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
+  const transformed: CardsIndex = new Map();
 
   handleJson(result ?? {}, {
     object: (obj) =>
@@ -39,32 +39,33 @@ const transformCardDataToCards = (result: ApiResult): Card[] => {
         array: (cardData) =>
           cardData.forEach((cardDatum) =>
             handleJson(cardDatum, {
-              object: (card) =>
-                transformed.push({
+              object: (card) => {
+                const id = toString(card.id);
+
+                transformed.set(id, {
                   name: toString(card.name),
                   type: toCardType(new String(card.card_type).toString()),
-                  id: toString(card.id),
-                } satisfies Card),
+                  id,
+                } satisfies Card);
+              },
             }),
           ),
       }),
   });
 
-  console.debug(`transformed: ${JSON.stringify(transformed)}`);
-
   return transformed;
 };
 
-const useCardsData = (
+const useCardsIndex = (
   animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
-): Card[] | undefined => {
-  const [data, setData] = useState<Card[] | undefined>(undefined);
+): CardsIndex | undefined => {
+  const [data, setData] = useState<CardsIndex | undefined>(undefined);
 
   useEffect(() => {
     if (!data) {
       animationThrowdownApi
         .fetchCardsData()
-        .then(transformCardDataToCards)
+        .then(transformCardsResultsToCardsIndex)
         .then(setData)
         .catch(console.log);
     }
@@ -73,23 +74,97 @@ const useCardsData = (
   return data;
 };
 
+const useCardsData = (
+  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+): Card[] | undefined => {
+  const index = useCardsIndex(animationThrowdownApi);
+
+  return index ? [...index.values()] : undefined;
+};
+
 export interface Combo {
   // primary props (combo face)
   name: string;
 
   // secondary props (additional details)
+  recipes: Recipe[];
 
   // meta props
   id: string;
 }
 
+export interface Recipe {
+  first: Card["id"];
+  second: Card["id"];
+}
+
+export type CombosIndex = Map<Combo["id"], Combo>;
+
+const transformCombosResultToCombosIndex =
+  (cardsIndex: CardsIndex) =>
+  (result: ApiResult): CombosIndex => {
+    console.debug(`cardsIndex: ${JSON.stringify(cardsIndex.values())}`);
+    console.debug(`result: ${JSON.stringify(result)}`);
+
+    const transformed: CombosIndex = new Map();
+
+    handleJson(result ?? {}, {
+      object: (obj) => {
+        for (const [recipe, combo] of Object.entries(obj)) {
+          handleJson(combo, {
+            primative: (rawId) => {
+              const id = toString(rawId).replace("|", "");
+
+              const combo = transformed.getOrInsertComputed(id, (key) => ({
+                name: cardsIndex.get(key)?.name ?? "unknown",
+                recipes: [],
+                id: key,
+              }));
+
+              const [first, second] = recipe.split("~");
+              combo.recipes.push({
+                first,
+                second,
+              });
+
+              transformed.set(id, combo);
+            },
+          });
+        }
+      },
+    });
+
+    console.debug(`transformed: ${JSON.stringify(transformed.values())}`);
+
+    return transformed;
+  };
+
+const useCombosIndex = (
+  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+): CombosIndex | undefined => {
+  const cardsIndex = useCardsIndex(animationThrowdownApi);
+
+  const [data, setData] = useState<CombosIndex | undefined>(undefined);
+
+  useEffect(() => {
+    if (!data && cardsIndex) {
+      animationThrowdownApi
+        .fetchCombosData()
+        .then(transformCombosResultToCombosIndex(cardsIndex))
+        .then(setData)
+        .catch(console.log);
+    }
+  }, [animationThrowdownApi, cardsIndex, data]);
+
+  return data;
+};
+
 const useCombosData = (
-  _animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
 ): Combo[] | undefined => {
-  return [
-    { name: "combo 1", id: "1" },
-    { name: "combo 2", id: "2" },
-  ];
+  const index = useCombosIndex(animationThrowdownApi);
+
+  return index ? [...index.values()] : undefined;
 };
 
 export interface Hooks {

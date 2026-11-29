@@ -4,7 +4,11 @@ import { Combo as ComboProps } from "../data/hooks";
 
 export type ComboRenderProps = ComboProps;
 
-const Combo: React.FC<ComboRenderProps> = ({ name, id }: ComboRenderProps) => (
+const Combo: React.FC<ComboRenderProps> = ({
+  name,
+  recipes,
+  id,
+}: ComboRenderProps) => (
   <Card border="secondary" as="article" aria-label={name}>
     <Card.Header>{name}</Card.Header>
     <ListGroup variant="flush">
@@ -15,7 +19,17 @@ const Combo: React.FC<ComboRenderProps> = ({ name, id }: ComboRenderProps) => (
           <li>id: {id}</li>
         </ul>
       </ListGroupItem>
-      <ListGroupItem>Recipes</ListGroupItem>
+      <ListGroupItem>
+        Recipes
+        <ul className="mb-0">
+          {recipes &&
+            recipes.map((recipe, idx) => (
+              <li key={`recipe-${id}-${idx}`}>
+                {recipe.first} + {recipe.second}
+              </li>
+            ))}
+        </ul>
+      </ListGroupItem>
     </ListGroup>
   </Card>
 );

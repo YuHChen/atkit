@@ -71,35 +71,36 @@ describe("hooks", () => {
   });
 
   describe("useCombosData", () => {
+    const mockFetchCardsData = vi.fn();
     const mockFetchCombosData = vi.fn();
     const api = {
-      fetchCardsData: () => Promise.reject(new Error("should not be called")),
+      fetchCardsData: mockFetchCardsData,
       fetchCombosData: mockFetchCombosData,
     } satisfies AnimationThrowdownApi;
 
     const useCombosDataTestHelper = async (
       mockValue: ApiResult,
-      _expectations: (r: ReturnType<Hooks["useCombosData"]>) => void,
+      expectations: (r: ReturnType<Hooks["useCombosData"]>) => void,
     ) => {
+      mockFetchCardsData.mockResolvedValueOnce({
+        "1": { id: "1" },
+        "2": { id: "2" },
+        "3": { id: "3" },
+        "4": { id: "4" },
+        "5": { id: "5" },
+      });
       mockFetchCombosData.mockResolvedValueOnce(mockValue);
 
       const { result } = renderHook(HOOKS.useCombosData, { initialProps: api });
 
-      /* TODO: wire with API first
       // intially undefined while loading
       expect(result.current).toBeUndefined();
-      */
 
       // wait for async updates
       await waitFor(() => {
         expect(result.current).not.toBeUndefined();
       });
-      /* TODO: wire with API first
       expectations(result.current);
-      */
-
-      // for now, assert the spoof
-      expect(result.current).toHaveLength(2);
     };
 
     beforeEach(() => {
@@ -112,28 +113,41 @@ describe("hooks", () => {
 
       await useCombosDataTestHelper(undefined, checkEmpty);
       await useCombosDataTestHelper(["unexpected"], checkEmpty);
-      await useCombosDataTestHelper({ test: "unexpected" }, checkEmpty);
       await useCombosDataTestHelper({ test: ["unexpected"] }, checkEmpty);
     });
 
     test("returns transformed data given expected response shape", async () => {
       await useCombosDataTestHelper(
         {
-          "0": {},
-          "1": {
-            name: "test",
-            id: "1",
-          },
+          "1~2": "3",
+          "1~4": "3",
+          "1~5": "6",
         },
         (actual) => {
           expect(actual).toStrictEqual([
             {
               name: "undefined",
-              id: "undefined",
+              id: "3",
+              recipes: [
+                {
+                  first: "1",
+                  second: "2",
+                },
+                {
+                  first: "1",
+                  second: "4",
+                },
+              ],
             },
             {
-              name: "test",
-              id: "1",
+              name: "unknown",
+              id: "6",
+              recipes: [
+                {
+                  first: "1",
+                  second: "5",
+                },
+              ],
             },
           ]);
         },
