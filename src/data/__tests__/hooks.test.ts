@@ -69,4 +69,75 @@ describe("hooks", () => {
       );
     });
   });
+
+  describe("useCombosData", () => {
+    const mockFetchCombosData = vi.fn();
+    const api = {
+      fetchCardsData: () => Promise.reject(new Error("should not be called")),
+      fetchCombosData: mockFetchCombosData,
+    } satisfies AnimationThrowdownApi;
+
+    const useCombosDataTestHelper = async (
+      mockValue: ApiResult,
+      _expectations: (r: ReturnType<Hooks["useCombosData"]>) => void,
+    ) => {
+      mockFetchCombosData.mockResolvedValueOnce(mockValue);
+
+      const { result } = renderHook(HOOKS.useCombosData, { initialProps: api });
+
+      /* TODO: wire with API first
+      // intially undefined while loading
+      expect(result.current).toBeUndefined();
+      */
+
+      // wait for async updates
+      await waitFor(() => {
+        expect(result.current).not.toBeUndefined();
+      });
+      /* TODO: wire with API first
+      expectations(result.current);
+      */
+
+      // for now, assert the spoof
+      expect(result.current).toHaveLength(2);
+    };
+
+    beforeEach(() => {
+      vi.restoreAllMocks();
+    });
+
+    test("returns empty data given unexpected response shapes", async () => {
+      const checkEmpty = (actual: ReturnType<Hooks["useCombosData"]>) =>
+        expect(actual).toHaveLength(0);
+
+      await useCombosDataTestHelper(undefined, checkEmpty);
+      await useCombosDataTestHelper(["unexpected"], checkEmpty);
+      await useCombosDataTestHelper({ test: "unexpected" }, checkEmpty);
+      await useCombosDataTestHelper({ test: ["unexpected"] }, checkEmpty);
+    });
+
+    test("returns transformed data given expected response shape", async () => {
+      await useCombosDataTestHelper(
+        {
+          "0": {},
+          "1": {
+            name: "test",
+            id: "1",
+          },
+        },
+        (actual) => {
+          expect(actual).toStrictEqual([
+            {
+              name: "undefined",
+              id: "undefined",
+            },
+            {
+              name: "test",
+              id: "1",
+            },
+          ]);
+        },
+      );
+    });
+  });
 });

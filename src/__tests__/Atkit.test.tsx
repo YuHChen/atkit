@@ -5,6 +5,7 @@ import { Hooks } from "../data/hooks";
 describe("Atkit", () => {
   const hooks = {
     useCardsData: () => [],
+    useCombosData: () => [],
   } satisfies Hooks;
 
   test("renders as expected in production", () => {

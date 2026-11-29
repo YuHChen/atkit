@@ -1,10 +1,39 @@
-import { render } from "@testing-library/react";
-import Combos from "../Combos";
+import "@testing-library/jest-dom/vitest";
+import { render, screen, within } from "@testing-library/react";
+import Combos, { CombosProps } from "../Combos";
 
 describe("Combos", () => {
-  test("renders as expected", () => {
-    const { container } = render(<Combos />);
+  const combos = [
+    {
+      name: "combo 1",
+      id: "1",
+    },
+    {
+      name: "combo 2",
+      id: "2",
+    },
+  ] satisfies CombosProps["combos"];
 
-    expect(container.firstChild).toMatchSnapshot();
+  test("renders as expected given combos", () => {
+    render(<Combos combos={combos} />);
+
+    const combo1 = within(screen.getByRole("article", { name: "combo 1" }));
+    expect(combo1.getByText("combo 1")).toBeInTheDocument();
+    expect(combo1.getByText("id: 1")).toBeInTheDocument();
+
+    const combo2 = within(screen.getByRole("article", { name: "combo 2" }));
+    expect(combo2.getByText("combo 2")).toBeInTheDocument();
+    expect(combo2.getByText("id: 2")).toBeInTheDocument();
+  });
+
+  test("renders as expected given no combos", () => {
+    render(<Combos />);
+
+    const alerts = screen.getAllByRole("alert");
+    expect(alerts).toHaveLength(2);
+    expect(alerts[1]).toBeInTheDocument();
+    expect(alerts[1]).toHaveTextContent(/loading/i);
+
+    expect(screen.queryByText("id:")).not.toBeInTheDocument();
   });
 });
