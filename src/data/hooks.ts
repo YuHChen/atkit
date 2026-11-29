@@ -73,10 +73,32 @@ const useCardsData = (
   return data;
 };
 
+export interface Combo {
+  // primary props (combo face)
+  name: string;
+
+  // secondary props (additional details)
+
+
+  // meta props
+  id: string;
+}
+
+const useCombosData = (
+  _animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+): Combo[] | undefined => {
+  return [
+    { name: "combo 1", id: "1" },
+    { name: "combo 2", id: "2" },
+  ];
+};
+
 export interface Hooks {
   useCardsData: typeof useCardsData;
+  useCombosData: typeof useCombosData;
 }
 
 export const HOOKS: Hooks = {
   useCardsData,
+  useCombosData,
 };

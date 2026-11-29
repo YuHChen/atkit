@@ -78,7 +78,7 @@ const Atkit = (props: AtkitProps) => (
             path="/cards"
             element={<Cards cards={props.hooks.useCardsData()} />}
           />
-          <Route path="/combos" element={<Combos />} />
+          <Route path="/combos" element={<Combos combos={props.hooks.useCombosData()} />} />
           <Route path="/combomap" element={<ComboMap />} />
           {props.isDevo && (
             <Route path="/dumper/cards" element={<CardsDataDumper />} />
