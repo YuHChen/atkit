@@ -48,21 +48,105 @@ describe("hooks", () => {
           "0": {},
           "1": {
             name: "test",
+            rarity: "1",
+
             card_type: "character",
+            type: "1",
+
             id: "1",
+            set: "1",
+          },
+          "2": {
+            name: "test 2",
+            rarity: "1",
+
+            card_type: "character",
+            type: "1",
+
+            id: "2",
+            set: "9999",
+
+            character: "fg_test",
+
+            combo_card_id: "combo 1",
+
+            commander: "0",
+            defense_card_id: "defense 1",
+
+            linked_card_id: "link 1",
+            hidden: "1",
           },
         },
         (actual) => {
           expect(actual).toStrictEqual([
             {
               name: "undefined",
+              rarity: "unknown",
+
               type: "unknown",
+              show: "unknown",
+
               id: "undefined",
+              set: {
+                id: "undefined",
+                desc: undefined,
+              },
+
+              character: undefined,
+
+              comboId: undefined,
+
+              commander: undefined,
+              defenseId: undefined,
+
+              linkedId: undefined,
+              hidden: undefined,
             },
             {
               name: "test",
+              rarity: "common",
+
               type: "character",
+              show: "family guy",
+
               id: "1",
+              set: {
+                id: "1",
+                desc: "characters and objects",
+              },
+
+              character: undefined,
+
+              comboId: undefined,
+
+              commander: undefined,
+              defenseId: undefined,
+
+              linkedId: undefined,
+              hidden: undefined,
+            },
+            {
+              name: "test 2",
+              rarity: "common",
+
+              type: "hidden",
+              show: "family guy",
+
+              id: "2",
+              set: {
+                id: "9999",
+                desc: "hidden",
+              },
+
+              character: "fg_test",
+
+              comboId: "combo 1",
+
+              commander: "0",
+              defenseId: "defense 1",
+
+              linkedId: "link 1",
+              hidden: "1",
             },
           ]);
         },

@@ -6,26 +6,113 @@ import { Json } from "./types";
 
 const toString = (json: Json): string => new String(json).toString();
 
-const CARD_TYPE_MAPPING: Record<string, CardType> = { final_form: "power" };
-const CARD_TYPES = ["character", "object", "power", "unknown"] as const;
-type CardType = (typeof CARD_TYPES)[number];
-const toCardType = (input: string): CardType => {
-  return (
-    CARD_TYPES.find((cardType): cardType is CardType => cardType === input) ??
-    CARD_TYPE_MAPPING[input] ??
-    "unknown"
-  );
+const RARITY_MAPPING = {
+  "1": "common",
+  "2": "rare",
+  "3": "epic",
+  "4": "legendary",
+  "5": "mythic",
+} as const;
+type RarityKey = keyof typeof RARITY_MAPPING;
+type Rarity = (typeof RARITY_MAPPING)[RarityKey] | "unknown";
+const isRarityKey = (key: string): key is RarityKey => key in RARITY_MAPPING;
+const toRarity = (input: string): Rarity =>
+  isRarityKey(input) ? RARITY_MAPPING[input] : "unknown";
+
+const CARD_TYPE_MAPPING = {
+  character: "character",
+  object: "object",
+  final_form: "power",
+
+  // set based overloads
+  combos: "combo",
+  heroes: "hero",
+  "defense cards": "defense",
+  "giggity watts": "giggitywatts",
+  hidden: "hidden",
+} as const;
+type CardTypeKey = keyof typeof CARD_TYPE_MAPPING;
+type CardType = (typeof CARD_TYPE_MAPPING)[CardTypeKey] | "unknown";
+const isCardTypeKey = (key: string): key is CardTypeKey =>
+  key in CARD_TYPE_MAPPING;
+const toCardType = (input: string, set: CardSet): CardType => {
+  if (isCardTypeKey(set.desc)) {
+    return CARD_TYPE_MAPPING[set.desc];
+  } else if (isCardTypeKey(input)) {
+    return CARD_TYPE_MAPPING[input];
+  } else {
+    return "unknown";
+  }
 };
 
+const SHOW_MAPPING = {
+  "1": "family guy",
+  "2": "american dad",
+  "3": "bob's burgers",
+  "4": "king of the hill",
+  "5": "futurama",
+  "6": "animation throwdown",
+  "7": "archer",
+} as const;
+type ShowKey = keyof typeof SHOW_MAPPING;
+type Show = (typeof SHOW_MAPPING)[ShowKey] | "unknown";
+const isShowKey = (key: string): key is ShowKey => key in SHOW_MAPPING;
+const toShow = (input: string): Show =>
+  isShowKey(input) ? SHOW_MAPPING[input] : "unknown";
+
+export interface CardSet {
+  id: string;
+  desc: string;
+}
+const SET_DESCS: Record<string, string> = {
+  "1": "characters and objects",
+  "2": "characters and objects",
+  "3": "characters and objects",
+
+  "1001": "combos",
+  "1002": "combos",
+
+  "3001": "power cards",
+  "3002": "power cards",
+  "3004": "power cards",
+
+  "5000": "heroes",
+  "6000": "defense cards",
+
+  "7000": "non-premium mythic characters",
+  "7001": "premium mythic characters",
+  "7002": "mythic objects",
+  "7003": "mythic objects",
+
+  "9000": "giggity watts",
+  "9999": "hidden",
+};
+const toCardSet = (input: string): CardSet => ({
+  id: input,
+  desc: SET_DESCS[input],
+});
+
 export interface Card {
-  // primary props (card face)
   name: string;
+  rarity: Rarity;
 
   // secondary props (additional details)
   type: CardType;
+  show: Show;
 
   // meta props
   id: string;
+  set: CardSet;
+
+  character?: string;
+
+  comboId?: string;
+
+  commander?: string;
+  defenseId?: string;
+
+  linkedId?: string;
+  hidden?: string;
 }
 
 export type CardsIndex = Map<Card["id"], Card>;
@@ -41,11 +128,40 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
             handleJson(cardDatum, {
               object: (card) => {
                 const id = toString(card.id);
+                const set = toCardSet(new String(card.set).toString());
 
                 transformed.set(id, {
+                  // primary props (card face)
                   name: toString(card.name),
-                  type: toCardType(new String(card.card_type).toString()),
+                  rarity: toRarity(new String(card.rarity).toString()),
+
+                  // secondary props (additional details)
+                  type: toCardType(new String(card.card_type).toString(), set),
+                  show: toShow(new String(card.type).toString()),
+
+                  // meta props
                   id,
+                  set,
+
+                  character: card.character
+                    ? toString(card.character)
+                    : undefined,
+
+                  comboId: card.combo_card_id
+                    ? toString(card.combo_card_id)
+                    : undefined,
+
+                  commander: card.commander
+                    ? toString(card.commander)
+                    : undefined,
+                  defenseId: card.defense_card_id
+                    ? toString(card.defense_card_id)
+                    : undefined,
+
+                  linkedId: card.linked_card_id
+                    ? toString(card.linked_card_id)
+                    : undefined,
+                  hidden: card.hidden ? toString(card.hidden) : undefined,
                 } satisfies Card);
               },
             }),
@@ -82,6 +198,11 @@ const useCardsData = (
   return index ? [...index.values()] : undefined;
 };
 
+export interface Recipe {
+  first: Card["id"];
+  second: Card["id"];
+}
+
 export interface Combo {
   // primary props (combo face)
   name: string;
@@ -93,19 +214,11 @@ export interface Combo {
   id: string;
 }
 
-export interface Recipe {
-  first: Card["id"];
-  second: Card["id"];
-}
-
 export type CombosIndex = Map<Combo["id"], Combo>;
 
 const transformCombosResultToCombosIndex =
   (cardsIndex: CardsIndex) =>
   (result: ApiResult): CombosIndex => {
-    console.debug(`cardsIndex: ${JSON.stringify(cardsIndex.values())}`);
-    console.debug(`result: ${JSON.stringify(result)}`);
-
     const transformed: CombosIndex = new Map();
 
     handleJson(result ?? {}, {
@@ -133,8 +246,6 @@ const transformCombosResultToCombosIndex =
         }
       },
     });
-
-    console.debug(`transformed: ${JSON.stringify(transformed.values())}`);
 
     return transformed;
   };

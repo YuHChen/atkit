@@ -1,0 +1,50 @@
+# API Reverse Engineering
+
+- card type
+  - characters have `character` association for melee/clash boosts
+  - combos are represnted as object cards
+  - power cards have `combo_card_id` association
+- (internal) type
+  - maps to "show" concept, but there are some mistakes/inconsistencies for certain sets
+  - 1 -> family guy
+  - 2 -> american dad
+  - 3 -> bob's burgers
+  - 4 -> koth
+  - 5 -> futurama
+  - 6 -> animation throwdown/default
+  - 7 -> archer
+- rarity
+  - 1 -> common
+  - 2 -> rare
+  - 3 -> epic
+  - 4 -> legendary
+  - 5 -> mythic
+  - combo rarity = ceiling(avg(rarity1,rarity2)) ?
+- set
+  - 5000 -> heroes
+    - playable heroes are represented as object cards with `commander = 1` and `defense_card_id` for defense matches
+    - npc heroes are objects with `commander = 1` but no link to defense cards
+    - but there are a lot of potential internal type mistakes for npc heroes. some examples, but not exhaustive:
+      - drunk peter: object, internalType=5, set=5000, commander=1, 7017
+      - gamer fry: object, internalType=3, set=5000, commander=1, 5520
+  - 1 -> characters and objects
+  - 9999 -> cards with `hidden = 1`
+    - internal type seems all over the place
+  - 3 -> characters and objects
+  - 2 -> characters and objects
+  - 6000 -> defense cards; represented as object cards
+  - 1001 -> combos
+  - 1002 -> combos
+  - 9000 -> giggity watts; only internal type 6
+  - 3001 -> power cards
+  - 3002 -> power cards
+  - 3004 -> power cards
+  - 7000 -> non-premium mythic character
+  - 7001 -> premium mythic character
+  - 7002 -> mythic object
+  - 7003 -> mythic object
+    - mole hunt suspect: object, internalType=6, set=7003, 2000001
+- linked card
+  - some related cards are linked
+  - there may be more than one linked card
+  - usually a progression in rarity. same card that has multiple rarity versions (ex: rare -> legendary -> mythic)
