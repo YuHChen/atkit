@@ -59,6 +59,12 @@ describe("hooks", () => {
           "2": {
             name: "test 2",
             rarity: "1",
+            trait: "animal",
+
+            attack: "12",
+            health: "34",
+
+            skill: "armored",
 
             card_type: "character",
             type: "1",
@@ -76,12 +82,72 @@ describe("hooks", () => {
             linked_card_id: "link 1",
             hidden: "1",
           },
+          "3": {
+            name: "test 3",
+            rarity: "2",
+            trait: ["animal", "vehicle"],
+
+            attack: "99",
+            health: "999",
+
+            skill: [
+              {
+                id: "armored",
+                x: "10",
+              },
+              {
+                id: "barrier",
+                x: "5",
+              },
+            ],
+
+            card_type: "combo",
+            type: "1",
+
+            id: "3",
+            set: "1001",
+          },
+          "4": {
+            name: "test 4",
+            rarity: "2",
+            trait: ["animal", "xyz"],
+
+            attack: "56",
+            health: "78",
+
+            skill: [
+              {
+                id: "abc",
+                x: "99",
+                s: "berserk",
+                y: "animal",
+              },
+              {
+                id: "def",
+                x: "999",
+                s: "counter",
+                y: "1",
+              },
+            ],
+
+            card_type: "character",
+            type: "1",
+
+            id: "4",
+            set: "1",
+          },
         },
         (actual) => {
           expect(actual).toStrictEqual([
             {
               name: "undefined",
               rarity: "unknown",
+              traits: undefined,
+
+              attack: undefined,
+              health: undefined,
+
+              skills: undefined,
 
               type: "unknown",
               show: "unknown",
@@ -105,6 +171,12 @@ describe("hooks", () => {
             {
               name: "test",
               rarity: "common",
+              traits: undefined,
+
+              attack: undefined,
+              health: undefined,
+
+              skills: undefined,
 
               type: "character",
               show: "family guy",
@@ -128,6 +200,17 @@ describe("hooks", () => {
             {
               name: "test 2",
               rarity: "common",
+              traits: ["animal"],
+
+              attack: "12",
+              health: "34",
+
+              skills: [
+                {
+                  name: "sturdy",
+                  value: "unknown",
+                },
+              ],
 
               type: "hidden",
               show: "family guy",
@@ -147,6 +230,90 @@ describe("hooks", () => {
 
               linkedId: "link 1",
               hidden: "1",
+            },
+            {
+              name: "test 3",
+              rarity: "rare",
+              traits: ["animal", "vehicle"],
+
+              attack: "99",
+              health: "999",
+
+              skills: [
+                {
+                  name: "sturdy",
+                  value: "*",
+                  linkedSkill: undefined,
+                  modifier: undefined,
+                },
+                {
+                  name: "shield",
+                  value: "*",
+                  linkedSkill: undefined,
+                  modifier: undefined,
+                },
+              ],
+
+              type: "combo",
+              show: "family guy",
+
+              id: "3",
+              set: {
+                id: "1001",
+                desc: "combos",
+              },
+
+              character: undefined,
+
+              comboId: undefined,
+
+              commander: undefined,
+              defenseId: undefined,
+
+              linkedId: undefined,
+              hidden: undefined,
+            },
+            {
+              name: "test 4",
+              rarity: "rare",
+              traits: ["animal", "unknown"],
+
+              attack: "56",
+              health: "78",
+
+              skills: [
+                {
+                  name: "unknown",
+                  value: "99",
+                  linkedSkill: "crazed",
+                  modifier: "animal",
+                },
+                {
+                  name: "unknown",
+                  value: "999",
+                  linkedSkill: "payback",
+                  modifier: "family guy",
+                },
+              ],
+
+              type: "character",
+              show: "family guy",
+
+              id: "4",
+              set: {
+                id: "1",
+                desc: "characters and objects",
+              },
+
+              character: undefined,
+
+              comboId: undefined,
+
+              commander: undefined,
+              defenseId: undefined,
+
+              linkedId: undefined,
+              hidden: undefined,
             },
           ]);
         },

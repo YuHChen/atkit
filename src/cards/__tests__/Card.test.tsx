@@ -34,6 +34,22 @@ describe("Card", () => {
       <Card
         name="test"
         rarity="common"
+        traits={["animal", "vehicle"]}
+
+        attack="1"
+        health="2"
+
+        skills={[
+          {
+            name: "bodyguard",
+            value: "3",
+          },
+          {
+            name: "heal",
+            value: "4",
+            modifier: "animal",
+          },
+        ]}
 
         type="character"
         show="family guy"
@@ -59,6 +75,11 @@ describe("Card", () => {
 
     expect(card.getByText("test")).toBeInTheDocument();
     expect(card.getByText("rarity: common")).toBeInTheDocument();
+    expect(card.getByText("traits: animal, vehicle")).toBeInTheDocument();
+    expect(card.getByText("attack: 1")).toBeInTheDocument();
+    expect(card.getByText("health: 2")).toBeInTheDocument();
+    expect(card.getByText("bodyguard: 3")).toBeInTheDocument();
+    expect(card.getByText("heal: 4 (animal)")).toBeInTheDocument();
     expect(card.getByText("type: character")).toBeInTheDocument();
     expect(card.getByText("show: family guy")).toBeInTheDocument();
     expect(card.getByText("id: 1")).toBeInTheDocument();

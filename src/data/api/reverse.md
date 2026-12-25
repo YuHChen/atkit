@@ -48,3 +48,11 @@
   - some related cards are linked
   - there may be more than one linked card
   - usually a progression in rarity. same card that has multiple rarity versions (ex: rare -> legendary -> mythic)
+- skills
+  - give & give all always have `s` for the skill to "give"
+  - skills can have modifiers `y`:
+    - number modifier is the show
+    - string modifier is the trait
+  - skills on combos have `p`, `v`
+    - `p` may be related to growth rate
+    - `v` may be related to cap

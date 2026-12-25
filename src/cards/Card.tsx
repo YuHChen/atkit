@@ -8,6 +8,12 @@ const AtCard: React.FC<CardRenderProps> = ({
   // primary props (card face)
   name,
   rarity,
+  traits,
+
+  attack,
+  health,
+
+  skills,
 
   // secondary props (additional details)
   type,
@@ -34,6 +40,18 @@ const AtCard: React.FC<CardRenderProps> = ({
         Face
         <ul className="mb-0">
           <li>rarity: {rarity}</li>
+          {traits && <li>traits: {traits?.join(", ")}</li>}
+
+          {attack && <li>attack: {attack}</li>}
+          {health && <li>health: {health}</li>}
+
+          {skills &&
+            skills.map((skill) => (
+              <li key={`${id}-${skill.name}`}>
+                {skill.name}: {skill.linkedSkill} {skill.value}{" "}
+                {skill.modifier && `(${skill.modifier})`}
+              </li>
+            ))}
         </ul>
       </ListGroupItem>
       <ListGroupItem>

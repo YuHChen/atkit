@@ -19,6 +19,118 @@ const isRarityKey = (key: string): key is RarityKey => key in RARITY_MAPPING;
 const toRarity = (input: string): Rarity =>
   isRarityKey(input) ? RARITY_MAPPING[input] : "unknown";
 
+const TRAITS = [
+  "food",
+  "vehicle",
+  "drunk",
+  "educated",
+  "hyper",
+  "rich",
+  "athletic",
+  "artistic",
+  "armed",
+  "disguised",
+  "fighter",
+  "musical",
+  "animal",
+  "toy",
+  "unknown",
+] as const;
+type Trait = (typeof TRAITS)[number];
+const toTrait = (input: Json): Trait =>
+  TRAITS.find((trait) => trait === toString(input)) ?? "unknown";
+const toTraits = (json: Json): Trait[] => {
+  let traits: Trait[] = [];
+
+  handleJson(json, {
+    primative: (primative) => traits.push(toTrait(primative)),
+    array: (array) => {
+      const transformedTraits = array.map((trait) => toTrait(trait));
+      traits = traits.concat(transformedTraits);
+    },
+  });
+
+  return traits;
+};
+
+const SKILL_MAPPING = {
+  // common skills
+  pierce: "jab",
+  strike: "punch",
+  armored: "sturdy",
+  counter: "payback",
+  weaken: "cripple",
+  weakenall: "cripple all",
+  poison: "gas",
+  barrier: "shield",
+  barrierall: "shield all",
+  invigorate: "boost",
+  outlast: "recover",
+  rally: "cheer",
+  rallyall: "cheer all",
+  heal: "heal",
+  healall: "heal all",
+  leech: "leech",
+  inspire: "motivate",
+  shrapnel: "bomb",
+  berserk: "crazed",
+  hijack: "hijack",
+  bodyguard: "bodyguard",
+  enlarge: "enlarge",
+  bunker: "bunker",
+  burn: "burn",
+  backslap: "backslap",
+  enrage: "enrage",
+
+  // hero only skills
+  give: "give",
+  giveall: "give all",
+  globalhealth: "global health",
+} as const;
+type SkillKey = keyof typeof SKILL_MAPPING;
+type SkillName = (typeof SKILL_MAPPING)[SkillKey] | "unknown";
+interface Skill {
+  name: SkillName;
+  value: string;
+  linkedSkill?: SkillName;
+  modifier?: Trait | Show;
+}
+const isSkillKey = (key: string): key is SkillKey => key in SKILL_MAPPING;
+const toSkill = (input: Json): Skill["name"] => {
+  const key = toString(input);
+  return isSkillKey(key) ? SKILL_MAPPING[key] : "unknown";
+};
+const toModifier = (input: Json): Skill["modifier"] => {
+  const show = toShow(input);
+  return show === "unknown" ? toTrait(input) : show;
+};
+const toSkills = (json: Json, type: CardType): Skill[] => {
+  const skills: Skill[] = [];
+
+  handleJson(json, {
+    primative: (primative) =>
+      skills.push({
+        name: toSkill(toString(primative)),
+        value: "unknown",
+      }),
+    array: (array) =>
+      array.map((skill) =>
+        handleJson(skill, {
+          object: (skillObj) => {
+            skills.push({
+              name: toSkill(skillObj.id),
+              value: type === "combo" ? "*" : toString(skillObj.x),
+              linkedSkill: skillObj.s ? toSkill(skillObj.s) : undefined,
+              modifier: skillObj.y ? toModifier(skillObj.y) : undefined,
+            });
+          },
+        }),
+      ),
+  });
+
+  return skills;
+};
+
 const CARD_TYPE_MAPPING = {
   character: "character",
   object: "object",
@@ -57,8 +169,10 @@ const SHOW_MAPPING = {
 type ShowKey = keyof typeof SHOW_MAPPING;
 type Show = (typeof SHOW_MAPPING)[ShowKey] | "unknown";
 const isShowKey = (key: string): key is ShowKey => key in SHOW_MAPPING;
-const toShow = (input: string): Show =>
-  isShowKey(input) ? SHOW_MAPPING[input] : "unknown";
+const toShow = (input: Json): Show => {
+  const key = toString(input);
+  return isShowKey(key) ? SHOW_MAPPING[key] : "unknown";
+};
 
 export interface CardSet {
   id: string;
@@ -93,8 +207,15 @@ const toCardSet = (input: string): CardSet => ({
 });
 
 export interface Card {
+  // primary props (card face)
   name: string;
   rarity: Rarity;
+  traits?: Trait[];
+
+  attack?: string;
+  health?: string;
+
+  skills?: Skill[];
 
   // secondary props (additional details)
   type: CardType;
@@ -128,16 +249,23 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
             handleJson(cardDatum, {
               object: (card) => {
                 const id = toString(card.id);
-                const set = toCardSet(new String(card.set).toString());
+                const set = toCardSet(toString(card.set));
+                const type = toCardType(toString(card.card_type), set);
 
                 transformed.set(id, {
                   // primary props (card face)
                   name: toString(card.name),
-                  rarity: toRarity(new String(card.rarity).toString()),
+                  rarity: toRarity(toString(card.rarity)),
+                  traits: card.trait ? toTraits(card.trait) : undefined,
+
+                  attack: card.attack ? toString(card.attack) : undefined,
+                  health: card.health ? toString(card.health) : undefined,
+
+                  skills: card.skill ? toSkills(card.skill, type) : undefined,
 
                   // secondary props (additional details)
-                  type: toCardType(new String(card.card_type).toString(), set),
-                  show: toShow(new String(card.type).toString()),
+                  type,
+                  show: toShow(card.type),
 
                   // meta props
                   id,
