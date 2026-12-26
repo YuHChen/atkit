@@ -1,7 +1,6 @@
 import React from "react";
 import hljs from "../assets/js/@highlightjs/cdn-assets/es/core.js";
 import json from "../assets/js/@highlightjs/cdn-assets/es/languages/json.min.js";
-import xml from "../assets/js/@highlightjs/cdn-assets/es/languages/xml.min.js";
 import "../assets/js/@highlightjs/cdn-assets/styles/vs2015.css";
 import "./codeBlock.scss";
 
@@ -12,7 +11,6 @@ import "./codeBlock.scss";
 // https://github.com/highlightjs/highlight.js/blob/main/SUPPORTED_LANGUAGES.md
 const LANGUAGES = {
   json,
-  xml,
 } as const;
 type Language = keyof typeof LANGUAGES;
 for (const [languageName, language] of Object.entries(LANGUAGES)) {
