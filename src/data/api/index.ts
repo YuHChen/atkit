@@ -1,30 +1,30 @@
 import MemoryCache from "./cache/MemoryCache";
-import withCache from "./cache/withCache";
-import { AnimationThrowdownApi, ApiResult } from "./types";
+import rawWithCache from "./cache/withCache";
+import { RawAnimationThrowdownApi, ApiResult } from "./types";
 
-export const ENDPOINTS = {
+export const RAW_ENDPOINTS = {
   CARDS: new URL("../../assets/data/cards.json", import.meta.url).href,
   COMBOS: new URL("../../assets/data/combos.json", import.meta.url).href,
 };
 
-class AnimationThrowdown implements AnimationThrowdownApi {
+class RawAnimationThrowdown implements RawAnimationThrowdownApi {
   private async fetchData(url: string): Promise<ApiResult> {
     const response = await fetch(url);
     return response.json() as Promise<ApiResult>;
   }
 
   fetchCardsData(): Promise<ApiResult> {
-    return this.fetchData(ENDPOINTS.CARDS);
+    return this.fetchData(RAW_ENDPOINTS.CARDS);
   }
 
   fetchCombosData(): Promise<ApiResult> {
-    return this.fetchData(ENDPOINTS.COMBOS);
+    return this.fetchData(RAW_ENDPOINTS.COMBOS);
   }
 }
 
-const INSTANCE = new AnimationThrowdown();
-const CACHED_INSTANCE = withCache(INSTANCE, MemoryCache);
+const RAW_INSTANCE = new RawAnimationThrowdown();
+const CACHED_RAW_INSTANCE = rawWithCache(RAW_INSTANCE, MemoryCache);
 
-export default INSTANCE;
+export default RAW_INSTANCE;
 
-export { CACHED_INSTANCE as CachedAnimationThrowdown };
+export { CACHED_RAW_INSTANCE as CachedRawAnimationThrowdown };

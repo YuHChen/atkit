@@ -1,11 +1,11 @@
-import { AnimationThrowdownApi, Api, ApiResult } from "../types";
+import { RawAnimationThrowdownApi, Api, ApiResult } from "../types";
 import { Cache, CacheCtor } from "./types";
 
-class CachedAnimationThrowdownApi implements AnimationThrowdownApi {
-  private animationThrowdownApi: AnimationThrowdownApi;
+class CachedRawAnimationThrowdownApi implements RawAnimationThrowdownApi {
+  private animationThrowdownApi: RawAnimationThrowdownApi;
   private cache: Cache;
 
-  constructor(api: AnimationThrowdownApi, cache: Cache) {
+  constructor(api: RawAnimationThrowdownApi, cache: Cache) {
     this.animationThrowdownApi = api;
     this.cache = cache;
   }
@@ -41,19 +41,19 @@ class CachedAnimationThrowdownApi implements AnimationThrowdownApi {
 }
 
 /**
- * Wraps an `AnimationThrowdownApi` with a `Cache`.
+ * Wraps an `RawAnimationThrowdownApi` with a `Cache`.
  *
- * @param api The underlying `AnimationThrowdownApi` to cache.
+ * @param api The underlying `RawAnimationThrowdownApi` to cache.
  * @param cacheOrCtor The `Cache` implementation or constructor.
- * @returns `AnimationThrowdownApi` with caching capabilities.
+ * @returns `RawAnimationThrowdownApi` with caching capabilities.
  */
-const withCache = (
-  api: AnimationThrowdownApi,
+const rawWithCache = (
+  api: RawAnimationThrowdownApi,
   cacheOrCtor: Cache | CacheCtor,
-): AnimationThrowdownApi => {
+): RawAnimationThrowdownApi => {
   const cache =
     typeof cacheOrCtor === "object" ? cacheOrCtor : new cacheOrCtor();
-  return new CachedAnimationThrowdownApi(api, cache);
+  return new CachedRawAnimationThrowdownApi(api, cache);
 };
 
-export default withCache;
+export default rawWithCache;

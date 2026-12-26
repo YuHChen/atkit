@@ -1,9 +1,9 @@
 import { HttpResponse, http } from "msw";
 import AnimationThrowdown from "../index";
 import { server } from "../mocks/server";
-import { AnimationThrowdownApi, Api, ApiResult } from "../types";
+import { RawAnimationThrowdownApi, Api, ApiResult } from "../types";
 
-describe("Animation Throwdown APIs", () => {
+describe("Raw Animation Throwdown APIs", () => {
   beforeAll(() => server.listen());
 
   beforeEach(() => server.resetHandlers());
@@ -30,7 +30,7 @@ describe("Animation Throwdown APIs", () => {
   };
 
   type ApiTestParams = {
-    apiName: keyof AnimationThrowdownApi;
+    apiName: keyof RawAnimationThrowdownApi;
     expectations: (actual: ApiResult) => void;
   };
 

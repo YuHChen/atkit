@@ -1,5 +1,5 @@
 import { renderHook, waitFor } from "@testing-library/react";
-import { AnimationThrowdownApi, ApiResult } from "../api/types";
+import { RawAnimationThrowdownApi, ApiResult } from "../api/types";
 import { Card, Hooks, HOOKS, RecipeIngredient } from "../hooks";
 
 describe("hooks", () => {
@@ -8,7 +8,7 @@ describe("hooks", () => {
     const api = {
       fetchCardsData: mockFetchCardsData,
       fetchCombosData: () => Promise.reject(new Error("should not be called")),
-    } satisfies AnimationThrowdownApi;
+    } satisfies RawAnimationThrowdownApi;
 
     const useCardsDataTestHelper = async (
       mockValue: ApiResult,
@@ -327,7 +327,7 @@ describe("hooks", () => {
     const api = {
       fetchCardsData: mockFetchCardsData,
       fetchCombosData: mockFetchCombosData,
-    } satisfies AnimationThrowdownApi;
+    } satisfies RawAnimationThrowdownApi;
 
     const useCombosDataTestHelper = async (
       mockValue: ApiResult,

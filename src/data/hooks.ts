@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { CachedAnimationThrowdown } from "./api";
-import { AnimationThrowdownApi, ApiResult } from "./api/types";
+import { CachedRawAnimationThrowdown } from "./api";
+import { RawAnimationThrowdownApi, ApiResult } from "./api/types";
 import { handleJson } from "./jsonUtils";
 import { Json } from "./types";
 
@@ -301,7 +301,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
 };
 
 const useCardsIndex = (
-  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+  animationThrowdownApi: RawAnimationThrowdownApi = CachedRawAnimationThrowdown,
 ): CardsIndex | undefined => {
   const [data, setData] = useState<CardsIndex | undefined>(undefined);
 
@@ -319,7 +319,7 @@ const useCardsIndex = (
 };
 
 const useCardsData = (
-  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+  animationThrowdownApi: RawAnimationThrowdownApi = CachedRawAnimationThrowdown,
 ): Card[] | undefined => {
   const index = useCardsIndex(animationThrowdownApi);
 
@@ -416,7 +416,7 @@ const transformCombosResultToCombosIndex =
   };
 
 const useCombosIndex = (
-  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+  animationThrowdownApi: RawAnimationThrowdownApi = CachedRawAnimationThrowdown,
 ): CombosIndex | undefined => {
   const cardsIndex = useCardsIndex(animationThrowdownApi);
 
@@ -436,7 +436,7 @@ const useCombosIndex = (
 };
 
 const useCombosData = (
-  animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown,
+  animationThrowdownApi: RawAnimationThrowdownApi = CachedRawAnimationThrowdown,
 ): Combo[] | undefined => {
   const index = useCombosIndex(animationThrowdownApi);
 

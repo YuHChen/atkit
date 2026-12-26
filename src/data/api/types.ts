@@ -4,7 +4,7 @@ export type ApiResult = Json | undefined;
 
 export type Api = () => Promise<ApiResult>;
 
-export interface AnimationThrowdownApi {
+export interface RawAnimationThrowdownApi {
   fetchCardsData: Api;
   fetchCombosData: Api;
 }

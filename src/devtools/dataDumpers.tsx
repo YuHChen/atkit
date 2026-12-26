@@ -1,16 +1,18 @@
 import React, { useEffect, useState } from "react";
-import { CachedAnimationThrowdown } from "../data/api";
-import { AnimationThrowdownApi, ApiResult } from "../data/api/types";
+import { CachedRawAnimationThrowdown } from "../data/api";
+import { RawAnimationThrowdownApi, ApiResult } from "../data/api/types";
 import { getDefinedKeys, handleJson, processJson } from "../data/jsonUtils";
 import { Json } from "../data/types";
 import DataDumper from "./DataDumper";
 
 const dataHookFactory =
   (
-    apiName: keyof AnimationThrowdownApi,
+    apiName: keyof RawAnimationThrowdownApi,
     transform: (r: ApiResult) => ApiResult = (r) => r,
   ) =>
-  (animationThrowdownApi: AnimationThrowdownApi = CachedAnimationThrowdown) => {
+  (
+    animationThrowdownApi: RawAnimationThrowdownApi = CachedRawAnimationThrowdown,
+  ) => {
     const [data, setData] = useState<ApiResult>(undefined);
 
     useEffect(() => {
