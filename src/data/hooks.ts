@@ -326,9 +326,31 @@ const useCardsData = (
   return index ? [...index.values()] : undefined;
 };
 
+const RECIPE_INGREDIENT_KEYS = [
+  "name",
+  "rarity",
+  "attack",
+  "health",
+  "skills",
+  "id",
+] as const;
+type RecipeIngredientKey = (typeof RECIPE_INGREDIENT_KEYS)[number];
+export type RecipeIngredient = Pick<Card, RecipeIngredientKey>;
+const pick = <T extends object, K extends keyof T>(
+  obj: T,
+  keys: readonly K[],
+): Pick<T, K> => {
+  const keySet = new Set<PropertyKey>(keys);
+  return Object.fromEntries(
+    Object.entries(obj).filter(([key]) => keySet.has(key)),
+  ) as Pick<T, K>;
+};
+const toRecipeIngredient = (card: Card): RecipeIngredient =>
+  pick(card, RECIPE_INGREDIENT_KEYS);
+
 export interface Recipe {
-  first: Card["id"];
-  second: Card["id"];
+  character: RecipeIngredient;
+  object: RecipeIngredient;
 }
 
 export interface Combo {
@@ -362,11 +384,26 @@ const transformCombosResultToCombosIndex =
                 id: key,
               }));
 
-              const [first, second] = recipe.split("~");
-              combo.recipes.push({
-                first,
-                second,
-              });
+              const [first, second] = recipe
+                .split("~")
+                .map((key) => cardsIndex.get(key));
+
+              if (first && second) {
+                if (first.type === "character" && second.type === "object") {
+                  combo.recipes.push({
+                    character: toRecipeIngredient(first),
+                    object: toRecipeIngredient(second),
+                  });
+                } else if (
+                  second.type === "character" &&
+                  first.type === "object"
+                ) {
+                  combo.recipes.push({
+                    character: toRecipeIngredient(second),
+                    object: toRecipeIngredient(first),
+                  });
+                }
+              }
 
               transformed.set(id, combo);
             },

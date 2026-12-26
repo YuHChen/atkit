@@ -9,8 +9,18 @@ describe("Combos", () => {
       id: "1",
       recipes: [
         {
-          first: "1",
-          second: "2",
+          character: {
+            name: "char 11",
+            rarity: "common",
+
+            id: "11",
+          },
+          object: {
+            name: "obj 12",
+            rarity: "common",
+
+            id: "12",
+          },
         },
       ],
     },
@@ -19,8 +29,18 @@ describe("Combos", () => {
       id: "2",
       recipes: [
         {
-          first: "foo",
-          second: "bar",
+          character: {
+            name: "foo",
+            rarity: "common",
+
+            id: "13",
+          },
+          object: {
+            name: "bar",
+            rarity: "common",
+
+            id: "14",
+          },
         },
       ],
     },
@@ -32,7 +52,7 @@ describe("Combos", () => {
     const combo1 = within(screen.getByRole("article", { name: "combo 1" }));
     expect(combo1.getByText("combo 1")).toBeInTheDocument();
     expect(combo1.getByText("id: 1")).toBeInTheDocument();
-    expect(combo1.getByText("1 + 2")).toBeInTheDocument();
+    expect(combo1.getByText("char 11 + obj 12")).toBeInTheDocument();
 
     const combo2 = within(screen.getByRole("article", { name: "combo 2" }));
     expect(combo2.getByText("combo 2")).toBeInTheDocument();

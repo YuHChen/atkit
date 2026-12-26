@@ -25,7 +25,7 @@ const Combo: React.FC<ComboRenderProps> = ({
           {recipes &&
             recipes.map((recipe, idx) => (
               <li key={`recipe-${id}-${idx}`}>
-                {recipe.first} + {recipe.second}
+                {recipe.character.name} + {recipe.object.name}
               </li>
             ))}
         </ul>

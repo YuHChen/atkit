@@ -1,6 +1,6 @@
 import { renderHook, waitFor } from "@testing-library/react";
 import { AnimationThrowdownApi, ApiResult } from "../api/types";
-import { Hooks, HOOKS } from "../hooks";
+import { Card, Hooks, HOOKS, RecipeIngredient } from "../hooks";
 
 describe("hooks", () => {
   describe("useCardsData", () => {
@@ -334,11 +334,11 @@ describe("hooks", () => {
       expectations: (r: ReturnType<Hooks["useCombosData"]>) => void,
     ) => {
       mockFetchCardsData.mockResolvedValueOnce({
-        "1": { id: "1" },
-        "2": { id: "2" },
-        "3": { id: "3" },
-        "4": { id: "4" },
-        "5": { id: "5" },
+        "1": { id: "1", card_type: "character" },
+        "2": { id: "2", card_type: "object" },
+        "3": { id: "3", card_type: "combo" },
+        "4": { id: "4", card_type: "object" },
+        "5": { id: "5", card_type: "object" },
       });
       mockFetchCombosData.mockResolvedValueOnce(mockValue);
 
@@ -353,6 +353,18 @@ describe("hooks", () => {
       });
       expectations(result.current);
     };
+
+    const recipeIngredientTestHelper = (id: Card["id"]): RecipeIngredient => ({
+      name: "undefined",
+      rarity: "unknown",
+
+      attack: undefined,
+      health: undefined,
+
+      skills: undefined,
+
+      id,
+    });
 
     beforeEach(() => {
       vi.restoreAllMocks();
@@ -372,21 +384,30 @@ describe("hooks", () => {
         {
           "1~2": "3",
           "1~4": "3",
-          "1~5": "6",
+          "5~1": "6",
+          // invalid combos
+          "1": "incomplete",
+          "1~1": "characters only",
+          "2~2": "objects only",
         },
         (actual) => {
           expect(actual).toStrictEqual([
+            {
+              name: "unknown",
+              id: "incomplete",
+              recipes: [],
+            },
             {
               name: "undefined",
               id: "3",
               recipes: [
                 {
-                  first: "1",
-                  second: "2",
+                  character: recipeIngredientTestHelper("1"),
+                  object: recipeIngredientTestHelper("2"),
                 },
                 {
-                  first: "1",
-                  second: "4",
+                  character: recipeIngredientTestHelper("1"),
+                  object: recipeIngredientTestHelper("4"),
                 },
               ],
             },
@@ -395,10 +416,20 @@ describe("hooks", () => {
               id: "6",
               recipes: [
                 {
-                  first: "1",
-                  second: "5",
+                  character: recipeIngredientTestHelper("1"),
+                  object: recipeIngredientTestHelper("5"),
                 },
               ],
+            },
+            {
+              name: "unknown",
+              id: "characters only",
+              recipes: [],
+            },
+            {
+              name: "unknown",
+              id: "objects only",
+              recipes: [],
             },
           ]);
         },
