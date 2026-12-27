@@ -5,6 +5,7 @@ import {
   prettyPrint,
   processJson,
   Processors,
+  toString,
 } from "../jsonUtils";
 import { JsonObject } from "../types";
 
@@ -143,6 +144,35 @@ describe("jsonUtils", () => {
       expect(processJson(true, processors)).toEqual(
         "processed primative of type: boolean",
       );
+    });
+  });
+
+  describe("toString", () => {
+    test("handles null", () => {
+      expect(toString(null)).toEqual("null");
+    });
+
+    test("handles array", () => {
+      expect(toString([[1], [2, 3]])).toEqual("1,2,3");
+    });
+
+    test("handles object", () => {
+      expect(
+        toString({
+          foo: 1,
+          bar: "test",
+          baz: [9, 8, 7],
+          qux: {
+            qax: "hello world",
+          },
+        }),
+      ).toEqual("[object Object]");
+    });
+
+    test("handles primatives", () => {
+      expect(toString(1)).toEqual("1");
+      expect(toString("test")).toEqual("test");
+      expect(toString(true)).toEqual("true");
     });
   });
 });

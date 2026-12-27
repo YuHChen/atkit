@@ -1,5 +1,7 @@
 import { Json, JsonArray, JsonObject } from "./types";
 
+export const toString = (json: Json): string => new String(json).toString();
+
 export const prettyPrint = (json: Json): string =>
   "string" === typeof json ? json : JSON.stringify(json, null, 2);
 

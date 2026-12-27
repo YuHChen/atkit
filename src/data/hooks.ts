@@ -1,23 +1,9 @@
 import { useEffect, useState } from "react";
 import { CachedRawAnimationThrowdown } from "./api";
-import { RawAnimationThrowdownApi, ApiResult } from "./api/types";
-import { handleJson } from "./jsonUtils";
+import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
+import { parseRarity, Rarity } from "./core/rarity";
+import { handleJson, toString } from "./jsonUtils";
 import { Json } from "./types";
-
-const toString = (json: Json): string => new String(json).toString();
-
-const RARITY_MAPPING = {
-  "1": "common",
-  "2": "rare",
-  "3": "epic",
-  "4": "legendary",
-  "5": "mythic",
-} as const;
-type RarityKey = keyof typeof RARITY_MAPPING;
-type Rarity = (typeof RARITY_MAPPING)[RarityKey] | "unknown";
-const isRarityKey = (key: string): key is RarityKey => key in RARITY_MAPPING;
-const toRarity = (input: string): Rarity =>
-  isRarityKey(input) ? RARITY_MAPPING[input] : "unknown";
 
 const TRAITS = [
   "food",
@@ -255,7 +241,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
                 transformed.set(id, {
                   // primary props (card face)
                   name: toString(card.name),
-                  rarity: toRarity(toString(card.rarity)),
+                  rarity: parseRarity(card),
                   traits: card.trait ? toTraits(card.trait) : undefined,
 
                   attack: card.attack ? toString(card.attack) : undefined,
