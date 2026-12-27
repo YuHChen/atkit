@@ -1,13 +1,9075 @@
 {
-  "her1": {
-    "name": "her 1",
+  "1001": {
+    "name": "Peter",
     "rarity": "common",
+    "health": "25",
     "type": "hero",
-    "show": "american dad",
-    "id": "her1",
+    "show": "family guy",
+    "id": "1001",
     "set": {
       "id": "5000",
       "desc": "heroes"
-    }
+    },
+    "commander": "1",
+    "defenseId": "14001"
+  },
+  "1002": {
+    "name": "Stewie",
+    "rarity": "common",
+    "health": "21",
+    "type": "hero",
+    "show": "family guy",
+    "id": "1002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "14002"
+  },
+  "1003": {
+    "name": "Brian",
+    "rarity": "common",
+    "health": "27",
+    "type": "hero",
+    "show": "family guy",
+    "id": "1003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "14003"
+  },
+  "1004": {
+    "name": "Consuela",
+    "rarity": "common",
+    "health": "22",
+    "type": "hero",
+    "show": "family guy",
+    "id": "1004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "14004"
+  },
+  "1005": {
+    "name": "The Giant Chicken",
+    "rarity": "common",
+    "health": "21",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "1005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "14005"
+  },
+  "1501": {
+    "name": "Quagmire",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "1"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "family guy"
+      },
+      {
+        "name": "give",
+        "value": "1",
+        "linkedSkill": "bunker"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "1501",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "154001"
+  },
+  "1502": {
+    "name": "Mort Goldman",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "2"
+      },
+      {
+        "name": "give",
+        "value": "2",
+        "linkedSkill": "leech"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "1502",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "154002"
+  },
+  "1503": {
+    "name": "Herbert",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "give",
+        "value": "2",
+        "linkedSkill": "bodyguard"
+      },
+      {
+        "name": "give all",
+        "value": "2",
+        "linkedSkill": "payback"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "1503",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "154003"
+  },
+  "2001": {
+    "name": "Roger",
+    "rarity": "common",
+    "health": "22",
+    "type": "hero",
+    "show": "american dad",
+    "id": "2001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "24001"
+  },
+  "2002": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "26",
+    "type": "hero",
+    "show": "american dad",
+    "id": "2002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "24002"
+  },
+  "2003": {
+    "name": "Steve",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "american dad",
+    "id": "2003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "24003"
+  },
+  "2005": {
+    "name": "Ricky Spanish",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "24005"
+  },
+  "2501": {
+    "name": "Klaus",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "1"
+      },
+      {
+        "name": "cheer",
+        "value": "1"
+      },
+      {
+        "name": "shield all",
+        "value": "1",
+        "modifier": "american dad"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2501",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "254001"
+  },
+  "2502": {
+    "name": "Bullock",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      },
+      {
+        "name": "heal all",
+        "value": "1"
+      },
+      {
+        "name": "shield all",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2502",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "254002"
+  },
+  "2503": {
+    "name": "Principal Lewis",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "give",
+        "value": "1",
+        "linkedSkill": "crazed"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "shield all",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2503",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "254003"
+  },
+  "2504": {
+    "name": "Anti-Christ",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "1"
+      },
+      {
+        "name": "payback",
+        "value": "1"
+      },
+      {
+        "name": "burn",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2504",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "254004"
+  },
+  "2505": {
+    "name": "Young Old Stan",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2505",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "254005"
+  },
+  "2506": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "give",
+        "value": "1",
+        "linkedSkill": "backslap"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "american dad"
+      },
+      {
+        "name": "payback",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "2506",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "254006"
+  },
+  "3001": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "34001"
+  },
+  "3002": {
+    "name": "Louise",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "34002"
+  },
+  "3003": {
+    "name": "Tina",
+    "rarity": "common",
+    "health": "27",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "34003"
+  },
+  "3004": {
+    "name": "Gene",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "34004"
+  },
+  "3005": {
+    "name": "Linda",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "34005"
+  },
+  "3501": {
+    "name": "Teddy",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "1"
+      },
+      {
+        "name": "shield",
+        "value": "1"
+      },
+      {
+        "name": "heal",
+        "value": "1",
+        "modifier": "bob's burgers"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3501",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "354001"
+  },
+  "3502": {
+    "name": "Bad Tina",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "1"
+      },
+      {
+        "name": "give",
+        "value": "1",
+        "linkedSkill": "leech"
+      },
+      {
+        "name": "cheer",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3502",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "354002"
+  },
+  "3503": {
+    "name": "Mort",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "2"
+      },
+      {
+        "name": "cheer all",
+        "value": "2",
+        "modifier": "bob's burgers"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3503",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "354003"
+  },
+  "3504": {
+    "name": "Mr. Fischoeder",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "give",
+        "value": "1",
+        "linkedSkill": "motivate"
+      },
+      {
+        "name": "punch",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3504",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "354004"
+  },
+  "3505": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "2"
+      },
+      {
+        "name": "give",
+        "value": "2",
+        "linkedSkill": "crazed"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "3505",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "354005"
+  },
+  "4001": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "23",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "44001"
+  },
+  "4002": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "22",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "44002"
+  },
+  "4003": {
+    "name": "Dale",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "44003"
+  },
+  "4004": {
+    "name": "John Redcorn",
+    "rarity": "common",
+    "health": "23",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "44004"
+  },
+  "4501": {
+    "name": "Luanne",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "1"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "king of the hill"
+      },
+      {
+        "name": "heal all",
+        "value": "1",
+        "modifier": "king of the hill"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4501",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "454001"
+  },
+  "4502": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "2"
+      },
+      {
+        "name": "shield",
+        "value": "2",
+        "modifier": "king of the hill"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4502",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "454002"
+  },
+  "4503": {
+    "name": "Adult Bobby",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "2"
+      },
+      {
+        "name": "heal all",
+        "value": "2"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "4503",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "454003"
+  },
+  "5001": {
+    "name": "Grunka Lunka",
+    "rarity": "common",
+    "health": "12",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5002": {
+    "name": "Glurmo",
+    "rarity": "common",
+    "health": "12",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5003": {
+    "name": "Slurm Queen",
+    "rarity": "common",
+    "health": "12",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5004": {
+    "name": "Dr. Zoidberg",
+    "rarity": "common",
+    "health": "16",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5005": {
+    "name": "Edna",
+    "rarity": "common",
+    "health": "18",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5006": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "18",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5007": {
+    "name": "Space Bee",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5007",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5008": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5008",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5009": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5009",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5010": {
+    "name": "Alternate Farnsworth",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "shield",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5010",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5011": {
+    "name": "Alternate Bender",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5011",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5012": {
+    "name": "Alternate Zoidberg",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5012",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5013": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "36",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "3"
+      },
+      {
+        "name": "cheer",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5013",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5014": {
+    "name": "Hedonism-Bot",
+    "rarity": "common",
+    "health": "36",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5014",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5015": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "38",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      },
+      {
+        "name": "payback",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5015",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5016": {
+    "name": "Bender",
+    "rarity": "common",
+    "health": "26",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5016",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "54001"
+  },
+  "5017": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "22",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5017",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "54002"
+  },
+  "5018": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5018",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "54003"
+  },
+  "5019": {
+    "name": "Zapp Brannigan",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5019",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "54004"
+  },
+  "5020": {
+    "name": "Zoidberg",
+    "rarity": "common",
+    "health": "25",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5020",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "54005"
+  },
+  "5099": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "25",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5099",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5504": {
+    "name": "Bender",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5504",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5506": {
+    "name": "Kwanzaa Bot",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5506",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5507": {
+    "name": "Hanukkah Zombie",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5507",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5508": {
+    "name": "Robot Santa",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5508",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5509": {
+    "name": "Party Board Amy",
+    "rarity": "common",
+    "traits": [
+      "vehicle"
+    ],
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5509",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5510": {
+    "name": "Dr. Zoidberg",
+    "rarity": "common",
+    "health": "46",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      },
+      {
+        "name": "cripple all",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5510",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5511": {
+    "name": "Military Fry",
+    "rarity": "common",
+    "health": "46",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5511",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5512": {
+    "name": "Enos",
+    "rarity": "common",
+    "health": "48",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5512",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5513": {
+    "name": "Wingnut Amy",
+    "rarity": "common",
+    "health": "15",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5513",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5514": {
+    "name": "Wingnut Leela",
+    "rarity": "common",
+    "health": "15",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5514",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5515": {
+    "name": "Robot Santa",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5515",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5516": {
+    "name": "Kwanzaa Bot",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5516",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5517": {
+    "name": "Chanukkah Zombie",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5517",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5518": {
+    "name": "Jesus Zoidberg",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5518",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5519": {
+    "name": "Birthday Nibbler",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5519",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5520": {
+    "name": "Gamer Fry",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "5520",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5521": {
+    "name": "Elzar",
+    "rarity": "common",
+    "health": "38",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5521",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5522": {
+    "name": "Slurm Mackenzie",
+    "rarity": "common",
+    "health": "38",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5522",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5523": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5523",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5524": {
+    "name": "Slurm Queen",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5524",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5525": {
+    "name": "Slurms MacKenzie",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5525",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5551": {
+    "name": "Dr. Zoidberg",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5551",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5552": {
+    "name": "Bender",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5552",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5553": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "13",
+    "type": "hero",
+    "show": "futurama",
+    "id": "5553",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5554": {
+    "name": "Hedonism-Bot",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5554",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5555": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5555",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5556": {
+    "name": "Space Bee",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5556",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5557": {
+    "name": "Zapp Brannigan",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5557",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5558": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5558",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5559": {
+    "name": "Military Fry",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5559",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "5601": {
+    "name": "Amy",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "shield",
+        "value": "1"
+      },
+      {
+        "name": "give",
+        "value": "1",
+        "linkedSkill": "gas"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5601",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "564001"
+  },
+  "5602": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "punch",
+        "value": "1"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "futurama"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5602",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "564002"
+  },
+  "5603": {
+    "name": "Hermes",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "2"
+      },
+      {
+        "name": "heal",
+        "value": "2"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5603",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "564003"
+  },
+  "5604": {
+    "name": "Professor Farnsworth",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "sturdy",
+        "value": "1"
+      },
+      {
+        "name": "heal all",
+        "value": "1",
+        "modifier": "futurama"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "5604",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "564004"
+  },
+  "6001": {
+    "name": "Choo Choo",
+    "rarity": "common",
+    "health": "12",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6002": {
+    "name": "Mr. Frond",
+    "rarity": "common",
+    "health": "12",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6003": {
+    "name": "Colleen Caviello",
+    "rarity": "common",
+    "health": "12",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6004": {
+    "name": "Sgt. Bosco",
+    "rarity": "common",
+    "health": "16",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6005": {
+    "name": "Swat Bob",
+    "rarity": "common",
+    "health": "16",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6006": {
+    "name": "Mickey",
+    "rarity": "common",
+    "health": "16",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6007": {
+    "name": "Zombie Chad",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6007",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6008": {
+    "name": "Bad Tina",
+    "rarity": "common",
+    "health": "24",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6008",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6009": {
+    "name": "Tammy",
+    "rarity": "common",
+    "health": "24",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6009",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6010": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6010",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6011": {
+    "name": "Nathan",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6011",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6012": {
+    "name": "Chuck",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6012",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6013": {
+    "name": "Linda",
+    "rarity": "common",
+    "health": "32",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6013",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6014": {
+    "name": "Dakota Applebaum",
+    "rarity": "common",
+    "health": "32",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6014",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6015": {
+    "name": "Louise",
+    "rarity": "common",
+    "health": "34",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "3"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6015",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6016": {
+    "name": "Tina",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6016",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6017": {
+    "name": "Louise Scissorhands",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6017",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6018": {
+    "name": "Mommy Mummy",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6018",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6019": {
+    "name": "Gene Latifah",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6019",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6020": {
+    "name": "Turkey",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6020",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6021": {
+    "name": "Chicken",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6021",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6022": {
+    "name": "Cyclops",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6022",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6023": {
+    "name": "Alpha Linda",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6023",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6024": {
+    "name": "Mr. Fischoeder",
+    "rarity": "common",
+    "health": "48",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "cripple",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6024",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6025": {
+    "name": "Felix",
+    "rarity": "common",
+    "health": "48",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6025",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6026": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "50",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6026",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6027": {
+    "name": "Kissy Tina",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "sturdy"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6027",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6028": {
+    "name": "Sailor Mr. Fischoedor",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6028",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6029": {
+    "name": "Upskirt Kurt",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      },
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6029",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6030": {
+    "name": "Burgerboss Bob",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6030",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6031": {
+    "name": "Birthday Tina",
+    "rarity": "common",
+    "health": "15",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "1"
+      },
+      {
+        "name": "shield",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6031",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6032": {
+    "name": "Nun of Your Business",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6032",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6033": {
+    "name": "Mombie",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6033",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6034": {
+    "name": "Sandwitch",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6034",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6035": {
+    "name": "Jimmy Pesto",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6035",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6036": {
+    "name": "Party Planner Tina",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6036",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6037": {
+    "name": "Burgerboss Bob",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6037",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6038": {
+    "name": "Louise",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6038",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6039": {
+    "name": "Tina-Beana",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6039",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6040": {
+    "name": "Dawn of Linda",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6040",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6041": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6041",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6042": {
+    "name": "Dawn of Linda",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6042",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "6043": {
+    "name": "Kissy Tina",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "6043",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7001": {
+    "name": "Bertram",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7002": {
+    "name": "Fighter Pilot Stewie",
+    "rarity": "common",
+    "health": "10",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7003": {
+    "name": "Fighter Pilot Bertram",
+    "rarity": "common",
+    "health": "10",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7004": {
+    "name": "Mustache Peter",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7005": {
+    "name": "McStroke Peter",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7006": {
+    "name": "Mr. Cow",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7007": {
+    "name": "Bird is the Word Peter",
+    "rarity": "common",
+    "health": "22",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7007",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7008": {
+    "name": "Jesus",
+    "rarity": "common",
+    "health": "22",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7008",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7009": {
+    "name": "Famous Jesus",
+    "rarity": "common",
+    "health": "22",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7009",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7010": {
+    "name": "Susie Swanson",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7010",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7011": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7011",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7012": {
+    "name": "Stew-Roid",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7012",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7013": {
+    "name": "Dan Quagmire",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "1"
+      },
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7013",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7014": {
+    "name": "Brian Griffin",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7014",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7015": {
+    "name": "Ida Quagmire",
+    "rarity": "common",
+    "health": "32",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "3"
+      },
+      {
+        "name": "cripple",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7015",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7016": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7016",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7017": {
+    "name": "Drunk Peter",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "7017",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7018": {
+    "name": "Time Travel Brian",
+    "rarity": "common",
+    "health": "42",
+    "skills": [
+      {
+        "name": "give",
+        "value": "3",
+        "linkedSkill": "bomb"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "payback",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7018",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7019": {
+    "name": "Greased Up Deaf Guy",
+    "rarity": "common",
+    "health": "42",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      },
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7019",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7020": {
+    "name": "Naked Stewie",
+    "rarity": "common",
+    "health": "44",
+    "skills": [
+      {
+        "name": "give",
+        "value": "3",
+        "linkedSkill": "sturdy"
+      },
+      {
+        "name": "shield all",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7020",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7021": {
+    "name": "Stew-Roid",
+    "rarity": "common",
+    "health": "15",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "7021",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7022": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "sturdy"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7022",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7023": {
+    "name": "Angela",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7023",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7024": {
+    "name": "Quagmire",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "motivate"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "7024",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7025": {
+    "name": "Hot Meg",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7025",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7026": {
+    "name": "Sexy Stewie",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7026",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7027": {
+    "name": "Easter Bunny Peter",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7027",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7028": {
+    "name": "America Peter",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7028",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7029": {
+    "name": "Pee Pants",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7029",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7030": {
+    "name": "Food Truck Peter",
+    "rarity": "common",
+    "traits": [
+      "vehicle"
+    ],
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7030",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7031": {
+    "name": "Spring Break Lois",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7031",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7032": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "8",
+    "type": "hero",
+    "show": "family guy",
+    "id": "7032",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7501": {
+    "name": "Lana",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "archer"
+      },
+      {
+        "name": "heal",
+        "value": "1"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7501",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "754001"
+  },
+  "7502": {
+    "name": "Pam Poovey",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "payback",
+        "value": "2"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7502",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "754002"
+  },
+  "7503": {
+    "name": "Dr. Krieger",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "2"
+      },
+      {
+        "name": "shield all",
+        "value": "2"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7503",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "754003"
+  },
+  "7504": {
+    "name": "Cyril",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      },
+      {
+        "name": "sturdy",
+        "value": "1"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "archer"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7504",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "754004"
+  },
+  "7505": {
+    "name": "Mitsuko Miyazumi",
+    "rarity": "common",
+    "health": "87",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "2"
+      },
+      {
+        "name": "give all",
+        "value": "2",
+        "linkedSkill": "motivate"
+      },
+      {
+        "name": "global health",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7505",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "754005"
+  },
+  "7701": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "archer",
+    "id": "7701",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7702": {
+    "name": "Boris",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "archer",
+    "id": "7702",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7703": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "13",
+    "type": "hero",
+    "show": "archer",
+    "id": "7703",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7704": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7704",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7705": {
+    "name": "Boris",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7705",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7706": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7706",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7707": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7707",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7708": {
+    "name": "Boris",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7708",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7709": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "leech"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7709",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7710": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "70",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "5"
+      },
+      {
+        "name": "payback",
+        "value": "5"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7710",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7711": {
+    "name": "Lana",
+    "rarity": "common",
+    "health": "70",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7711",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7712": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "70",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "leech"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7712",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7713": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7713",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7714": {
+    "name": "Lana",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7714",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7715": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "motivate"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7715",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7716": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7716",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7717": {
+    "name": "Lana",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7717",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7718": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "7718",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7770": {
+    "name": "Krieger",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7770",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7771": {
+    "name": "Lana",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7771",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "7772": {
+    "name": "Pam",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "7772",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8001": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8002": {
+    "name": "Rapture Jesus",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8003": {
+    "name": "Anti-Christ",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8004": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "16",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8005": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "18",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8006": {
+    "name": "Cyborg Stan",
+    "rarity": "common",
+    "health": "16",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8007": {
+    "name": "Principal Lewis",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8007",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8008": {
+    "name": "Marguerite",
+    "rarity": "common",
+    "health": "24",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8008",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8009": {
+    "name": "70s Hot Tub",
+    "rarity": "common",
+    "health": "24",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8009",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8010": {
+    "name": "Magical Old Man",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8010",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8011": {
+    "name": "Young Old Stan",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8011",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8012": {
+    "name": "Old Stan",
+    "rarity": "common",
+    "health": "28",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "cheer",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8012",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8013": {
+    "name": "Steve and His Toys",
+    "rarity": "common",
+    "health": "34",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "3"
+      },
+      {
+        "name": "cheer",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8013",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8014": {
+    "name": "Drug Cartel Guards",
+    "rarity": "common",
+    "health": "34",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      },
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8014",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8015": {
+    "name": "Pedro",
+    "rarity": "common",
+    "health": "36",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      },
+      {
+        "name": "shield",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8015",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8016": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8016",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8017": {
+    "name": "Finger Cutter",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8017",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8018": {
+    "name": "Dr. Penguin",
+    "rarity": "common",
+    "health": "44",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "2"
+      },
+      {
+        "name": "shield all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8018",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8019": {
+    "name": "Young Hayley",
+    "rarity": "common",
+    "health": "44",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "3",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8019",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8020": {
+    "name": "Jeff",
+    "rarity": "common",
+    "health": "46",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "3",
+        "linkedSkill": "hijack"
+      },
+      {
+        "name": "cripple",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8020",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8021": {
+    "name": "Buff Klaus",
+    "rarity": "common",
+    "health": "15",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8021",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8022": {
+    "name": "Krampus",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8022",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8023": {
+    "name": "Laura Vanderbooben",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8023",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8024": {
+    "name": "Scotch Bingington",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8024",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8025": {
+    "name": "America Stan",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "8025",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8026": {
+    "name": "Boy Witch Steve",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "leech"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8026",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8027": {
+    "name": "Witch Hunter Lewis",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8027",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8028": {
+    "name": "Twanderlust Lumpkin",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8028",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8029": {
+    "name": "Spring Break Stan",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "8029",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8030": {
+    "name": "Older Stan",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8030",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8031": {
+    "name": "Older Francine",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8031",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8032": {
+    "name": "Hibachi Roger",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "8032",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8101": {
+    "name": "Dr. Zoidberg",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8101",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8102": {
+    "name": "Cotton",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8102",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8103": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8103",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8104": {
+    "name": "Edna",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8104",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8105": {
+    "name": "Michiko",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8105",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8106": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8106",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8107": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8107",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8108": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8108",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8109": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8109",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8110": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8110",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8111": {
+    "name": "Linda",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8111",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8112": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8112",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8113": {
+    "name": "Bertram",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8113",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8114": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8114",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8115": {
+    "name": "Young Hayley",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8115",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8116": {
+    "name": "Old Stan",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8116",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8117": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8117",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8118": {
+    "name": "Calvin Fischoeder",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8118",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8119": {
+    "name": "Space Bee",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8119",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8120": {
+    "name": "Zombie Chad",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8120",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8121": {
+    "name": "Jesus",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8121",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8122": {
+    "name": "Steve",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8122",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8123": {
+    "name": "Consuela",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8123",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8124": {
+    "name": "Witch Hunter Lewis",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8124",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8125": {
+    "name": "Ernie",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8125",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8126": {
+    "name": "Mr. Cow",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8126",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8127": {
+    "name": "Klaus",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8127",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8128": {
+    "name": "Teddy",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8128",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8129": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8129",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8130": {
+    "name": "McStroke Peter",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8130",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8131": {
+    "name": "Buff Klaus",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8131",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8132": {
+    "name": "Swole Bill",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8132",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8133": {
+    "name": "Stew-roid",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8133",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8134": {
+    "name": "Smoking Bandit",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8134",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8135": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8135",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8136": {
+    "name": "Greased Up Deaf Guy",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8136",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8137": {
+    "name": "Stewie",
+    "rarity": "common",
+    "health": "30",
+    "type": "hero",
+    "show": "family guy",
+    "id": "8137",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8138": {
+    "name": "Susie Swanson",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8138",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8139": {
+    "name": "Fighter Pilot Bertram",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8139",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8140": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8140",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8141": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8141",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8142": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8142",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8143": {
+    "name": "Alternate Bender",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8143",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8144": {
+    "name": "Cyborg Stan",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8144",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8145": {
+    "name": "Hot Tub",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "cheer"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8145",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8146": {
+    "name": "Zombie Chad",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8146",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8147": {
+    "name": "Witch Steve",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8147",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8148": {
+    "name": "Famous Jesus",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8148",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8149": {
+    "name": "Conquistador Brian",
+    "rarity": "common",
+    "health": "30",
+    "type": "hero",
+    "show": "family guy",
+    "id": "8149",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8150": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8150",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8151": {
+    "name": "Cyborg Stan",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8151",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8152": {
+    "name": "Linda",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8152",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8153": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8153",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8154": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8154",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8155": {
+    "name": "Witch Hunter Lewis",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8155",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8156": {
+    "name": "Twasnderlust Lumpkins",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8156",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8157": {
+    "name": "Witch Steve",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "cheer"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8157",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8158": {
+    "name": "Dr. Penguin",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8158",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8159": {
+    "name": "Ricky Spanish",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8159",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8160": {
+    "name": "Roger",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8160",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8161": {
+    "name": "Boris",
+    "rarity": "common",
+    "health": "30",
+    "type": "hero",
+    "show": "archer",
+    "id": "8161",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8162": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8162",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8163": {
+    "name": "Greased Up Deaf Guy",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8163",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8164": {
+    "name": "Calvin Fischoeder",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8164",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8165": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8165",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8166": {
+    "name": "Magical Old Man",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8166",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8167": {
+    "name": "Kissy Tina",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8167",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8169": {
+    "name": "Hedonism-Bot",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "cheer"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8169",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8170": {
+    "name": "Drug Cartel Guard",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8170",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8171": {
+    "name": "Anti-Christ",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8171",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8172": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8172",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8173": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8173",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8174": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8174",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8175": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8175",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8176": {
+    "name": "Bill",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8176",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8177": {
+    "name": "Boomhauer",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8177",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8178": {
+    "name": "Dale",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8178",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8179": {
+    "name": "Cotton",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8179",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8180": {
+    "name": "Luanne",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8180",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8181": {
+    "name": "John Redcorn",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8181",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8182": {
+    "name": "Patch Boomhauer",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8182",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8183": {
+    "name": "Smoking Bandit",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8183",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8184": {
+    "name": "Swole Bill",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8184",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8185": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8185",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8186": {
+    "name": "Brian",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8186",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8187": {
+    "name": "Stewie",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8187",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8188": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8188",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8189": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8189",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8190": {
+    "name": "Steve",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8190",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8191": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8191",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8192": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8192",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8193": {
+    "name": "Bender",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8193",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8194": {
+    "name": "Gene",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8194",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8195": {
+    "name": "Louise",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8195",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8196": {
+    "name": "Tina",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8196",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8197": {
+    "name": "Hot Tub",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8197",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8198": {
+    "name": "Cyborg Stan",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8198",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8199": {
+    "name": "Alternate Farnsworth",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8199",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8200": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8200",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8201": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8201",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8202": {
+    "name": "Brian",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8202",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8203": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8203",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8204": {
+    "name": "Amy",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8204",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8205": {
+    "name": "Malory",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8205",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8206": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8206",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8207": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8207",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8208": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8208",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8209": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8209",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8210": {
+    "name": "Brian",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8210",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8211": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8211",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8212": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8212",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8213": {
+    "name": "Tina",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8213",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8214": {
+    "name": "Gene",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8214",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8215": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "bodyguard"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8215",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8216": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8216",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8217": {
+    "name": "Fry",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8217",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8218": {
+    "name": "Leela",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8218",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8219": {
+    "name": "Archer",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8219",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8220": {
+    "name": "Lana",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8220",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8221": {
+    "name": "Mr. Cow",
+    "rarity": "common",
+    "health": "30",
+    "type": "hero",
+    "show": "family guy",
+    "id": "8221",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8222": {
+    "name": "Klaus",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8222",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8223": {
+    "name": "Ernie",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8223",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8224": {
+    "name": "Boomhauer",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8224",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8225": {
+    "name": "Quagmire",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8225",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8226": {
+    "name": "Teddy",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8226",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8227": {
+    "name": "Upskirt Kurt",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8227",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8228": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8228",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8229": {
+    "name": "Greased Up Deaf Guy On Fire",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "cheer"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8229",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8230": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8230",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8231": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8231",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8232": {
+    "name": "Adult Bobby",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8232",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8233": {
+    "name": "Principal Lewis",
+    "rarity": "common",
+    "health": "30",
+    "type": "hero",
+    "show": "archer",
+    "id": "8233",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8234": {
+    "name": "Pam Poovey",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8234",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8235": {
+    "name": "Hermes",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "family guy",
+    "id": "8235",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8236": {
+    "name": "Mort",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8236",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8237": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "bunker"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8237",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8238": {
+    "name": "Anti-Christ",
+    "rarity": "common",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "4",
+        "linkedSkill": "burn"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8238",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8239": {
+    "name": "Mr. Fischoeder",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "crazed"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8239",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8240": {
+    "name": "Beefsquatch",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "6",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8240",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8241": {
+    "name": "Krieger",
+    "rarity": "common",
+    "health": "75",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "cheer"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8241",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8242": {
+    "name": "Young Old Stan",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "bomb"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8242",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8243": {
+    "name": "Francine",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8243",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8244": {
+    "name": "Mort Goldman",
+    "rarity": "common",
+    "health": "85",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "7"
+      },
+      {
+        "name": "give",
+        "value": "7",
+        "linkedSkill": "payback"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8244",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8801": {
+    "name": "Santa",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8801",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8802": {
+    "name": "Kwanzaa Bot",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8802",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8803": {
+    "name": "Menorah Mort",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "2"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8803",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8804": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8804",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8805": {
+    "name": "Dale",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8805",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8806": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8806",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8807": {
+    "name": "Spring Break Lois",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8807",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8808": {
+    "name": "Spring Break Stan",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8808",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8809": {
+    "name": "Party Crasher Bobby",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8809",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8810": {
+    "name": "Food Truck Peter",
+    "rarity": "common",
+    "traits": [
+      "vehicle"
+    ],
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8810",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8811": {
+    "name": "Food Truck Stan",
+    "rarity": "common",
+    "traits": [
+      "vehicle"
+    ],
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8811",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8812": {
+    "name": "BBQ Kahn",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8812",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8813": {
+    "name": "Fighter Pilot Stewie",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8813",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8814": {
+    "name": "Sailor Mr. Fischoedor",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8814",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8815": {
+    "name": "Magical Old Man",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8815",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8816": {
+    "name": "Peter",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8816",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8817": {
+    "name": "Bob",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8817",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8818": {
+    "name": "Bender",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8818",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8819": {
+    "name": "Zombie Chad",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8819",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8820": {
+    "name": "Mombie",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8820",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8821": {
+    "name": "Hanukkah Zombie",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8821",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8822": {
+    "name": "Chicken",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8822",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8823": {
+    "name": "Turkey",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8823",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8824": {
+    "name": "Cyclops",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8824",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8825": {
+    "name": "Santa",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8825",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8826": {
+    "name": "Menorah Mort",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8826",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8827": {
+    "name": "Kwanzaa Bot",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8827",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8828": {
+    "name": "Party Crasher Bobby",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8828",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8829": {
+    "name": "Party Planner Tina",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8829",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8830": {
+    "name": "Slurms MacKenzie",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8830",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8831": {
+    "name": "Louise",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "8831",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8832": {
+    "name": "Boris",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "archer",
+    "id": "8832",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8833": {
+    "name": "Luanne",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8833",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8834": {
+    "name": "Devil Hank",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8834",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8835": {
+    "name": "Devil Bobby",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8835",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8836": {
+    "name": "Robot Devil",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8836",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8837": {
+    "name": "Glurmo",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "futurama",
+    "id": "8837",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8838": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "8838",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "8839": {
+    "name": "Pedro",
+    "rarity": "common",
+    "health": "20",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "american dad",
+    "id": "8839",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9001": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9002": {
+    "name": "Mr. Fortner",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9003": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "13",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9004": {
+    "name": "Ann Richards",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9005": {
+    "name": "Lenore",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9006": {
+    "name": "Bill",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9007": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9007",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9008": {
+    "name": "Dr. Robert Vayzosa",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9008",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9009": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "26",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9009",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9010": {
+    "name": "Cotton",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9010",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9011": {
+    "name": "Michiko",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9011",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9012": {
+    "name": "Junichiro",
+    "rarity": "common",
+    "health": "30",
+    "skills": [
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9012",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9013": {
+    "name": "Boomhauer",
+    "rarity": "common",
+    "health": "40",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "3"
+      },
+      {
+        "name": "payback",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9013",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9014": {
+    "name": "Patch Boomhauer",
+    "rarity": "common",
+    "health": "40",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "4"
+      },
+      {
+        "name": "heal",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9014",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9015": {
+    "name": "Katherine",
+    "rarity": "common",
+    "health": "42",
+    "skills": [
+      {
+        "name": "cheer",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "cripple",
+        "value": "3"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9015",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9016": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9016",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9017": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9017",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9018": {
+    "name": "Alamo Peggy",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "9018",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9019": {
+    "name": "Smoking Bandit",
+    "rarity": "common",
+    "health": "50",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "5"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "gas"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9019",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9020": {
+    "name": "Joseph",
+    "rarity": "common",
+    "health": "50",
+    "skills": [
+      {
+        "name": "cheer all",
+        "value": "4"
+      },
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9020",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9021": {
+    "name": "Peggy",
+    "rarity": "common",
+    "health": "52",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "give",
+        "value": "5",
+        "linkedSkill": "hijack"
+      }
+    ],
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9021",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9022": {
+    "name": "America Dale",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "futurama",
+    "id": "9022",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9023": {
+    "name": "Party Crasher Bobby",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "9023",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9024": {
+    "name": "Archer",
+    "rarity": "common",
+    "health": "5",
+    "type": "hero",
+    "show": "archer",
+    "id": "9024",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "9901": {
+    "name": "Archer",
+    "rarity": "common",
+    "health": "25",
+    "type": "hero",
+    "show": "archer",
+    "id": "9901",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1",
+    "defenseId": "94001"
+  },
+  "10083": {
+    "name": "Menorah Mort",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "family guy",
+    "id": "10083",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "20070": {
+    "name": "Santa",
+    "rarity": "common",
+    "health": "15",
+    "type": "hero",
+    "show": "american dad",
+    "id": "20070",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "115001": {
+    "name": "Grunka Lunka",
+    "rarity": "common",
+    "health": "6",
+    "type": "hero",
+    "show": "futurama",
+    "id": "115001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "115002": {
+    "name": "Glurmo",
+    "rarity": "common",
+    "health": "6",
+    "type": "hero",
+    "show": "futurama",
+    "id": "115002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "115003": {
+    "name": "Slurm Queen",
+    "rarity": "common",
+    "health": "6",
+    "type": "hero",
+    "show": "futurama",
+    "id": "115003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "116001": {
+    "name": "Choo Choo",
+    "rarity": "common",
+    "health": "6",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "116001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "116002": {
+    "name": "Mr. Frond",
+    "rarity": "common",
+    "health": "6",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "116002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "116003": {
+    "name": "Colleen Caviello",
+    "rarity": "common",
+    "health": "6",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "116003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "117001": {
+    "name": "Bertram",
+    "rarity": "common",
+    "health": "3",
+    "type": "hero",
+    "show": "family guy",
+    "id": "117001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "117002": {
+    "name": "Fighter Pilot Stewie",
+    "rarity": "common",
+    "health": "5",
+    "type": "hero",
+    "show": "family guy",
+    "id": "117002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "117003": {
+    "name": "Fighter Pilot Bertram",
+    "rarity": "common",
+    "health": "5",
+    "type": "hero",
+    "show": "family guy",
+    "id": "117003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "117004": {
+    "name": "Mustache Peter",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "family guy",
+    "id": "117004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "117005": {
+    "name": "McStroke Peter",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "family guy",
+    "id": "117005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "117006": {
+    "name": "Mr. Cow",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "family guy",
+    "id": "117006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "118001": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "american dad",
+    "id": "118001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "118002": {
+    "name": "Rapture Jesus",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "american dad",
+    "id": "118002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "118003": {
+    "name": "Anti-Christ",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "american dad",
+    "id": "118003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "119001": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "119001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "119002": {
+    "name": "Mr. Fortner",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "119002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "119003": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "7",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "119003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "215001": {
+    "name": "Grunka Lunka",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "futurama",
+    "id": "215001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "215002": {
+    "name": "Glurmo",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "futurama",
+    "id": "215002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "215003": {
+    "name": "Slurm Queen",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "futurama",
+    "id": "215003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "216001": {
+    "name": "Choo Choo",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "216001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "216002": {
+    "name": "Mr. Frond",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "216002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "216003": {
+    "name": "Colleen Caviello",
+    "rarity": "common",
+    "health": "24",
+    "type": "hero",
+    "show": "bob's burgers",
+    "id": "216003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "217001": {
+    "name": "Bertram",
+    "rarity": "common",
+    "health": "14",
+    "type": "hero",
+    "show": "family guy",
+    "id": "217001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "217002": {
+    "name": "Fighter Pilot Stewie",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "family guy",
+    "id": "217002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "217003": {
+    "name": "Fighter Pilot Bertram",
+    "rarity": "common",
+    "health": "20",
+    "type": "hero",
+    "show": "family guy",
+    "id": "217003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "217004": {
+    "name": "Mustache Peter",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "family guy",
+    "id": "217004",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "217005": {
+    "name": "McStroke Peter",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "family guy",
+    "id": "217005",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "217006": {
+    "name": "Mr. Cow",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "family guy",
+    "id": "217006",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "218001": {
+    "name": "Stan",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "american dad",
+    "id": "218001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "218002": {
+    "name": "Rapture Jesus",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "american dad",
+    "id": "218002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "218003": {
+    "name": "Anti-Christ",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "american dad",
+    "id": "218003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "219001": {
+    "name": "Bobby",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "219001",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "219002": {
+    "name": "Mr. Fortner",
+    "rarity": "common",
+    "health": "28",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "219002",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
+  },
+  "219003": {
+    "name": "Hank",
+    "rarity": "common",
+    "health": "26",
+    "type": "hero",
+    "show": "king of the hill",
+    "id": "219003",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    },
+    "commander": "1"
   }
 }
