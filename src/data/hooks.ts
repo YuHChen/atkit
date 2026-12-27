@@ -1,43 +1,8 @@
 import { useEffect, useState } from "react";
 import { CachedRawAnimationThrowdown } from "./api";
 import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
-import { CardSet, parseCardSet } from "./core/cardSet";
-import { CardType, parseCardType } from "./core/cardType";
-import { parseRarity, Rarity } from "./core/rarity";
-import { parseShow, Show } from "./core/show";
-import { parseSkills, Skill } from "./core/skill";
-import { parseTraits, Trait } from "./core/trait";
+import { Card, parseCard } from "./core/card";
 import { handleJson, toString } from "./jsonUtils";
-
-export interface Card {
-  // primary props (card face)
-  name: string;
-  rarity: Rarity;
-  traits?: Trait[];
-
-  attack?: string;
-  health?: string;
-
-  skills?: Skill[];
-
-  // secondary props (additional details)
-  type: CardType;
-  show: Show;
-
-  // meta props
-  id: string;
-  set: CardSet;
-
-  character?: string;
-
-  comboId?: string;
-
-  commander?: string;
-  defenseId?: string;
-
-  linkedId?: string;
-  hidden?: string;
-}
 
 export type CardsIndex = Map<Card["id"], Card>;
 
@@ -51,49 +16,8 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
           cardData.forEach((cardDatum) =>
             handleJson(cardDatum, {
               object: (card) => {
-                const id = toString(card.id);
-                const set = parseCardSet(card);
-                const type = parseCardType(card, set);
-
-                transformed.set(id, {
-                  // primary props (card face)
-                  name: toString(card.name),
-                  rarity: parseRarity(card),
-                  traits: parseTraits(card),
-
-                  attack: card.attack ? toString(card.attack) : undefined,
-                  health: card.health ? toString(card.health) : undefined,
-
-                  skills: parseSkills(card, type),
-
-                  // secondary props (additional details)
-                  type,
-                  show: parseShow(card),
-
-                  // meta props
-                  id,
-                  set,
-
-                  character: card.character
-                    ? toString(card.character)
-                    : undefined,
-
-                  comboId: card.combo_card_id
-                    ? toString(card.combo_card_id)
-                    : undefined,
-
-                  commander: card.commander
-                    ? toString(card.commander)
-                    : undefined,
-                  defenseId: card.defense_card_id
-                    ? toString(card.defense_card_id)
-                    : undefined,
-
-                  linkedId: card.linked_card_id
-                    ? toString(card.linked_card_id)
-                    : undefined,
-                  hidden: card.hidden ? toString(card.hidden) : undefined,
-                } satisfies Card);
+                const parsedCard = parseCard(card);
+                transformed.set(parsedCard.id, parsedCard);
               },
             }),
           ),

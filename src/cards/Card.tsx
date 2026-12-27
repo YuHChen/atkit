@@ -1,6 +1,6 @@
 import React from "react";
 import { Card, ListGroup, ListGroupItem } from "react-bootstrap";
-import { Card as CardProps } from "../data/hooks";
+import { Card as CardProps } from "../data/core/card";
 
 export type CardRenderProps = CardProps;
 

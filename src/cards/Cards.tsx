@@ -1,6 +1,6 @@
 import React from "react";
 import { Stack } from "react-bootstrap";
-import { Card as CardProps } from "../data/hooks";
+import { Card as CardProps } from "../data/core/card";
 import Loading from "../data/Loading";
 import Wip from "../Wip";
 import Card from "./Card";
