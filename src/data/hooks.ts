@@ -4,40 +4,7 @@ import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
 import { parseRarity, Rarity } from "./core/rarity";
 import { handleJson, toString } from "./jsonUtils";
 import { Json } from "./types";
-
-const TRAITS = [
-  "food",
-  "vehicle",
-  "drunk",
-  "educated",
-  "hyper",
-  "rich",
-  "athletic",
-  "artistic",
-  "armed",
-  "disguised",
-  "fighter",
-  "musical",
-  "animal",
-  "toy",
-  "unknown",
-] as const;
-type Trait = (typeof TRAITS)[number];
-const toTrait = (input: Json): Trait =>
-  TRAITS.find((trait) => trait === toString(input)) ?? "unknown";
-const toTraits = (json: Json): Trait[] => {
-  let traits: Trait[] = [];
-
-  handleJson(json, {
-    primative: (primative) => traits.push(toTrait(primative)),
-    array: (array) => {
-      const transformedTraits = array.map((trait) => toTrait(trait));
-      traits = traits.concat(transformedTraits);
-    },
-  });
-
-  return traits;
-};
+import { parseTrait, parseTraits, Trait } from "./core/trait";
 
 const SKILL_MAPPING = {
   // common skills
@@ -88,7 +55,7 @@ const toSkill = (input: Json): Skill["name"] => {
 };
 const toModifier = (input: Json): Skill["modifier"] => {
   const show = toShow(input);
-  return show === "unknown" ? toTrait(input) : show;
+  return show === "unknown" ? parseTrait(input) : show;
 };
 const toSkills = (json: Json, type: CardType): Skill[] => {
   const skills: Skill[] = [];
@@ -242,7 +209,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
                   // primary props (card face)
                   name: toString(card.name),
                   rarity: parseRarity(card),
-                  traits: card.trait ? toTraits(card.trait) : undefined,
+                  traits: parseTraits(card),
 
                   attack: card.attack ? toString(card.attack) : undefined,
                   health: card.health ? toString(card.health) : undefined,
