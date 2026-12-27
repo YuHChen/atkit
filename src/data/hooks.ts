@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { CachedRawAnimationThrowdown } from "./api";
 import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
+import { CardSet, parseCardSet } from "./core/cardSet";
 import { parseRarity, Rarity } from "./core/rarity";
+import { parseTrait, parseTraits, Trait } from "./core/trait";
 import { handleJson, toString } from "./jsonUtils";
 import { Json } from "./types";
-import { parseTrait, parseTraits, Trait } from "./core/trait";
 
 const SKILL_MAPPING = {
   // common skills
@@ -127,38 +128,6 @@ const toShow = (input: Json): Show => {
   return isShowKey(key) ? SHOW_MAPPING[key] : "unknown";
 };
 
-export interface CardSet {
-  id: string;
-  desc: string;
-}
-const SET_DESCS: Record<string, string> = {
-  "1": "characters and objects",
-  "2": "characters and objects",
-  "3": "characters and objects",
-
-  "1001": "combos",
-  "1002": "combos",
-
-  "3001": "power cards",
-  "3002": "power cards",
-  "3004": "power cards",
-
-  "5000": "heroes",
-  "6000": "defense cards",
-
-  "7000": "non-premium mythic characters",
-  "7001": "premium mythic characters",
-  "7002": "mythic objects",
-  "7003": "mythic objects",
-
-  "9000": "giggity watts",
-  "9999": "hidden",
-};
-const toCardSet = (input: string): CardSet => ({
-  id: input,
-  desc: SET_DESCS[input],
-});
-
 export interface Card {
   // primary props (card face)
   name: string;
@@ -202,7 +171,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
             handleJson(cardDatum, {
               object: (card) => {
                 const id = toString(card.id);
-                const set = toCardSet(toString(card.set));
+                const set = parseCardSet(card);
                 const type = toCardType(toString(card.card_type), set);
 
                 transformed.set(id, {
