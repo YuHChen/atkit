@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { CachedRawAnimationThrowdown } from "./api";
 import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
-import { Card, parseCard } from "./core/card";
+import { Card, CardsIndex, parseCard } from "./core/card";
+import { parseRecipe, Recipe } from "./core/recipe";
 import { handleJson, toString } from "./jsonUtils";
-
-export type CardsIndex = Map<Card["id"], Card>;
 
 const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
   const transformed: CardsIndex = new Map();
@@ -53,33 +52,6 @@ const useCardsData = (
   return index ? [...index.values()] : undefined;
 };
 
-const RECIPE_INGREDIENT_KEYS = [
-  "name",
-  "rarity",
-  "attack",
-  "health",
-  "skills",
-  "id",
-] as const;
-type RecipeIngredientKey = (typeof RECIPE_INGREDIENT_KEYS)[number];
-export type RecipeIngredient = Pick<Card, RecipeIngredientKey>;
-const pick = <T extends object, K extends keyof T>(
-  obj: T,
-  keys: readonly K[],
-): Pick<T, K> => {
-  const keySet = new Set<PropertyKey>(keys);
-  return Object.fromEntries(
-    Object.entries(obj).filter(([key]) => keySet.has(key)),
-  ) as Pick<T, K>;
-};
-const toRecipeIngredient = (card: Card): RecipeIngredient =>
-  pick(card, RECIPE_INGREDIENT_KEYS);
-
-export interface Recipe {
-  character: RecipeIngredient;
-  object: RecipeIngredient;
-}
-
 export interface Combo {
   // primary props (combo face)
   name: string;
@@ -111,25 +83,9 @@ const transformCombosResultToCombosIndex =
                 id: key,
               }));
 
-              const [first, second] = recipe
-                .split("~")
-                .map((key) => cardsIndex.get(key));
-
-              if (first && second) {
-                if (first.type === "character" && second.type === "object") {
-                  combo.recipes.push({
-                    character: toRecipeIngredient(first),
-                    object: toRecipeIngredient(second),
-                  });
-                } else if (
-                  second.type === "character" &&
-                  first.type === "object"
-                ) {
-                  combo.recipes.push({
-                    character: toRecipeIngredient(second),
-                    object: toRecipeIngredient(first),
-                  });
-                }
+              const parsedRecipe = parseRecipe(recipe, cardsIndex);
+              if (parsedRecipe) {
+                combo.recipes.push(parsedRecipe);
               }
 
               transformed.set(id, combo);

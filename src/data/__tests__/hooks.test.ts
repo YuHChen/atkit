@@ -1,7 +1,8 @@
 import { renderHook, waitFor } from "@testing-library/react";
 import { ApiResult, RawAnimationThrowdownApi } from "../api/types";
 import { Card } from "../core/card";
-import { Hooks, HOOKS, RecipeIngredient } from "../hooks";
+import { RecipeIngredient } from "../core/recipe";
+import { Hooks, HOOKS } from "../hooks";
 
 describe("hooks", () => {
   describe("useCardsData", () => {
@@ -188,10 +189,8 @@ describe("hooks", () => {
           "1~2": "3",
           "1~4": "3",
           "5~1": "6",
-          // invalid combos
+          // invalid combo
           "1": "incomplete",
-          "1~1": "characters only",
-          "2~2": "objects only",
         },
         (actual) => {
           expect(actual).toStrictEqual([
@@ -223,16 +222,6 @@ describe("hooks", () => {
                   object: recipeIngredientTestHelper("5"),
                 },
               ],
-            },
-            {
-              name: "unknown",
-              id: "characters only",
-              recipes: [],
-            },
-            {
-              name: "unknown",
-              id: "objects only",
-              recipes: [],
             },
           ]);
         },

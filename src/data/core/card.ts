@@ -79,3 +79,5 @@ export const parseCard = (card: JsonObject): Card => {
     hidden: parseOptionalString(card, "hidden"),
   };
 };
+
+export type CardsIndex = Map<Card["id"], Card>;
