@@ -4,88 +4,10 @@ import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
 import { CardSet, parseCardSet } from "./core/cardSet";
 import { CardType, parseCardType } from "./core/cardType";
 import { parseRarity, Rarity } from "./core/rarity";
-import { parseShow, parseShowJson, Show } from "./core/show";
-import { parseTraitJson, parseTraits, Trait } from "./core/trait";
+import { parseShow, Show } from "./core/show";
+import { parseSkills, Skill } from "./core/skill";
+import { parseTraits, Trait } from "./core/trait";
 import { handleJson, toString } from "./jsonUtils";
-import { Json } from "./types";
-
-const SKILL_MAPPING = {
-  // common skills
-  pierce: "jab",
-  strike: "punch",
-  armored: "sturdy",
-  counter: "payback",
-  weaken: "cripple",
-  weakenall: "cripple all",
-  poison: "gas",
-  barrier: "shield",
-  barrierall: "shield all",
-  invigorate: "boost",
-  outlast: "recover",
-  rally: "cheer",
-  rallyall: "cheer all",
-  heal: "heal",
-  healall: "heal all",
-  leech: "leech",
-  inspire: "motivate",
-  shrapnel: "bomb",
-  berserk: "crazed",
-  hijack: "hijack",
-  bodyguard: "bodyguard",
-  enlarge: "enlarge",
-  bunker: "bunker",
-  burn: "burn",
-  backslap: "backslap",
-  enrage: "enrage",
-
-  // hero only skills
-  give: "give",
-  giveall: "give all",
-  globalhealth: "global health",
-} as const;
-type SkillKey = keyof typeof SKILL_MAPPING;
-type SkillName = (typeof SKILL_MAPPING)[SkillKey] | "unknown";
-interface Skill {
-  name: SkillName;
-  value: string;
-  linkedSkill?: SkillName;
-  modifier?: Trait | Show;
-}
-const isSkillKey = (key: string): key is SkillKey => key in SKILL_MAPPING;
-const toSkill = (input: Json): Skill["name"] => {
-  const key = toString(input);
-  return isSkillKey(key) ? SKILL_MAPPING[key] : "unknown";
-};
-const toModifier = (input: Json): Skill["modifier"] => {
-  const show = parseShowJson(input);
-  return show === "unknown" ? parseTraitJson(input) : show;
-};
-const toSkills = (json: Json, type: CardType): Skill[] => {
-  const skills: Skill[] = [];
-
-  handleJson(json, {
-    primative: (primative) =>
-      skills.push({
-        name: toSkill(toString(primative)),
-        value: "unknown",
-      }),
-    array: (array) =>
-      array.map((skill) =>
-        handleJson(skill, {
-          object: (skillObj) => {
-            skills.push({
-              name: toSkill(skillObj.id),
-              value: type === "combo" ? "*" : toString(skillObj.x),
-              linkedSkill: skillObj.s ? toSkill(skillObj.s) : undefined,
-              modifier: skillObj.y ? toModifier(skillObj.y) : undefined,
-            });
-          },
-        }),
-      ),
-  });
-
-  return skills;
-};
 
 export interface Card {
   // primary props (card face)
@@ -142,7 +64,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
                   attack: card.attack ? toString(card.attack) : undefined,
                   health: card.health ? toString(card.health) : undefined,
 
-                  skills: card.skill ? toSkills(card.skill, type) : undefined,
+                  skills: parseSkills(card, type),
 
                   // secondary props (additional details)
                   type,
