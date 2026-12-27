@@ -3,6 +3,7 @@ import { Card, CardsIndex } from "./card";
 const RECIPE_INGREDIENT_KEYS = [
   "name",
   "rarity",
+  "traits",
   "attack",
   "health",
   "skills",

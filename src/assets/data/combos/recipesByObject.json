@@ -1,0 +1,26 @@
+{
+  "obj1": {
+    "cha1": {
+      "name": "com 1",
+      "type": "combo",
+      "show": "american dad",
+      "id": "com1",
+      "set": {
+        "id": "1001",
+        "desc": "combos"
+      }
+    }
+  },
+  "obj2": {
+    "cha1": {
+      "name": "com 1",
+      "type": "combo",
+      "show": "american dad",
+      "id": "com1",
+      "set": {
+        "id": "1001",
+        "desc": "combos"
+      }
+    }
+  }
+}

@@ -161,6 +161,7 @@ describe("hooks", () => {
     const recipeIngredientTestHelper = (id: Card["id"]): RecipeIngredient => ({
       name: "undefined",
       rarity: "unknown",
+      traits: undefined,
 
       attack: undefined,
       health: undefined,

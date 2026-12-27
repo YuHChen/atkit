@@ -22,7 +22,7 @@ async function main() {
   await writer.writeByType("powerCards.json", "power");
 
   await writer.writeByType("heroes.json", "hero");
-};
+}
 
 function readCards(_src: string): CardsIndex {
   return new Map([
@@ -123,9 +123,7 @@ class CardsWriter {
 
     const data = JSON.stringify(
       Object.fromEntries(
-        this.cards.entries().filter(([_, card]) =>
-          card.type === cardType
-        ),
+        this.cards.entries().filter(([_, card]) => card.type === cardType),
       ),
       null,
       2,

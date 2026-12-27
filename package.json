@@ -52,7 +52,7 @@
     "data:cards:build": "rm -rf src/assets/data/cards && npx tsx src/data/build/cards.ts src/assets/data/cards.json src/assets/data/cards",
     "data:combos": "npm run data:combos:download && npm run data:combos:build",
     "data:combos:download": "curl https://cb-cdn.synapsegames.com/data/combos_c24d7fb814bee75a2f3cb1acabe81b82.json | python -m json.tool > src/assets/data/combos.json",
-    "data:combos:build": "npx tsx src/data/build/combos.ts src/assets/data/combos.json src/assets/data/combos",
+    "data:combos:build": "rm -rf src/assets/data/combos && npx tsx src/data/build/combos.ts src/assets/data/combos.json src/assets/data/combos",
     "postinstall": "mkdir -p src/assets/js/ && cp -a node_modules/@highlightjs/ src/assets/js/@highlightjs/",
     "clean": "rm -rf {build,coverage,node_modules,src/assets/js}",
     "check": "npm run style && npm run test:coverage",

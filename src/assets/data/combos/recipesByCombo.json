@@ -1,0 +1,38 @@
+{
+  "com1": {
+    "name": "com 1",
+    "type": "combo",
+    "show": "american dad",
+    "recipes": [
+      {
+        "character": {
+          "name": "cha 1",
+          "rarity": "common",
+          "id": "cha1"
+        },
+        "object": {
+          "name": "obj 1",
+          "rarity": "common",
+          "id": "obj1"
+        }
+      },
+      {
+        "character": {
+          "name": "cha 1",
+          "rarity": "common",
+          "id": "cha1"
+        },
+        "object": {
+          "name": "obj 2",
+          "rarity": "rare",
+          "id": "obj2"
+        }
+      }
+    ],
+    "id": "com1",
+    "set": {
+      "id": "1001",
+      "desc": "combos"
+    }
+  }
+}
