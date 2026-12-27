@@ -1,6 +1,7 @@
 import { mkdirSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import { CardsIndex, parseCard } from "../core/card";
 import { CardType } from "../core/cardType";
 import { handleJson } from "../jsonUtils";
@@ -26,7 +27,7 @@ async function main() {
   await writer.writeByType("heroes.json", "hero");
 }
 
-async function readCards(src: string): Promise<CardsIndex> {
+export async function readCards(src: string): Promise<CardsIndex> {
   const rawData = JSON.parse(await readFile(src, "utf-8")) as JsonObject;
 
   const index: CardsIndex = new Map();
@@ -74,4 +75,6 @@ class CardsWriter {
   }
 }
 
-await main();
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  await main();
+}

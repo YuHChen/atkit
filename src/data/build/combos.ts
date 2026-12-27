@@ -1,17 +1,23 @@
 import { mkdirSync } from "node:fs";
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import { Card } from "../core/card";
-import { Combo, CombosIndex } from "../core/combo";
+import { Combo, ComboParser, CombosIndex } from "../core/combo";
+import { handleJson } from "../jsonUtils";
+import { JsonObject } from "../types";
+import { readCards } from "./cards";
 
 async function main() {
-  const src = resolve(process.argv[2]);
-  const destDir = resolve(process.argv[3]);
+  const combosSrc = resolve(process.argv[2]);
+  const cardsSrc = resolve(process.argv[3]);
+  const destDir = resolve(process.argv[4]);
 
-  console.log(`src: ${src}`);
+  console.log(`combos src: ${combosSrc}`);
+  console.log(`cards src: ${cardsSrc}`);
   console.log(`dest dir: ${destDir}`);
 
-  const combos = readCombos(src);
+  const combos = await readCombos(combosSrc, cardsSrc);
 
   const writer = new CombosWriter(destDir, combos);
 
@@ -20,66 +26,42 @@ async function main() {
   await writer.writeRecipesByObject();
 }
 
-function readCombos(_src: string): CombosIndex {
-  return new Map([
-    [
-      "com1",
-      {
-        name: "com 1",
+async function readCombos(
+  combosSrc: string,
+  cardsSrc: string,
+): Promise<CombosIndex> {
+  const cardsIndex = await readCards(cardsSrc);
 
-        type: "combo",
-        show: "american dad",
+  const parser: ComboParser = new ComboParser(cardsIndex);
+  const index: CombosIndex = new Map();
 
-        recipes: [
-          {
-            character: {
-              name: "cha 1",
-              rarity: "common",
+  const rawCombosData = JSON.parse(
+    await readFile(combosSrc, "utf-8"),
+  ) as JsonObject;
 
-              id: "cha1",
-            },
-            object: {
-              name: "obj 1",
-              rarity: "common",
-
-              id: "obj1",
-            },
+  handleJson(rawCombosData, {
+    object: (obj) => {
+      for (const [recipe, combo] of Object.entries(obj)) {
+        handleJson(combo, {
+          primative: (rawId) => {
+            parser.addRecipe(
+              index.getOrInsertComputed(parser.id(rawId), (key) =>
+                parser.create(key),
+              ),
+              recipe,
+            );
           },
-          {
-            character: {
-              name: "cha 1",
-              rarity: "common",
+        });
+      }
+    },
+  });
 
-              id: "cha1",
-            },
-            object: {
-              name: "obj 2",
-              rarity: "rare",
-
-              id: "obj2",
-            },
-          },
-        ],
-
-        id: "com1",
-        set: {
-          id: "1001",
-          desc: "combos",
-        },
-      },
-    ],
-  ]);
+  return index;
 }
 
 class CombosWriter {
-  private characterCombosIndex?: Map<
-    Card["id"],
-    Map<Card["id"], Omit<Combo, "recipes">>
-  >;
-  private objectCombosIndex?: Map<
-    Card["id"],
-    Map<Card["id"], Omit<Combo, "recipes">>
-  >;
+  private characterCombosIndex?: Map<Card["id"], Map<Card["id"], Combo["id"]>>;
+  private objectCombosIndex?: Map<Card["id"], Map<Card["id"], Combo["id"]>>;
 
   constructor(
     private readonly destDir: string,
@@ -90,7 +72,17 @@ class CombosWriter {
   }
 
   public async writeRecipesByCombo() {
-    await this.write("recipesByCombo.json", this.combos.entries());
+    await this.write(
+      "recipesByCombo.json",
+      this.combos
+        .entries()
+        .map(([id, combo]) => [
+          id,
+          combo.recipes.map(
+            (recipe) => `c::${recipe.character.id}~o::${recipe.object.id}`,
+          ),
+        ]),
+    );
   }
 
   public async writeRecipesByCharacter() {
@@ -148,7 +140,7 @@ class CombosWriter {
     this.objectCombosIndex = new Map();
 
     for (const [_, combo] of this.combos) {
-      const { recipes: _recipes, ...comboFacade } = combo;
+      const { id: comboId, ..._rest } = combo;
 
       for (const { character, object } of combo.recipes) {
         const characterObjectCombos =
@@ -156,17 +148,19 @@ class CombosWriter {
             character.id,
             () => new Map(),
           );
-        characterObjectCombos.set(object.id, comboFacade);
+        characterObjectCombos.set(object.id, comboId);
 
         const objectCharacterCombos =
           this.objectCombosIndex.getOrInsertComputed(
             object.id,
             () => new Map(),
           );
-        objectCharacterCombos.set(character.id, comboFacade);
+        objectCharacterCombos.set(character.id, comboId);
       }
     }
   }
 }
 
-await main();
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  await main();
+}
