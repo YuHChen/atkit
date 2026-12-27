@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import { CachedRawAnimationThrowdown } from "./api";
 import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
 import { Card, CardsIndex, parseCard } from "./core/card";
-import { parseRecipe, Recipe } from "./core/recipe";
-import { handleJson, toString } from "./jsonUtils";
+import { Combo, ComboParser, CombosIndex } from "./core/combo";
+import { handleJson } from "./jsonUtils";
 
 const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
   const transformed: CardsIndex = new Map();
@@ -52,22 +52,10 @@ const useCardsData = (
   return index ? [...index.values()] : undefined;
 };
 
-export interface Combo {
-  // primary props (combo face)
-  name: string;
-
-  // secondary props (additional details)
-  recipes: Recipe[];
-
-  // meta props
-  id: string;
-}
-
-export type CombosIndex = Map<Combo["id"], Combo>;
-
 const transformCombosResultToCombosIndex =
   (cardsIndex: CardsIndex) =>
   (result: ApiResult): CombosIndex => {
+    const parser: ComboParser = new ComboParser(cardsIndex);
     const transformed: CombosIndex = new Map();
 
     handleJson(result ?? {}, {
@@ -75,20 +63,12 @@ const transformCombosResultToCombosIndex =
         for (const [recipe, combo] of Object.entries(obj)) {
           handleJson(combo, {
             primative: (rawId) => {
-              const id = toString(rawId).replace("|", "");
-
-              const combo = transformed.getOrInsertComputed(id, (key) => ({
-                name: cardsIndex.get(key)?.name ?? "unknown",
-                recipes: [],
-                id: key,
-              }));
-
-              const parsedRecipe = parseRecipe(recipe, cardsIndex);
-              if (parsedRecipe) {
-                combo.recipes.push(parsedRecipe);
-              }
-
-              transformed.set(id, combo);
+              parser.addRecipe(
+                transformed.getOrInsertComputed(parser.id(rawId), (key) =>
+                  parser.create(key),
+                ),
+                recipe,
+              );
             },
           });
         }

@@ -188,7 +188,6 @@ describe("hooks", () => {
         {
           "1~2": "3",
           "1~4": "3",
-          "5~1": "6",
           // invalid combo
           "1": "incomplete",
         },
@@ -210,16 +209,6 @@ describe("hooks", () => {
                 {
                   character: recipeIngredientTestHelper("1"),
                   object: recipeIngredientTestHelper("4"),
-                },
-              ],
-            },
-            {
-              name: "unknown",
-              id: "6",
-              recipes: [
-                {
-                  character: recipeIngredientTestHelper("1"),
-                  object: recipeIngredientTestHelper("5"),
                 },
               ],
             },

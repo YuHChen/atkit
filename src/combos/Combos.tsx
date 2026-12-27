@@ -1,6 +1,6 @@
 import React from "react";
 import { Stack } from "react-bootstrap";
-import { Combo as ComboProps } from "../data/hooks";
+import { Combo as ComboProps } from "../data/core/combo";
 import Loading from "../data/Loading";
 import Wip from "../Wip";
 import Combo from "./Combo";

@@ -1,6 +1,6 @@
 import React from "react";
 import { Card, ListGroup, ListGroupItem } from "react-bootstrap";
-import { Combo as ComboProps } from "../data/hooks";
+import { Combo as ComboProps } from "../data/core/combo";
 
 export type ComboRenderProps = ComboProps;
 
