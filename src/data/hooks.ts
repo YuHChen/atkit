@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { CachedRawAnimationThrowdown } from "./api";
 import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
 import { CardSet, parseCardSet } from "./core/cardSet";
+import { CardType, parseCardType } from "./core/cardType";
 import { parseRarity, Rarity } from "./core/rarity";
 import { parseShow, parseShowJson, Show } from "./core/show";
 import { parseTraitJson, parseTraits, Trait } from "./core/trait";
@@ -86,32 +87,6 @@ const toSkills = (json: Json, type: CardType): Skill[] => {
   return skills;
 };
 
-const CARD_TYPE_MAPPING = {
-  character: "character",
-  object: "object",
-  final_form: "power",
-
-  // set based overloads
-  combos: "combo",
-  heroes: "hero",
-  "defense cards": "defense",
-  "giggity watts": "giggitywatts",
-  hidden: "hidden",
-} as const;
-type CardTypeKey = keyof typeof CARD_TYPE_MAPPING;
-type CardType = (typeof CARD_TYPE_MAPPING)[CardTypeKey] | "unknown";
-const isCardTypeKey = (key: string): key is CardTypeKey =>
-  key in CARD_TYPE_MAPPING;
-const toCardType = (input: string, set: CardSet): CardType => {
-  if (isCardTypeKey(set.desc)) {
-    return CARD_TYPE_MAPPING[set.desc];
-  } else if (isCardTypeKey(input)) {
-    return CARD_TYPE_MAPPING[input];
-  } else {
-    return "unknown";
-  }
-};
-
 export interface Card {
   // primary props (card face)
   name: string;
@@ -156,7 +131,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
               object: (card) => {
                 const id = toString(card.id);
                 const set = parseCardSet(card);
-                const type = toCardType(toString(card.card_type), set);
+                const type = parseCardType(card, set);
 
                 transformed.set(id, {
                   // primary props (card face)
