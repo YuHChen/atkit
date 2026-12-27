@@ -25,6 +25,7 @@ export default defineConfig({
         "src/assets/js/**",
         "src/devtools/**",
         "src/data/api/mocks/**",
+        "src/data/build/**",
         "**/types.ts",
         ...coverageConfigDefaults.exclude
       ],
