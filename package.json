@@ -49,7 +49,7 @@
     "data": "mkdir -p src/assets/data/ && npm run data:cards && npm run data:combos",
     "data:cards": "npm run data:cards:download && npm run data:cards:build",
     "data:cards:download": "curl https://cb-cdn.synapsegames.com/data/cards_4432720df69433df73df49236240a736.json | python -m json.tool > src/assets/data/cards.json",
-    "data:cards:build": "npx tsx src/data/build/cards.ts src/assets/data/cards.json src/assets/data/cards",
+    "data:cards:build": "rm -rf src/assets/data/cards && npx tsx src/data/build/cards.ts src/assets/data/cards.json src/assets/data/cards",
     "data:combos": "npm run data:combos:download && npm run data:combos:build",
     "data:combos:download": "curl https://cb-cdn.synapsegames.com/data/combos_c24d7fb814bee75a2f3cb1acabe81b82.json | python -m json.tool > src/assets/data/combos.json",
     "data:combos:build": "npx tsx src/data/build/combos.ts src/assets/data/combos.json src/assets/data/combos",

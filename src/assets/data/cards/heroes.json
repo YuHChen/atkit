@@ -1,0 +1,13 @@
+{
+  "her1": {
+    "name": "her 1",
+    "rarity": "common",
+    "type": "hero",
+    "show": "american dad",
+    "id": "her1",
+    "set": {
+      "id": "5000",
+      "desc": "heroes"
+    }
+  }
+}

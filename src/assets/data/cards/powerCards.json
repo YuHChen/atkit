@@ -1,0 +1,13 @@
+{
+  "pow1": {
+    "name": "pow 1",
+    "rarity": "common",
+    "type": "power",
+    "show": "american dad",
+    "id": "pow1",
+    "set": {
+      "id": "3001",
+      "desc": "power cards"
+    }
+  }
+}

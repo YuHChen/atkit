@@ -1,0 +1,13 @@
+{
+  "obj1": {
+    "name": "obj 1",
+    "rarity": "common",
+    "type": "object",
+    "show": "american dad",
+    "id": "obj1",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    }
+  }
+}

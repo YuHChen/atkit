@@ -1,0 +1,13 @@
+{
+  "com1": {
+    "name": "com 1",
+    "rarity": "common",
+    "type": "combo",
+    "show": "american dad",
+    "id": "com1",
+    "set": {
+      "id": "1001",
+      "desc": "combos"
+    }
+  }
+}
