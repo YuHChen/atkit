@@ -1,16 +1,32 @@
 import { Handlers, toString } from "../jsonUtils";
-import { CardsIndex } from "./card";
+import { Card, CardsIndex } from "./card";
 import { parseRecipe, Recipe } from "./recipe";
 
-export interface Combo {
+export interface Combo extends Pick<
+  Card,
   // primary props (combo face)
-  name: string;
+  | "name"
+  | "traits"
+
+  // (to avoid formatter removing new line above)
+  | "skills"
 
   // secondary props (additional details)
-  recipes: Recipe[];
+  | "type"
+  | "show"
 
   // meta props
-  id: string;
+  | "id"
+  | "set"
+> {
+  // combo specific primary props (combo face)
+  // N/A
+
+  // combo specific secondary props (additional details)
+  recipes: Recipe[];
+
+  // combo specific meta props
+  // N/A
 }
 
 export class ComboParser {
@@ -21,10 +37,34 @@ export class ComboParser {
   }
 
   public create(id: string): Combo {
+    const combo = this.cardsIndex.get(id);
+
     return {
-      name: this.cardsIndex.get(id)?.name ?? "unknown",
+      // primary props (combo face)
+      name: combo?.name ?? "unknown",
+      traits: combo?.traits,
+
+      skills: combo?.skills,
+
+      // combo specific primary props (combo face)
+      // N/A
+
+      // secondary props (additional details)
+      type: combo?.type ?? "unknown",
+      show: combo?.show ?? "unknown",
+
+      // combo specific secondary props (additional details)
       recipes: [],
+
+      // meta props
       id,
+      set: combo?.set ?? {
+        id: "unknown",
+        desc: "unknown",
+      },
+
+      // combo specific meta props
+      // N/A
     };
   }
 

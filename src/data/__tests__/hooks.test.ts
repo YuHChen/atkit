@@ -195,12 +195,30 @@ describe("hooks", () => {
           expect(actual).toStrictEqual([
             {
               name: "unknown",
-              id: "incomplete",
+              traits: undefined,
+
+              skills: undefined,
+
+              type: "unknown",
+              show: "unknown",
+
               recipes: [],
+
+              id: "incomplete",
+              set: {
+                id: "unknown",
+                desc: "unknown",
+              },
             },
             {
               name: "undefined",
-              id: "3",
+              traits: undefined,
+
+              skills: undefined,
+
+              type: "unknown",
+              show: "unknown",
+
               recipes: [
                 {
                   character: recipeIngredientTestHelper("1"),
@@ -211,6 +229,12 @@ describe("hooks", () => {
                   object: recipeIngredientTestHelper("4"),
                 },
               ],
+
+              id: "3",
+              set: {
+                id: "undefined",
+                desc: undefined,
+              },
             },
           ]);
         },

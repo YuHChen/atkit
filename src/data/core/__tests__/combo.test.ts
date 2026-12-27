@@ -70,16 +70,40 @@ describe("combo", () => {
       test("returns default combo given id does not exist", () => {
         expect(parser.create("does not exist")).toEqual({
           name: "unknown",
+          traits: undefined,
+
+          skills: undefined,
+
+          type: "unknown",
+          show: "unknown",
+
           recipes: [],
+
           id: "does not exist",
+          set: {
+            id: "unknown",
+            desc: "unknown",
+          },
         });
       });
 
       test("returns combo given id exists", () => {
         expect(parser.create("3")).toEqual({
           name: "test 3",
+          traits: undefined,
+
+          skills: undefined,
+
+          type: "combo",
+          show: "american dad",
+
           recipes: [],
+
           id: "3",
+          set: {
+            id: "test",
+            desc: "test set",
+          },
         });
       });
     });
@@ -88,8 +112,17 @@ describe("combo", () => {
       test("does not add recipe given invalid recipe", () => {
         const combo: Combo = {
           name: "test",
+
+          type: "combo",
+          show: "american dad",
+
           recipes: [],
+
           id: "test",
+          set: {
+            id: "test",
+            desc: "test set",
+          },
         };
         parser.addRecipe(combo, "1~1");
         expect(combo.recipes).toHaveLength(0);
@@ -98,8 +131,17 @@ describe("combo", () => {
       test("adds recipe given valid recipe", () => {
         const combo: Combo = {
           name: "test",
+
+          type: "combo",
+          show: "american dad",
+
           recipes: [],
+
           id: "test",
+          set: {
+            id: "test",
+            desc: "test set",
+          },
         };
         parser.addRecipe(combo, "1~2");
         expect(combo.recipes).toContainEqual({
