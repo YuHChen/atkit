@@ -21,7 +21,7 @@ const TRAITS = [
 
 export type Trait = (typeof TRAITS)[number];
 
-export const parseTrait = (input: Json): Trait =>
+export const parseTraitJson = (input: Json): Trait =>
   TRAITS.find((trait) => trait === toString(input)) ?? "unknown";
 
 export const parseTraits = (card: JsonObject): Trait[] | undefined => {
@@ -32,9 +32,9 @@ export const parseTraits = (card: JsonObject): Trait[] | undefined => {
   let traits: Trait[] = [];
 
   handleJson(card.trait, {
-    primative: (primative) => traits.push(parseTrait(primative)),
+    primative: (primative) => traits.push(parseTraitJson(primative)),
     array: (array) => {
-      const transformedTraits = array.map((trait) => parseTrait(trait));
+      const transformedTraits = array.map((trait) => parseTraitJson(trait));
       traits = traits.concat(transformedTraits);
     },
   });

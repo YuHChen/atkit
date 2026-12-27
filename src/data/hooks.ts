@@ -3,7 +3,8 @@ import { CachedRawAnimationThrowdown } from "./api";
 import { ApiResult, RawAnimationThrowdownApi } from "./api/types";
 import { CardSet, parseCardSet } from "./core/cardSet";
 import { parseRarity, Rarity } from "./core/rarity";
-import { parseTrait, parseTraits, Trait } from "./core/trait";
+import { parseShow, parseShowJson, Show } from "./core/show";
+import { parseTraitJson, parseTraits, Trait } from "./core/trait";
 import { handleJson, toString } from "./jsonUtils";
 import { Json } from "./types";
 
@@ -55,8 +56,8 @@ const toSkill = (input: Json): Skill["name"] => {
   return isSkillKey(key) ? SKILL_MAPPING[key] : "unknown";
 };
 const toModifier = (input: Json): Skill["modifier"] => {
-  const show = toShow(input);
-  return show === "unknown" ? parseTrait(input) : show;
+  const show = parseShowJson(input);
+  return show === "unknown" ? parseTraitJson(input) : show;
 };
 const toSkills = (json: Json, type: CardType): Skill[] => {
   const skills: Skill[] = [];
@@ -109,23 +110,6 @@ const toCardType = (input: string, set: CardSet): CardType => {
   } else {
     return "unknown";
   }
-};
-
-const SHOW_MAPPING = {
-  "1": "family guy",
-  "2": "american dad",
-  "3": "bob's burgers",
-  "4": "king of the hill",
-  "5": "futurama",
-  "6": "animation throwdown",
-  "7": "archer",
-} as const;
-type ShowKey = keyof typeof SHOW_MAPPING;
-type Show = (typeof SHOW_MAPPING)[ShowKey] | "unknown";
-const isShowKey = (key: string): key is ShowKey => key in SHOW_MAPPING;
-const toShow = (input: Json): Show => {
-  const key = toString(input);
-  return isShowKey(key) ? SHOW_MAPPING[key] : "unknown";
 };
 
 export interface Card {
@@ -187,7 +171,7 @@ const transformCardsResultsToCardsIndex = (result: ApiResult): CardsIndex => {
 
                   // secondary props (additional details)
                   type,
-                  show: toShow(card.type),
+                  show: parseShow(card),
 
                   // meta props
                   id,
