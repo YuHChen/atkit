@@ -1,0 +1,4750 @@
+{
+  "10001": {
+    "name": "Peter",
+    "rarity": "legendary",
+    "traits": [
+      "drunk"
+    ],
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "2"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "family guy"
+      },
+      {
+        "name": "bomb",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10001",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_peter"
+  },
+  "10002": {
+    "name": "Brian",
+    "rarity": "epic",
+    "traits": [
+      "educated",
+      "animal"
+    ],
+    "attack": "3",
+    "health": "15",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10002",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_brian"
+  },
+  "10005": {
+    "name": "Meg",
+    "rarity": "rare",
+    "attack": "2",
+    "health": "12",
+    "type": "character",
+    "show": "family guy",
+    "id": "10005",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_meg"
+  },
+  "10006": {
+    "name": "Chris",
+    "rarity": "common",
+    "attack": "2",
+    "health": "7",
+    "type": "character",
+    "show": "family guy",
+    "id": "10006",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_chris"
+  },
+  "10007": {
+    "name": "Lois",
+    "rarity": "common",
+    "attack": "4",
+    "health": "4",
+    "type": "character",
+    "show": "family guy",
+    "id": "10007",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_lois"
+  },
+  "10009": {
+    "name": "Stewie",
+    "rarity": "epic",
+    "attack": "2",
+    "health": "16",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "recover",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10009",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_stewie"
+  },
+  "10018": {
+    "name": "Quagmire",
+    "rarity": "rare",
+    "attack": "5",
+    "health": "7",
+    "type": "character",
+    "show": "family guy",
+    "id": "10018",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "fg_quagmire"
+  },
+  "10030": {
+    "name": "Chris Griffin",
+    "rarity": "legendary",
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "crazed",
+        "value": "1"
+      },
+      {
+        "name": "gas",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10030",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_chris"
+  },
+  "10056": {
+    "name": "Meg Griffin",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "2"
+      },
+      {
+        "name": "heal",
+        "value": "6",
+        "modifier": "family guy"
+      },
+      {
+        "name": "leech",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10056",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_meg"
+  },
+  "10066": {
+    "name": "Lois Griffin",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "2"
+      },
+      {
+        "name": "sturdy",
+        "value": "3"
+      },
+      {
+        "name": "heal all",
+        "value": "1",
+        "modifier": "family guy"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10066",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_lois"
+  },
+  "10076": {
+    "name": "Stewie",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "1"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "leech",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10076",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_stewie"
+  },
+  "10077": {
+    "name": "Joe Swanson",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "1"
+      },
+      {
+        "name": "enlarge",
+        "value": "2"
+      },
+      {
+        "name": "cripple",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10077",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_joe"
+  },
+  "10079": {
+    "name": "Brian",
+    "rarity": "legendary",
+    "traits": [
+      "animal"
+    ],
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "3"
+      },
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "bomb",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10079",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_brian"
+  },
+  "10082": {
+    "name": "Quagmire",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "bomb",
+        "value": "4"
+      },
+      {
+        "name": "leech",
+        "value": "6"
+      },
+      {
+        "name": "gas",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10082",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_quagmire"
+  },
+  "10122": {
+    "name": "Cleveland",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "bomb",
+        "value": "3"
+      },
+      {
+        "name": "leech",
+        "value": "8"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10122",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_cleveland",
+    "linkedId": "1100025"
+  },
+  "10145": {
+    "name": "Carter",
+    "rarity": "legendary",
+    "traits": [
+      "rich"
+    ],
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "6"
+      },
+      {
+        "name": "recover",
+        "value": "3"
+      },
+      {
+        "name": "shield all",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10145",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_carter",
+    "linkedId": "1100029"
+  },
+  "10161": {
+    "name": "Seamus",
+    "rarity": "legendary",
+    "traits": [
+      "armed"
+    ],
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "jab",
+        "value": "13"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10161",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_seamus",
+    "linkedId": "1100033"
+  },
+  "10162": {
+    "name": "Mayor West",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "backslap",
+        "value": "7"
+      },
+      {
+        "name": "leech",
+        "value": "12"
+      },
+      {
+        "name": "crazed",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "10162",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "fg_mayorwest",
+    "linkedId": "1100034"
+  },
+  "20001": {
+    "name": "Roger",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "3"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "jab",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20001",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_roger",
+    "linkedId": "20165"
+  },
+  "20002": {
+    "name": "Stan",
+    "rarity": "epic",
+    "traits": [
+      "armed"
+    ],
+    "attack": "6",
+    "health": "9",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "1"
+      },
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20002",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_stan"
+  },
+  "20003": {
+    "name": "Steve",
+    "rarity": "common",
+    "attack": "4",
+    "health": "4",
+    "type": "character",
+    "show": "american dad",
+    "id": "20003",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_steve"
+  },
+  "20004": {
+    "name": "Hayley",
+    "rarity": "rare",
+    "traits": [
+      "artistic"
+    ],
+    "attack": "4",
+    "health": "7",
+    "type": "character",
+    "show": "american dad",
+    "id": "20004",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_hayley"
+  },
+  "20007": {
+    "name": "Francine",
+    "rarity": "epic",
+    "attack": "2",
+    "health": "16",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "1",
+        "modifier": "american dad"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20007",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_francine"
+  },
+  "20009": {
+    "name": "Klaus",
+    "rarity": "rare",
+    "traits": [
+      "animal"
+    ],
+    "attack": "3",
+    "health": "9",
+    "type": "character",
+    "show": "american dad",
+    "id": "20009",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_klaus"
+  },
+  "20023": {
+    "name": "Bullock",
+    "rarity": "common",
+    "traits": [
+      "armed"
+    ],
+    "attack": "2",
+    "health": "7",
+    "type": "character",
+    "show": "american dad",
+    "id": "20023",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ad_bullock"
+  },
+  "20026": {
+    "name": "Steve Smith",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "2",
+        "modifier": "american dad"
+      },
+      {
+        "name": "bomb",
+        "value": "1"
+      },
+      {
+        "name": "leech",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20026",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_steve"
+  },
+  "20027": {
+    "name": "Klaus Heisler",
+    "rarity": "legendary",
+    "traits": [
+      "animal"
+    ],
+    "attack": "5",
+    "health": "39",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "2"
+      },
+      {
+        "name": "shield all",
+        "value": "2",
+        "modifier": "american dad"
+      },
+      {
+        "name": "gas",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20027",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_klaus"
+  },
+  "20055": {
+    "name": "Francine Smith",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "3"
+      },
+      {
+        "name": "bunker",
+        "value": "1"
+      },
+      {
+        "name": "heal",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20055",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_francine"
+  },
+  "20067": {
+    "name": "Hayley",
+    "rarity": "legendary",
+    "traits": [
+      "artistic"
+    ],
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "4"
+      },
+      {
+        "name": "bodyguard",
+        "value": "4"
+      },
+      {
+        "name": "leech",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20067",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_hayley"
+  },
+  "20068": {
+    "name": "Stan",
+    "rarity": "legendary",
+    "traits": [
+      "armed"
+    ],
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "6"
+      },
+      {
+        "name": "bomb",
+        "value": "2"
+      },
+      {
+        "name": "crazed",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20068",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_stan"
+  },
+  "20071": {
+    "name": "Bullock",
+    "rarity": "legendary",
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "2"
+      },
+      {
+        "name": "recover",
+        "value": "2"
+      },
+      {
+        "name": "crazed",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20071",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_bullock"
+  },
+  "20082": {
+    "name": "Snot",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "bunker",
+        "value": "3"
+      },
+      {
+        "name": "leech",
+        "value": "6"
+      },
+      {
+        "name": "gas",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20082",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_snot"
+  },
+  "20093": {
+    "name": "Jeff",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "jab",
+        "value": "6"
+      },
+      {
+        "name": "leech",
+        "value": "6"
+      },
+      {
+        "name": "crazed",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20093",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_jeff"
+  },
+  "20146": {
+    "name": "Rogu",
+    "rarity": "legendary",
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "4"
+      },
+      {
+        "name": "bunker",
+        "value": "5"
+      },
+      {
+        "name": "backslap",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20146",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_rogu",
+    "linkedId": "1200032"
+  },
+  "20162": {
+    "name": "Toshi",
+    "rarity": "legendary",
+    "attack": "5",
+    "health": "39",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "payback",
+        "value": "9"
+      },
+      {
+        "name": "recover",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20162",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_toshi",
+    "linkedId": "1200035"
+  },
+  "20165": {
+    "name": "Roger",
+    "rarity": "epic",
+    "attack": "5",
+    "health": "20",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "1"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "jab",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20165",
+    "set": {
+      "id": "3",
+      "desc": "characters and objects"
+    },
+    "character": "ad_roger"
+  },
+  "20166": {
+    "name": "Principal Lewis",
+    "rarity": "legendary",
+    "traits": [
+      "educated"
+    ],
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "11"
+      },
+      {
+        "name": "punch",
+        "value": "6"
+      },
+      {
+        "name": "enrage",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "20166",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ad_plewis"
+  },
+  "30001": {
+    "name": "Bob",
+    "rarity": "epic",
+    "traits": [
+      "food"
+    ],
+    "attack": "5",
+    "health": "13",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30001",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_bob"
+  },
+  "30002": {
+    "name": "Louise",
+    "rarity": "epic",
+    "attack": "2",
+    "health": "15",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      },
+      {
+        "name": "leech",
+        "value": "1"
+      },
+      {
+        "name": "crazed",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30002",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_louise"
+  },
+  "30004": {
+    "name": "Teddy",
+    "rarity": "rare",
+    "attack": "4",
+    "health": "8",
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30004",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_teddy"
+  },
+  "30005": {
+    "name": "Tina",
+    "rarity": "legendary",
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "shield all",
+        "value": "1",
+        "modifier": "bob's burgers"
+      },
+      {
+        "name": "leech",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30005",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_tina"
+  },
+  "30006": {
+    "name": "Linda",
+    "rarity": "common",
+    "attack": "2",
+    "health": "7",
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30006",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_linda"
+  },
+  "30007": {
+    "name": "Gene",
+    "rarity": "rare",
+    "traits": [
+      "hyper"
+    ],
+    "attack": "3",
+    "health": "10",
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30007",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_gene"
+  },
+  "30012": {
+    "name": "Mort",
+    "rarity": "common",
+    "attack": "4",
+    "health": "4",
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30012",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "bb_mort"
+  },
+  "30035": {
+    "name": "Linda Belcher",
+    "rarity": "legendary",
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "1"
+      },
+      {
+        "name": "heal all",
+        "value": "1",
+        "modifier": "bob's burgers"
+      },
+      {
+        "name": "cripple",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30035",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_linda",
+    "linkedId": "1300017"
+  },
+  "30048": {
+    "name": "Eugene Belcher",
+    "rarity": "legendary",
+    "traits": [
+      "musical"
+    ],
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "1"
+      },
+      {
+        "name": "hijack",
+        "value": "2"
+      },
+      {
+        "name": "gas",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30048",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_gene"
+  },
+  "30075": {
+    "name": "Bob",
+    "rarity": "legendary",
+    "traits": [
+      "food"
+    ],
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "hijack",
+        "value": "3"
+      },
+      {
+        "name": "cripple all",
+        "value": "3"
+      },
+      {
+        "name": "gas",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30075",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_bob"
+  },
+  "30076": {
+    "name": "Louise",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "cheer all",
+        "value": "1"
+      },
+      {
+        "name": "jab",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30076",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_louise"
+  },
+  "30084": {
+    "name": "Teddy",
+    "rarity": "legendary",
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "recover",
+        "value": "5"
+      },
+      {
+        "name": "hijack",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30084",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_teddy"
+  },
+  "30089": {
+    "name": "Jimmy Jr.",
+    "rarity": "legendary",
+    "attack": "4",
+    "health": "42",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "4"
+      },
+      {
+        "name": "heal",
+        "value": "6"
+      },
+      {
+        "name": "punch",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30089",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_jimmyjr"
+  },
+  "30133": {
+    "name": "Aunt Gayle",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "3"
+      },
+      {
+        "name": "bunker",
+        "value": "4"
+      },
+      {
+        "name": "shield",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30133",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_gayle",
+    "linkedId": "30177"
+  },
+  "30142": {
+    "name": "Mort",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "3"
+      },
+      {
+        "name": "burn",
+        "value": "2"
+      },
+      {
+        "name": "leech",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30142",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_mort"
+  },
+  "30155": {
+    "name": "Zeke",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "5"
+      },
+      {
+        "name": "crazed",
+        "value": "2"
+      },
+      {
+        "name": "gas",
+        "value": "9"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30155",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_zeke",
+    "linkedId": "1300030,30183"
+  },
+  "30164": {
+    "name": "Tammy",
+    "rarity": "legendary",
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "4"
+      },
+      {
+        "name": "bunker",
+        "value": "4"
+      },
+      {
+        "name": "backslap",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30164",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_tammy",
+    "linkedId": "1300033"
+  },
+  "30177": {
+    "name": "Aunt Gayle",
+    "rarity": "epic",
+    "attack": "3",
+    "health": "26",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "1"
+      },
+      {
+        "name": "bunker",
+        "value": "2"
+      },
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30177",
+    "set": {
+      "id": "3",
+      "desc": "characters and objects"
+    },
+    "character": "bb_gayle"
+  },
+  "30179": {
+    "name": "Mr. Frond",
+    "rarity": "legendary",
+    "traits": [
+      "educated"
+    ],
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "hijack",
+        "value": "6"
+      },
+      {
+        "name": "backslap",
+        "value": "5"
+      },
+      {
+        "name": "enrage",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30179",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "bb_frond",
+    "linkedId": "1300038"
+  },
+  "30183": {
+    "name": "Zeke",
+    "rarity": "epic",
+    "attack": "3",
+    "health": "26",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "1"
+      },
+      {
+        "name": "crazed",
+        "value": "1"
+      },
+      {
+        "name": "gas",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "30183",
+    "set": {
+      "id": "3",
+      "desc": "characters and objects"
+    },
+    "character": "bb_zeke"
+  },
+  "40001": {
+    "name": "Hank",
+    "rarity": "common",
+    "attack": "4",
+    "health": "4",
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40001",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_hank"
+  },
+  "40002": {
+    "name": "Peggy",
+    "rarity": "epic",
+    "traits": [
+      "educated"
+    ],
+    "attack": "5",
+    "health": "11",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "1"
+      },
+      {
+        "name": "heal",
+        "value": "2",
+        "modifier": "king of the hill"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40002",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_peggy"
+  },
+  "40003": {
+    "name": "Bill",
+    "rarity": "rare",
+    "traits": [
+      "drunk"
+    ],
+    "attack": "5",
+    "health": "7",
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40003",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_bill"
+  },
+  "40004": {
+    "name": "Bobby",
+    "rarity": "legendary",
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      },
+      {
+        "name": "crazed",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40004",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_bobby"
+  },
+  "40005": {
+    "name": "Luanne",
+    "rarity": "rare",
+    "attack": "4",
+    "health": "8",
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40005",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_luanne"
+  },
+  "40008": {
+    "name": "Dale",
+    "rarity": "common",
+    "attack": "2",
+    "health": "7",
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40008",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_dale"
+  },
+  "40009": {
+    "name": "Boomhauer",
+    "rarity": "epic",
+    "attack": "4",
+    "health": "12",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40009",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "kh_boomhauer"
+  },
+  "40027": {
+    "name": "Hank Hill",
+    "rarity": "legendary",
+    "attack": "11",
+    "health": "21",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "2"
+      },
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "cheer all",
+        "value": "2",
+        "modifier": "king of the hill"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40027",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_hank"
+  },
+  "40041": {
+    "name": "Bill Dauterive",
+    "rarity": "legendary",
+    "attack": "12",
+    "health": "18",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "4",
+        "modifier": "king of the hill"
+      },
+      {
+        "name": "bomb",
+        "value": "4"
+      },
+      {
+        "name": "crazed",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40041",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_bill"
+  },
+  "40054": {
+    "name": "Luanne Platter",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "4"
+      },
+      {
+        "name": "hijack",
+        "value": "1"
+      },
+      {
+        "name": "cripple",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40054",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_luanne"
+  },
+  "40068": {
+    "name": "Peggy",
+    "rarity": "legendary",
+    "traits": [
+      "educated"
+    ],
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "4"
+      },
+      {
+        "name": "heal all",
+        "value": "1"
+      },
+      {
+        "name": "gas",
+        "value": "4"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40068",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_peggy"
+  },
+  "40071": {
+    "name": "Dale",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "2"
+      },
+      {
+        "name": "cripple",
+        "value": "2"
+      },
+      {
+        "name": "leech",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40071",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_dale"
+  },
+  "40074": {
+    "name": "Boomhauer",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "hijack",
+        "value": "3"
+      },
+      {
+        "name": "punch",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40074",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_boomhauer"
+  },
+  "40116": {
+    "name": "Cotton",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "4"
+      },
+      {
+        "name": "burn",
+        "value": "3"
+      },
+      {
+        "name": "punch",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40116",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_cotton"
+  },
+  "40137": {
+    "name": "Kahn",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "5"
+      },
+      {
+        "name": "boost",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40137",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_kahn",
+    "linkedId": "1400022,40157"
+  },
+  "40144": {
+    "name": "Adult Bobby",
+    "rarity": "legendary",
+    "traits": [
+      "food"
+    ],
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "4"
+      },
+      {
+        "name": "burn",
+        "value": "6"
+      },
+      {
+        "name": "punch",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40144",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "kh_adultbobby",
+    "linkedId": "1400026"
+  },
+  "40157": {
+    "name": "Kahn",
+    "rarity": "epic",
+    "attack": "2",
+    "health": "29",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "2"
+      },
+      {
+        "name": "boost",
+        "value": "1"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "40157",
+    "set": {
+      "id": "3",
+      "desc": "characters and objects"
+    },
+    "character": "kh_kahn"
+  },
+  "50001": {
+    "name": "Bender",
+    "rarity": "legendary",
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "2"
+      },
+      {
+        "name": "payback",
+        "value": "2"
+      },
+      {
+        "name": "leech",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50001",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_bender"
+  },
+  "50002": {
+    "name": "Fry",
+    "rarity": "common",
+    "attack": "4",
+    "health": "4",
+    "type": "character",
+    "show": "futurama",
+    "id": "50002",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_fry"
+  },
+  "50003": {
+    "name": "Leela",
+    "rarity": "epic",
+    "traits": [
+      "athletic"
+    ],
+    "attack": "2",
+    "health": "17",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50003",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_leela"
+  },
+  "50004": {
+    "name": "Professor Farnsworth",
+    "rarity": "rare",
+    "traits": [
+      "educated"
+    ],
+    "attack": "2",
+    "health": "12",
+    "type": "character",
+    "show": "futurama",
+    "id": "50004",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_farnsworth"
+  },
+  "50005": {
+    "name": "Dr. Zoidberg",
+    "rarity": "common",
+    "traits": [
+      "animal"
+    ],
+    "attack": "2",
+    "health": "7",
+    "type": "character",
+    "show": "futurama",
+    "id": "50005",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_zoidberg"
+  },
+  "50006": {
+    "name": "Hermes",
+    "rarity": "rare",
+    "attack": "4",
+    "health": "8",
+    "type": "character",
+    "show": "futurama",
+    "id": "50006",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_hermes"
+  },
+  "50019": {
+    "name": "Amy",
+    "rarity": "epic",
+    "traits": [
+      "rich"
+    ],
+    "attack": "4",
+    "health": "12",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "2"
+      },
+      {
+        "name": "boost",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50019",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ft_amy"
+  },
+  "50028": {
+    "name": "Philip J. Fry",
+    "rarity": "legendary",
+    "attack": "12",
+    "health": "18",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "3"
+      },
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "shield",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50028",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_fry"
+  },
+  "50038": {
+    "name": "Dr. Amy Wong",
+    "rarity": "legendary",
+    "traits": [
+      "rich"
+    ],
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "1"
+      },
+      {
+        "name": "recover",
+        "value": "1"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50038",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_amy"
+  },
+  "50058": {
+    "name": "Hermes Conrad",
+    "rarity": "legendary",
+    "attack": "11",
+    "health": "21",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "2"
+      },
+      {
+        "name": "shield all",
+        "value": "1",
+        "modifier": "futurama"
+      },
+      {
+        "name": "cheer all",
+        "value": "1",
+        "modifier": "futurama"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50058",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_hermes"
+  },
+  "50076": {
+    "name": "Leela",
+    "rarity": "legendary",
+    "traits": [
+      "athletic"
+    ],
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "3"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50076",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_leela"
+  },
+  "50078": {
+    "name": "Professor Farnsworth",
+    "rarity": "legendary",
+    "traits": [
+      "educated"
+    ],
+    "attack": "10",
+    "health": "24",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "3"
+      },
+      {
+        "name": "punch",
+        "value": "5"
+      },
+      {
+        "name": "bomb",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50078",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_farnsworth"
+  },
+  "50081": {
+    "name": "Dr. Zoidberg",
+    "rarity": "legendary",
+    "traits": [
+      "animal"
+    ],
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "3"
+      },
+      {
+        "name": "shield",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50081",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_zoidberg"
+  },
+  "50082": {
+    "name": "Zapp Brannigan",
+    "rarity": "legendary",
+    "attack": "5",
+    "health": "39",
+    "skills": [
+      {
+        "name": "enlarge",
+        "value": "5"
+      },
+      {
+        "name": "hijack",
+        "value": "6"
+      },
+      {
+        "name": "bomb",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50082",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_zapp"
+  },
+  "50145": {
+    "name": "Kif",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "4"
+      },
+      {
+        "name": "enlarge",
+        "value": "4"
+      },
+      {
+        "name": "gas",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50145",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_kif"
+  },
+  "50174": {
+    "name": "Mom",
+    "rarity": "legendary",
+    "attack": "9",
+    "health": "27",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "4"
+      },
+      {
+        "name": "cheer",
+        "value": "5"
+      },
+      {
+        "name": "crazed",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50174",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_mom",
+    "linkedId": "1500036"
+  },
+  "50184": {
+    "name": "Calculon",
+    "rarity": "legendary",
+    "traits": [
+      "artistic"
+    ],
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "10"
+      },
+      {
+        "name": "enrage",
+        "value": "2"
+      },
+      {
+        "name": "leech",
+        "value": "9"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50184",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_calculon",
+    "linkedId": "1500042"
+  },
+  "50193": {
+    "name": "Scruffy",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "backslap",
+        "value": "5"
+      },
+      {
+        "name": "leech",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "50193",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ft_scruffy",
+    "linkedId": "1500047"
+  },
+  "70001": {
+    "name": "Sterling Archer",
+    "rarity": "common",
+    "attack": "2",
+    "health": "7",
+    "type": "character",
+    "show": "archer",
+    "id": "70001",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_archer"
+  },
+  "70002": {
+    "name": "Krieger",
+    "rarity": "common",
+    "attack": "3",
+    "health": "4",
+    "type": "character",
+    "show": "archer",
+    "id": "70002",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_krieger"
+  },
+  "70003": {
+    "name": "Lana",
+    "rarity": "rare",
+    "attack": "4",
+    "health": "7",
+    "type": "character",
+    "show": "archer",
+    "id": "70003",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_lana"
+  },
+  "70004": {
+    "name": "Krieger",
+    "rarity": "rare",
+    "attack": "2",
+    "health": "12",
+    "type": "character",
+    "show": "archer",
+    "id": "70004",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_krieger"
+  },
+  "70005": {
+    "name": "Sterling Archer",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "4"
+      },
+      {
+        "name": "recover",
+        "value": "6"
+      },
+      {
+        "name": "hijack",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70005",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_archer"
+  },
+  "70006": {
+    "name": "Krieger",
+    "rarity": "legendary",
+    "attack": "6",
+    "health": "36",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "2"
+      },
+      {
+        "name": "bomb",
+        "value": "1"
+      },
+      {
+        "name": "gas",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70006",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_krieger"
+  },
+  "70007": {
+    "name": "Lana",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "2"
+      },
+      {
+        "name": "heal",
+        "value": "3"
+      },
+      {
+        "name": "punch",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70007",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_lana"
+  },
+  "70008": {
+    "name": "Pam",
+    "rarity": "legendary",
+    "attack": "5",
+    "health": "39",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "2"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "leech",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70008",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_pam"
+  },
+  "70009": {
+    "name": "Sterling Archer",
+    "rarity": "epic",
+    "attack": "5",
+    "health": "13",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "2"
+      },
+      {
+        "name": "gas",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70009",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_archer"
+  },
+  "70010": {
+    "name": "Lana",
+    "rarity": "epic",
+    "attack": "2",
+    "health": "17",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "jab",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70010",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_lana"
+  },
+  "70039": {
+    "name": "Ray",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "4"
+      },
+      {
+        "name": "cripple",
+        "value": "5"
+      },
+      {
+        "name": "crazed",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70039",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_ray",
+    "linkedId": "1700006,70086"
+  },
+  "70052": {
+    "name": "Cheryl",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "6"
+      },
+      {
+        "name": "jab",
+        "value": "7"
+      },
+      {
+        "name": "bomb",
+        "value": "3"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70052",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_cheryl",
+    "linkedId": "1700011"
+  },
+  "70061": {
+    "name": "Cyril",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "3"
+      },
+      {
+        "name": "leech",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70061",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_cyril",
+    "linkedId": "1700018"
+  },
+  "70064": {
+    "name": "Malory",
+    "rarity": "legendary",
+    "attack": "7",
+    "health": "33",
+    "skills": [
+      {
+        "name": "bunker",
+        "value": "5"
+      },
+      {
+        "name": "jab",
+        "value": "8"
+      },
+      {
+        "name": "bomb",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70064",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_malory",
+    "linkedId": "1700021"
+  },
+  "70066": {
+    "name": "Barry",
+    "rarity": "legendary",
+    "attack": "8",
+    "health": "30",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "7"
+      },
+      {
+        "name": "hijack",
+        "value": "5"
+      },
+      {
+        "name": "punch",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70066",
+    "set": {
+      "id": "2",
+      "desc": "characters and objects"
+    },
+    "character": "ar_barry",
+    "linkedId": "1700022,70090"
+  },
+  "70086": {
+    "name": "Ray",
+    "rarity": "epic",
+    "attack": "5",
+    "health": "20",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "1"
+      },
+      {
+        "name": "cripple",
+        "value": "1"
+      },
+      {
+        "name": "crazed",
+        "value": "1"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70086",
+    "set": {
+      "id": "1",
+      "desc": "characters and objects"
+    },
+    "character": "ar_ray"
+  },
+  "70090": {
+    "name": "Barry",
+    "rarity": "epic",
+    "attack": "4",
+    "health": "23",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "4"
+      },
+      {
+        "name": "hijack",
+        "value": "2"
+      },
+      {
+        "name": "punch",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70090",
+    "set": {
+      "id": "3",
+      "desc": "characters and objects"
+    },
+    "character": "ar_barry"
+  },
+  "70095": {
+    "name": "Pam",
+    "rarity": "epic",
+    "attack": "3",
+    "health": "26",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "1"
+      },
+      {
+        "name": "cripple all",
+        "value": "1"
+      },
+      {
+        "name": "leech",
+        "value": "2"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "70095",
+    "set": {
+      "id": "3",
+      "desc": "characters and objects"
+    },
+    "character": "ar_pam"
+  },
+  "1100001": {
+    "name": "Stewie",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "61",
+    "skills": [
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "punch",
+        "value": "8"
+      },
+      {
+        "name": "leech",
+        "value": "13"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100001",
+    "set": {
+      "id": "7000",
+      "desc": "non-premium mythic characters"
+    },
+    "character": "fg_stewie"
+  },
+  "1100002": {
+    "name": "Quagmire",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "bomb",
+        "value": "6"
+      },
+      {
+        "name": "leech",
+        "value": "14"
+      },
+      {
+        "name": "gas",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100002",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_quagmire"
+  },
+  "1100003": {
+    "name": "Brian",
+    "rarity": "mythic",
+    "traits": [
+      "animal"
+    ],
+    "attack": "13",
+    "health": "61",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "7"
+      },
+      {
+        "name": "boost",
+        "value": "4"
+      },
+      {
+        "name": "bomb",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100003",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_brian"
+  },
+  "1100006": {
+    "name": "Peter",
+    "rarity": "mythic",
+    "traits": [
+      "drunk"
+    ],
+    "attack": "13",
+    "health": "61",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "10"
+      },
+      {
+        "name": "cheer all",
+        "value": "8",
+        "modifier": "family guy"
+      },
+      {
+        "name": "bomb",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100006",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_peter"
+  },
+  "1100008": {
+    "name": "Meg",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "55",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "7"
+      },
+      {
+        "name": "heal",
+        "value": "13"
+      },
+      {
+        "name": "leech",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100008",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_meg"
+  },
+  "1100009": {
+    "name": "Joe Swanson",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "61",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "enlarge",
+        "value": "9"
+      },
+      {
+        "name": "cripple",
+        "value": "11"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100009",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_joe"
+  },
+  "1100010": {
+    "name": "Lois",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "55",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "9"
+      },
+      {
+        "name": "sturdy",
+        "value": "9"
+      },
+      {
+        "name": "heal all",
+        "value": "6",
+        "modifier": "family guy"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100010",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_lois"
+  },
+  "1100011": {
+    "name": "Chris",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "55",
+    "skills": [
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "crazed",
+        "value": "4"
+      },
+      {
+        "name": "gas",
+        "value": "11"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100011",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_chris"
+  },
+  "1100025": {
+    "name": "Cleveland Brown",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "64",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "12"
+      },
+      {
+        "name": "bomb",
+        "value": "6"
+      },
+      {
+        "name": "leech",
+        "value": "15"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100025",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_cleveland"
+  },
+  "1100029": {
+    "name": "Carter Pewterschmidt",
+    "rarity": "mythic",
+    "traits": [
+      "rich"
+    ],
+    "attack": "9",
+    "health": "76",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "12"
+      },
+      {
+        "name": "recover",
+        "value": "10"
+      },
+      {
+        "name": "shield all",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100029",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_carter"
+  },
+  "1100033": {
+    "name": "Seamus Levine",
+    "rarity": "mythic",
+    "traits": [
+      "armed"
+    ],
+    "attack": "10",
+    "health": "73",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "12"
+      },
+      {
+        "name": "cripple all",
+        "value": "9"
+      },
+      {
+        "name": "jab",
+        "value": "17"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100033",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_seamus"
+  },
+  "1100034": {
+    "name": "Mayor West",
+    "rarity": "mythic",
+    "attack": "10",
+    "health": "73",
+    "skills": [
+      {
+        "name": "backslap",
+        "value": "11"
+      },
+      {
+        "name": "leech",
+        "value": "16"
+      },
+      {
+        "name": "crazed",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "family guy",
+    "id": "1100034",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "fg_mayorwest"
+  },
+  "1200001": {
+    "name": "Stan",
+    "rarity": "mythic",
+    "traits": [
+      "armed"
+    ],
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "10"
+      },
+      {
+        "name": "bomb",
+        "value": "6"
+      },
+      {
+        "name": "crazed",
+        "value": "5"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200001",
+    "set": {
+      "id": "7000",
+      "desc": "non-premium mythic characters"
+    },
+    "character": "ad_stan"
+  },
+  "1200002": {
+    "name": "Bullock",
+    "rarity": "mythic",
+    "attack": "17",
+    "health": "49",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "9"
+      },
+      {
+        "name": "recover",
+        "value": "9"
+      },
+      {
+        "name": "crazed",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200002",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_bullock"
+  },
+  "1200003": {
+    "name": "Hayley",
+    "rarity": "mythic",
+    "traits": [
+      "artistic"
+    ],
+    "attack": "15",
+    "health": "55",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "bodyguard",
+        "value": "9"
+      },
+      {
+        "name": "leech",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200003",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_hayley"
+  },
+  "1200004": {
+    "name": "Roger",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "10"
+      },
+      {
+        "name": "cripple all",
+        "value": "5"
+      },
+      {
+        "name": "jab",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200004",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_roger"
+  },
+  "1200008": {
+    "name": "Steve",
+    "rarity": "mythic",
+    "attack": "11",
+    "health": "67",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "bomb",
+        "value": "6"
+      },
+      {
+        "name": "leech",
+        "value": "11"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200008",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_steve"
+  },
+  "1200010": {
+    "name": "Klaus",
+    "rarity": "mythic",
+    "traits": [
+      "animal"
+    ],
+    "attack": "9",
+    "health": "73",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "10"
+      },
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "gas",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200010",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_klaus"
+  },
+  "1200013": {
+    "name": "Francine",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "11"
+      },
+      {
+        "name": "bunker",
+        "value": "6"
+      },
+      {
+        "name": "heal",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200013",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_francine"
+  },
+  "1200015": {
+    "name": "Snot",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "64",
+    "skills": [
+      {
+        "name": "bunker",
+        "value": "7"
+      },
+      {
+        "name": "leech",
+        "value": "13"
+      },
+      {
+        "name": "gas",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200015",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_snot"
+  },
+  "1200019": {
+    "name": "Jeff",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "64",
+    "skills": [
+      {
+        "name": "jab",
+        "value": "12"
+      },
+      {
+        "name": "leech",
+        "value": "12"
+      },
+      {
+        "name": "crazed",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200019",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_jeff"
+  },
+  "1200032": {
+    "name": "Rogu",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "64",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "10"
+      },
+      {
+        "name": "bunker",
+        "value": "9"
+      },
+      {
+        "name": "backslap",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200032",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_rogu"
+  },
+  "1200035": {
+    "name": "Toshi Yoshida",
+    "rarity": "mythic",
+    "attack": "8",
+    "health": "79",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "13"
+      },
+      {
+        "name": "payback",
+        "value": "14"
+      },
+      {
+        "name": "recover",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200035",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_toshi"
+  },
+  "1200037": {
+    "name": "Principal Lewis",
+    "rarity": "mythic",
+    "traits": [
+      "educated"
+    ],
+    "attack": "14",
+    "health": "61",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "15"
+      },
+      {
+        "name": "punch",
+        "value": "10"
+      },
+      {
+        "name": "enrage",
+        "value": "8"
+      }
+    ],
+    "type": "character",
+    "show": "american dad",
+    "id": "1200037",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ad_plewis"
+  },
+  "1300001": {
+    "name": "Louise",
+    "rarity": "mythic",
+    "attack": "10",
+    "health": "70",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "4"
+      },
+      {
+        "name": "cheer all",
+        "value": "8"
+      },
+      {
+        "name": "jab",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300001",
+    "set": {
+      "id": "7000",
+      "desc": "non-premium mythic characters"
+    },
+    "character": "bb_louise"
+  },
+  "1300002": {
+    "name": "Bob",
+    "rarity": "mythic",
+    "traits": [
+      "food"
+    ],
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "hijack",
+        "value": "6"
+      },
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "gas",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300002",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_bob"
+  },
+  "1300003": {
+    "name": "Teddy",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "11"
+      },
+      {
+        "name": "recover",
+        "value": "8"
+      },
+      {
+        "name": "hijack",
+        "value": "9"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300003",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_teddy"
+  },
+  "1300004": {
+    "name": "Tina",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "5"
+      },
+      {
+        "name": "shield all",
+        "value": "4",
+        "modifier": "bob's burgers"
+      },
+      {
+        "name": "leech",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300004",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_tina"
+  },
+  "1300009": {
+    "name": "Gene",
+    "rarity": "mythic",
+    "traits": [
+      "musical"
+    ],
+    "attack": "17",
+    "health": "49",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "9"
+      },
+      {
+        "name": "hijack",
+        "value": "7"
+      },
+      {
+        "name": "gas",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300009",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_gene"
+  },
+  "1300011": {
+    "name": "Jimmy Jr.",
+    "rarity": "mythic",
+    "attack": "9",
+    "health": "73",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "heal",
+        "value": "11"
+      },
+      {
+        "name": "hijack",
+        "value": "8"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300011",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_jimmyjr"
+  },
+  "1300017": {
+    "name": "Linda Belcher",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "64",
+    "skills": [
+      {
+        "name": "enlarge",
+        "value": "7"
+      },
+      {
+        "name": "heal all",
+        "value": "6"
+      },
+      {
+        "name": "cripple",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300017",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_linda"
+  },
+  "1300022": {
+    "name": "Gayle Genarro",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "67",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "4"
+      },
+      {
+        "name": "bunker",
+        "value": "7"
+      },
+      {
+        "name": "shield",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300022",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_gayle"
+  },
+  "1300025": {
+    "name": "Mort",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "58",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "7"
+      },
+      {
+        "name": "burn",
+        "value": "6"
+      },
+      {
+        "name": "leech",
+        "value": "9"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300025",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_mort"
+  },
+  "1300030": {
+    "name": "Zeke",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "61",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "8"
+      },
+      {
+        "name": "crazed",
+        "value": "7"
+      },
+      {
+        "name": "gas",
+        "value": "13"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300030",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_zeke"
+  },
+  "1300033": {
+    "name": "Tammy Larsen",
+    "rarity": "mythic",
+    "attack": "11",
+    "health": "70",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "8"
+      },
+      {
+        "name": "bunker",
+        "value": "8"
+      },
+      {
+        "name": "backslap",
+        "value": "9"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300033",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_tammy"
+  },
+  "1300038": {
+    "name": "Mr. Frond",
+    "rarity": "mythic",
+    "traits": [
+      "educated"
+    ],
+    "attack": "10",
+    "health": "73",
+    "skills": [
+      {
+        "name": "hijack",
+        "value": "12"
+      },
+      {
+        "name": "backslap",
+        "value": "10"
+      },
+      {
+        "name": "enrage",
+        "value": "8"
+      }
+    ],
+    "type": "character",
+    "show": "bob's burgers",
+    "id": "1300038",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "bb_frond"
+  },
+  "1400001": {
+    "name": "Peggy",
+    "rarity": "mythic",
+    "traits": [
+      "educated"
+    ],
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "9"
+      },
+      {
+        "name": "heal all",
+        "value": "5"
+      },
+      {
+        "name": "gas",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400001",
+    "set": {
+      "id": "7000",
+      "desc": "non-premium mythic characters"
+    },
+    "character": "kh_peggy"
+  },
+  "1400002": {
+    "name": "Boomhauer",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "55",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "4"
+      },
+      {
+        "name": "hijack",
+        "value": "7"
+      },
+      {
+        "name": "punch",
+        "value": "11"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400002",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_boomhauer"
+  },
+  "1400003": {
+    "name": "Dale",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "9"
+      },
+      {
+        "name": "cripple",
+        "value": "9"
+      },
+      {
+        "name": "leech",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400003",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_dale"
+  },
+  "1400004": {
+    "name": "Bobby",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "10"
+      },
+      {
+        "name": "punch",
+        "value": "11"
+      },
+      {
+        "name": "crazed",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400004",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_bobby"
+  },
+  "1400007": {
+    "name": "Bill",
+    "rarity": "mythic",
+    "attack": "17",
+    "health": "49",
+    "skills": [
+      {
+        "name": "shield",
+        "value": "10",
+        "modifier": "king of the hill"
+      },
+      {
+        "name": "bomb",
+        "value": "7"
+      },
+      {
+        "name": "crazed",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400007",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_bill"
+  },
+  "1400008": {
+    "name": "Hank",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "9"
+      },
+      {
+        "name": "boost",
+        "value": "5"
+      },
+      {
+        "name": "cheer all",
+        "value": "5",
+        "modifier": "king of the hill"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400008",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_hank"
+  },
+  "1400012": {
+    "name": "Luanne",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "12"
+      },
+      {
+        "name": "hijack",
+        "value": "8"
+      },
+      {
+        "name": "cripple",
+        "value": "14"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400012",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_luanne"
+  },
+  "1400017": {
+    "name": "Cotton",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "61",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "8"
+      },
+      {
+        "name": "burn",
+        "value": "6"
+      },
+      {
+        "name": "punch",
+        "value": "11"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400017",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_cotton"
+  },
+  "1400022": {
+    "name": "Kahn",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "64",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "10"
+      },
+      {
+        "name": "boost",
+        "value": "7"
+      },
+      {
+        "name": "punch",
+        "value": "11"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400022",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_kahn"
+  },
+  "1400026": {
+    "name": "Adult Bobby",
+    "rarity": "mythic",
+    "traits": [
+      "food"
+    ],
+    "attack": "12",
+    "health": "67",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "9"
+      },
+      {
+        "name": "burn",
+        "value": "12"
+      },
+      {
+        "name": "punch",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "king of the hill",
+    "id": "1400026",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "kh_adultbobby"
+  },
+  "1500001": {
+    "name": "Leela",
+    "rarity": "mythic",
+    "traits": [
+      "athletic"
+    ],
+    "attack": "18",
+    "health": "46",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "8"
+      },
+      {
+        "name": "punch",
+        "value": "10"
+      },
+      {
+        "name": "cripple all",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500001",
+    "set": {
+      "id": "7000",
+      "desc": "non-premium mythic characters"
+    },
+    "character": "ft_leela"
+  },
+  "1500002": {
+    "name": "Dr. Zoidberg",
+    "rarity": "mythic",
+    "traits": [
+      "animal"
+    ],
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "heal",
+        "value": "12"
+      },
+      {
+        "name": "shield",
+        "value": "9"
+      },
+      {
+        "name": "punch",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500002",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_zoidberg"
+  },
+  "1500003": {
+    "name": "Professor Farnsworth",
+    "rarity": "mythic",
+    "traits": [
+      "educated"
+    ],
+    "attack": "19",
+    "health": "43",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "8"
+      },
+      {
+        "name": "punch",
+        "value": "10"
+      },
+      {
+        "name": "bomb",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500003",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_farnsworth"
+  },
+  "1500004": {
+    "name": "Bender",
+    "rarity": "mythic",
+    "attack": "16",
+    "health": "52",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "9"
+      },
+      {
+        "name": "payback",
+        "value": "9"
+      },
+      {
+        "name": "leech",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500004",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_bender"
+  },
+  "1500007": {
+    "name": "Fry",
+    "rarity": "mythic",
+    "attack": "18",
+    "health": "46",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "7"
+      },
+      {
+        "name": "boost",
+        "value": "5"
+      },
+      {
+        "name": "shield",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500007",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_fry"
+  },
+  "1500008": {
+    "name": "Amy",
+    "rarity": "mythic",
+    "traits": [
+      "rich"
+    ],
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "8"
+      },
+      {
+        "name": "enlarge",
+        "value": "7"
+      },
+      {
+        "name": "cripple all",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500008",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_amy"
+  },
+  "1500009": {
+    "name": "Zapp Brannigan",
+    "rarity": "mythic",
+    "attack": "11",
+    "health": "67",
+    "skills": [
+      {
+        "name": "enlarge",
+        "value": "9"
+      },
+      {
+        "name": "hijack",
+        "value": "11"
+      },
+      {
+        "name": "bomb",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500009",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_zapp"
+  },
+  "1500016": {
+    "name": "Hermes",
+    "rarity": "mythic",
+    "attack": "17",
+    "health": "49",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "9"
+      },
+      {
+        "name": "shield all",
+        "value": "4"
+      },
+      {
+        "name": "cheer all",
+        "value": "8"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500016",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_hermes"
+  },
+  "1500027": {
+    "name": "Kif Kroker",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "64",
+    "skills": [
+      {
+        "name": "bodyguard",
+        "value": "8"
+      },
+      {
+        "name": "enlarge",
+        "value": "8"
+      },
+      {
+        "name": "gas",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500027",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_kif"
+  },
+  "1500036": {
+    "name": "Mom",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "67",
+    "skills": [
+      {
+        "name": "recover",
+        "value": "8"
+      },
+      {
+        "name": "cheer",
+        "value": "12"
+      },
+      {
+        "name": "crazed",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500036",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_mom"
+  },
+  "1500042": {
+    "name": "Calculon",
+    "rarity": "mythic",
+    "traits": [
+      "artistic"
+    ],
+    "attack": "12",
+    "health": "67",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "14"
+      },
+      {
+        "name": "enrage",
+        "value": "5"
+      },
+      {
+        "name": "leech",
+        "value": "13"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500042",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_calculon"
+  },
+  "1500047": {
+    "name": "Scruffy Scruffiington",
+    "rarity": "mythic",
+    "attack": "11",
+    "health": "70",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "6"
+      },
+      {
+        "name": "backslap",
+        "value": "11"
+      },
+      {
+        "name": "leech",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "futurama",
+    "id": "1500047",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ft_scruffy"
+  },
+  "1700001": {
+    "name": "Sterling Archer",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "58",
+    "skills": [
+      {
+        "name": "sturdy",
+        "value": "6"
+      },
+      {
+        "name": "enlarge",
+        "value": "4"
+      },
+      {
+        "name": "hijack",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700001",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_archer"
+  },
+  "1700002": {
+    "name": "Krieger",
+    "rarity": "mythic",
+    "attack": "12",
+    "health": "64",
+    "skills": [
+      {
+        "name": "boost",
+        "value": "5"
+      },
+      {
+        "name": "bomb",
+        "value": "7"
+      },
+      {
+        "name": "gas",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700002",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_krieger"
+  },
+  "1700003": {
+    "name": "Lana",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "55",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "7"
+      },
+      {
+        "name": "heal",
+        "value": "10"
+      },
+      {
+        "name": "punch",
+        "value": "10"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700003",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_lana"
+  },
+  "1700004": {
+    "name": "Pam Poovey",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "61",
+    "skills": [
+      {
+        "name": "burn",
+        "value": "4"
+      },
+      {
+        "name": "cripple all",
+        "value": "6"
+      },
+      {
+        "name": "leech",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700004",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_pam"
+  },
+  "1700006": {
+    "name": "Ray Gillette",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "61",
+    "skills": [
+      {
+        "name": "punch",
+        "value": "8"
+      },
+      {
+        "name": "cripple",
+        "value": "9"
+      },
+      {
+        "name": "crazed",
+        "value": "6"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700006",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_ray"
+  },
+  "1700011": {
+    "name": "Cheryl Tunt",
+    "rarity": "mythic",
+    "attack": "14",
+    "health": "61",
+    "skills": [
+      {
+        "name": "payback",
+        "value": "12"
+      },
+      {
+        "name": "jab",
+        "value": "12"
+      },
+      {
+        "name": "bomb",
+        "value": "7"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700011",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_cheryl"
+  },
+  "1700018": {
+    "name": "Cyril Figgis",
+    "rarity": "mythic",
+    "attack": "15",
+    "health": "58",
+    "skills": [
+      {
+        "name": "heal all",
+        "value": "6"
+      },
+      {
+        "name": "cripple all",
+        "value": "7"
+      },
+      {
+        "name": "leech",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700018",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_cyril"
+  },
+  "1700021": {
+    "name": "Malory Archer",
+    "rarity": "mythic",
+    "attack": "13",
+    "health": "64",
+    "skills": [
+      {
+        "name": "bunker",
+        "value": "10"
+      },
+      {
+        "name": "jab",
+        "value": "15"
+      },
+      {
+        "name": "bomb",
+        "value": "12"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700021",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_malory"
+  },
+  "1700022": {
+    "name": "Barry Dylan",
+    "rarity": "mythic",
+    "attack": "10",
+    "health": "73",
+    "skills": [
+      {
+        "name": "motivate",
+        "value": "13"
+      },
+      {
+        "name": "hijack",
+        "value": "12"
+      },
+      {
+        "name": "punch",
+        "value": "13"
+      }
+    ],
+    "type": "character",
+    "show": "archer",
+    "id": "1700022",
+    "set": {
+      "id": "7001",
+      "desc": "premium mythic characters"
+    },
+    "character": "ar_barry"
+  }
+}
