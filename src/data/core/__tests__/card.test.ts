@@ -1,4 +1,4 @@
-import { parseCard } from "../card";
+import { Card, CardsIndex, parseCard } from "../card";
 
 describe("card", () => {
   describe("parseCard", () => {
@@ -220,6 +220,125 @@ describe("card", () => {
 
         linkedId: undefined,
         hidden: undefined,
+      });
+    });
+  });
+
+  describe("CardsIndex", () => {
+    const CHAR1: Card = {
+      name: "char1",
+      rarity: "common",
+
+      type: "character",
+      show: "american dad",
+
+      id: "1",
+      set: {
+        id: "1",
+        desc: "test set",
+      },
+    };
+    const CHARACTERS = CardsIndex.empty().add(CHAR1);
+    const OBJ2: Card = {
+      name: "obj2",
+      rarity: "common",
+
+      type: "object",
+      show: "american dad",
+
+      id: "2",
+      set: {
+        id: "1",
+        desc: "test set",
+      },
+    };
+    const OBJECTS = CardsIndex.empty().add(OBJ2);
+
+    describe("emptiness", () => {
+      test("returns empty index", () => {
+        expect(CardsIndex.empty().isEmpty()).toBeTruthy();
+      });
+
+      test("returns non-empty", () => {
+        expect(CHARACTERS.isEmpty()).toBeFalsy();
+      });
+    });
+
+    describe("merge", () => {
+      test("returns empty index given no indicies", () => {
+        expect(CardsIndex.merge().isEmpty()).toBeTruthy();
+      });
+
+      test("returns empty index given empty indicies", () => {
+        expect(
+          CardsIndex.merge(CardsIndex.empty(), CardsIndex.empty()).isEmpty(),
+        ).toBeTruthy();
+      });
+
+      test("returns index given single index", () => {
+        expect(CardsIndex.merge(CHARACTERS)).toBe(CHARACTERS);
+      });
+
+      test("returns merged index given indices", () => {
+        const merged = CardsIndex.merge(CHARACTERS, OBJECTS);
+
+        expect(merged.get("1")?.name).toEqual("char1");
+        expect(merged.get("2")?.name).toEqual("obj2");
+      });
+    });
+
+    describe("add", () => {
+      test("stores card given card", () => {
+        const index = CardsIndex.empty();
+        expect(index.isEmpty()).toBeTruthy();
+        index.add(CHAR1);
+        expect(index.isEmpty()).toBeFalsy();
+        expect(index.get("1")).toBeDefined();
+      });
+    });
+
+    describe("get", () => {
+      test("returns undefined if not present", () => {
+        expect(CHARACTERS.get("does not exist")).toBeUndefined();
+      });
+
+      test("returns card if present", () => {
+        expect(CHARACTERS.get("1")).toBeDefined();
+      });
+    });
+
+    describe("values", () => {
+      test("returns empty if empty", () => {
+        expect(CardsIndex.empty().values().toArray()).toHaveLength(0);
+      });
+
+      test("returns values if non-empty", () => {
+        expect(CHARACTERS.values().toArray()).toHaveLength(1);
+      });
+    });
+
+    describe("filtering", () => {
+      test("returns empty if no matches", () => {
+        expect(CHARACTERS.filterByCardType("power").isEmpty()).toBeTruthy();
+      });
+
+      test("returns filtered results if there are matches", () => {
+        const merged = CardsIndex.merge(CHARACTERS, OBJECTS);
+        const filtered = merged.filterByCardType("character");
+        expect(merged.values().toArray()).toHaveLength(2);
+        expect(filtered.values().toArray()).toHaveLength(1);
+        expect(filtered.get("1")?.name).toEqual("char1");
+      });
+    });
+
+    describe("serialization", () => {
+      test("handles round trip properly", () => {
+        const merged = CardsIndex.merge(CHARACTERS, OBJECTS);
+        const roundTrip = CardsIndex.deserialize(merged.serialize());
+
+        expect(roundTrip.values().toArray()).toHaveLength(2);
+        expect(roundTrip.get("1")?.name).toEqual("char1");
+        expect(roundTrip.get("2")?.name).toEqual("obj2");
       });
     });
   });

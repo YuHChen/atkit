@@ -1,58 +1,49 @@
+import { CardsIndex } from "../card";
 import { Combo, ComboParser } from "../combo";
 
 describe("combo", () => {
   describe("ComboParser", () => {
     const parser = new ComboParser(
-      new Map([
-        [
-          "1",
-          {
-            name: "test 1",
-            rarity: "common",
+      CardsIndex.empty()
+        .add({
+          name: "test 1",
+          rarity: "common",
 
-            type: "character",
-            show: "american dad",
+          type: "character",
+          show: "american dad",
 
-            id: "1",
-            set: {
-              id: "test",
-              desc: "test set",
-            },
+          id: "1",
+          set: {
+            id: "test",
+            desc: "test set",
           },
-        ],
-        [
-          "2",
-          {
-            name: "test 2",
-            rarity: "common",
+        })
+        .add({
+          name: "test 2",
+          rarity: "common",
 
-            type: "object",
-            show: "american dad",
+          type: "object",
+          show: "american dad",
 
-            id: "2",
-            set: {
-              id: "test",
-              desc: "test set",
-            },
+          id: "2",
+          set: {
+            id: "test",
+            desc: "test set",
           },
-        ],
-        [
-          "3",
-          {
-            name: "test 3",
-            rarity: "common",
+        })
+        .add({
+          name: "test 3",
+          rarity: "common",
 
-            type: "combo",
-            show: "american dad",
+          type: "combo",
+          show: "american dad",
 
-            id: "3",
-            set: {
-              id: "test",
-              desc: "test set",
-            },
+          id: "3",
+          set: {
+            id: "test",
+            desc: "test set",
           },
-        ],
-      ]),
+        }),
     );
 
     describe("id", () => {

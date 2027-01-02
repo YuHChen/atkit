@@ -3,40 +3,33 @@ import { parseRecipe, Recipe } from "../recipe";
 
 describe("recipe", () => {
   describe("parseRecipe", () => {
-    const mockCardsIndex: CardsIndex = new Map([
-      [
-        "1",
-        {
-          name: "test 1",
-          rarity: "common",
+    const mockCardsIndex: CardsIndex = CardsIndex.empty()
+      .add({
+        name: "test 1",
+        rarity: "common",
 
-          type: "character",
-          show: "american dad",
+        type: "character",
+        show: "american dad",
 
-          id: "1",
-          set: {
-            id: "test",
-            desc: "test set",
-          },
+        id: "1",
+        set: {
+          id: "test",
+          desc: "test set",
         },
-      ],
-      [
-        "2",
-        {
-          name: "test 2",
-          rarity: "common",
+      })
+      .add({
+        name: "test 2",
+        rarity: "common",
 
-          type: "object",
-          show: "american dad",
+        type: "object",
+        show: "american dad",
 
-          id: "2",
-          set: {
-            id: "test",
-            desc: "test set",
-          },
+        id: "2",
+        set: {
+          id: "test",
+          desc: "test set",
         },
-      ],
-    ]);
+      });
 
     test("returns undefined given empty recipe", () => {
       expect(parseRecipe("", mockCardsIndex)).toBeUndefined();

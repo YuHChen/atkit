@@ -1,11 +1,12 @@
 import { render } from "@testing-library/react";
 import Atkit from "../Atkit";
+import { CardsIndex } from "../data/core/card";
 import { Hooks } from "../data/hooks";
 
 describe("Atkit", () => {
   const hooks = {
-    useCardsData: () => [],
-    useCombosData: () => [],
+    useCardsIndex: () => CardsIndex.empty(),
+    useComboCardsIndex: () => new Map(),
   } satisfies Hooks;
 
   test("renders as expected in production", () => {

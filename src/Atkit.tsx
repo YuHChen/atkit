@@ -76,11 +76,11 @@ const Atkit = (props: AtkitProps) => (
           <Route path="/" element={<Home />} />
           <Route
             path="/cards"
-            element={<Cards cards={props.hooks.useCardsData()} />}
+            element={<Cards cards={props.hooks.useCardsIndex()} />}
           />
           <Route
             path="/combos"
-            element={<Combos combos={props.hooks.useCombosData()} />}
+            element={<Combos combos={props.hooks.useComboCardsIndex()} />}
           />
           <Route path="/combomap" element={<ComboMap />} />
           {props.isDevo && (

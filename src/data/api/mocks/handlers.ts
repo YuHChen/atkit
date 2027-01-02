@@ -1,11 +1,11 @@
 import { http, HttpHandler, HttpResponse } from "msw/http";
 import { Json } from "../../types";
-import { RAW_ENDPOINTS } from "../index";
+import { ENDPOINTS, RAW_ENDPOINTS } from "../index";
 
 const successfulGetHandler = (endpoint: string, mockData: Json): HttpHandler =>
   http.get(endpoint, () => HttpResponse.json(mockData, { status: 200 }));
 
-const cardsRequestHandler: HttpHandler = successfulGetHandler(
+const rawCardsRequestHandler: HttpHandler = successfulGetHandler(
   RAW_ENDPOINTS.CARDS,
   {
     asset_bundle: "49",
@@ -341,12 +341,152 @@ const cardsRequestHandler: HttpHandler = successfulGetHandler(
   },
 );
 
-const combosRequestHandler: HttpHandler = successfulGetHandler(
+const rawCombosRequestHandler: HttpHandler = successfulGetHandler(
   RAW_ENDPOINTS.COMBOS,
   { "10009~10051": "15178|" },
 );
 
+const characterCardsRequestHandler: HttpHandler = successfulGetHandler(
+  ENDPOINTS.CHARACTERS,
+  {
+    "10076": {
+      name: "Stewie",
+      rarity: "legendary",
+      attack: "6",
+      health: "36",
+      skills: [
+        {
+          name: "shield all",
+          value: "1",
+        },
+        {
+          name: "punch",
+          value: "2",
+        },
+        {
+          name: "leech",
+          value: "4",
+        },
+      ],
+      type: "character",
+      show: "family guy",
+      id: "10076",
+      set: {
+        id: "2",
+        desc: "characters and objects",
+      },
+      character: "fg_stewie",
+    },
+  },
+);
+
+const objectCardsRequestHandler: HttpHandler = successfulGetHandler(
+  ENDPOINTS.OBJECTS,
+  {
+    "10051": {
+      name: "Iraq Lobster",
+      rarity: "legendary",
+      traits: ["animal"],
+      attack: "12",
+      health: "34",
+      skills: [
+        {
+          name: "motivate",
+          value: "2",
+        },
+        {
+          name: "sturdy",
+          value: "2",
+        },
+        {
+          name: "jab",
+          value: "4",
+        },
+      ],
+      type: "object",
+      show: "family guy",
+      id: "10051",
+      set: {
+        id: "1",
+        desc: "characters and objects",
+      },
+    },
+  },
+);
+
+const powerCardsRequestHandler: HttpHandler = successfulGetHandler(
+  ENDPOINTS.POWER_CARDS,
+  {
+    "110255": {
+      name: "Xerxes the Falcon",
+      rarity: "legendary",
+      traits: ["animal"],
+      attack: "10",
+      health: "64",
+      skills: [
+        {
+          name: "jab",
+          value: "8",
+        },
+        {
+          name: "cripple",
+          value: "8",
+        },
+        {
+          name: "gas",
+          value: "8",
+        },
+      ],
+      type: "power",
+      show: "family guy",
+      id: "110255",
+      set: {
+        id: "3001",
+        desc: "power cards",
+      },
+      comboId: "15178",
+    },
+  },
+);
+
+const comboCardsRequestHandler: HttpHandler = successfulGetHandler(
+  ENDPOINTS.COMBOS,
+  {
+    "15178": {
+      name: "Xerxes the Falcon",
+      rarity: "common",
+      traits: ["animal"],
+      skills: [
+        {
+          name: "jab",
+          value: "*",
+        },
+        {
+          name: "cripple",
+          value: "*",
+        },
+        {
+          name: "gas",
+          value: "*",
+        },
+      ],
+      type: "combo",
+      show: "family guy",
+      id: "15178",
+      set: {
+        id: "1002",
+        desc: "combos",
+      },
+    },
+  },
+);
+
 export const handlers: HttpHandler[] = [
-  cardsRequestHandler,
-  combosRequestHandler,
+  rawCardsRequestHandler,
+  rawCombosRequestHandler,
+
+  characterCardsRequestHandler,
+  objectCardsRequestHandler,
+  powerCardsRequestHandler,
+  comboCardsRequestHandler,
 ];

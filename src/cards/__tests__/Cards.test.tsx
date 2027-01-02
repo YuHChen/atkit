@@ -1,10 +1,11 @@
 import "@testing-library/jest-dom/vitest";
 import { render, screen, within } from "@testing-library/react";
-import Cards, { CardsProps } from "../Cards";
+import { CardsIndex } from "../../data/core/card";
+import Cards from "../Cards";
 
 describe("Cards", () => {
-  const cards = [
-    {
+  const cards = CardsIndex.empty()
+    .add({
       name: "obj 1",
       rarity: "common",
 
@@ -16,8 +17,8 @@ describe("Cards", () => {
         id: "set 1",
         desc: "test set",
       },
-    },
-    {
+    })
+    .add({
       name: "char 1",
       rarity: "rare",
 
@@ -29,8 +30,7 @@ describe("Cards", () => {
         id: "set 2",
         desc: "test set",
       },
-    },
-  ] satisfies CardsProps["cards"];
+    });
 
   test("renders as expected given cards", () => {
     render(<Cards cards={cards} />);

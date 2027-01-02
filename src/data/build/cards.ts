@@ -30,7 +30,7 @@ async function main() {
 export async function readCards(src: string): Promise<CardsIndex> {
   const rawData = JSON.parse(await readFile(src, "utf-8")) as JsonObject;
 
-  const index: CardsIndex = new Map();
+  const index: CardsIndex = CardsIndex.empty();
 
   handleJson(rawData, {
     object: (obj) =>
@@ -40,7 +40,7 @@ export async function readCards(src: string): Promise<CardsIndex> {
             handleJson(cardDatum, {
               object: (card) => {
                 const parsedCard = parseCard(card);
-                index.set(parsedCard.id, parsedCard);
+                index.add(parsedCard);
               },
             }),
           ),
@@ -62,13 +62,7 @@ class CardsWriter {
   public async writeByType(filename: string, cardType: CardType) {
     const file = resolve(this.destDir, filename);
 
-    const data = JSON.stringify(
-      Object.fromEntries(
-        this.cards.entries().filter(([_, card]) => card.type === cardType),
-      ),
-      null,
-      2,
-    );
+    const data = this.cards.filterByCardType(cardType).serialize();
 
     console.log(`writing: ${file}`);
     await writeFile(file, data);

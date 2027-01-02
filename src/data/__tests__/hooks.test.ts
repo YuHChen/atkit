@@ -1,24 +1,35 @@
 import { renderHook, waitFor } from "@testing-library/react";
-import { ApiResult, RawAnimationThrowdownApi } from "../api/types";
-import { Card } from "../core/card";
+import {
+  AnimationThrowdownApi,
+  ApiResult,
+  RawAnimationThrowdownApi,
+} from "../api/types";
+import { Card, CardsIndex } from "../core/card";
 import { RecipeIngredient } from "../core/recipe";
 import { Hooks, HOOKS } from "../hooks";
 
 describe("hooks", () => {
-  describe("useCardsData", () => {
-    const mockFetchCardsData = vi.fn();
+  describe("useCardsIndex", () => {
+    const mockFetchCardsIndex = vi.fn();
     const api = {
-      fetchCardsData: mockFetchCardsData,
-      fetchCombosData: () => Promise.reject(new Error("should not be called")),
-    } satisfies RawAnimationThrowdownApi;
+      fetchCardsIndex: mockFetchCardsIndex,
+      fetchComboCardsIndex: () =>
+        Promise.reject(new Error("should not be called")),
+    } satisfies AnimationThrowdownApi;
 
     const useCardsDataTestHelper = async (
-      mockValue: ApiResult,
-      expectations: (r: ReturnType<Hooks["useCardsData"]>) => void,
+      mockValue: CardsIndex | Error,
+      expectations: (
+        r: Exclude<ReturnType<Hooks["useCardsIndex"]>, undefined>,
+      ) => void,
     ) => {
-      mockFetchCardsData.mockResolvedValueOnce(mockValue);
+      if (mockValue instanceof Error) {
+        mockFetchCardsIndex.mockRejectedValueOnce(mockValue);
+      } else {
+        mockFetchCardsIndex.mockResolvedValueOnce(mockValue);
+      }
 
-      const { result } = renderHook(HOOKS.useCardsData, { initialProps: api });
+      const { result } = renderHook(HOOKS.useCardsIndex, { initialProps: api });
 
       // intially undefined while loading
       expect(result.current).toBeUndefined();
@@ -27,6 +38,10 @@ describe("hooks", () => {
       await waitFor(() => {
         expect(result.current).not.toBeUndefined();
       });
+
+      if (!result.current) {
+        assert.fail("Expected mock result to be defined.");
+      }
       expectations(result.current);
     };
 
@@ -34,119 +49,65 @@ describe("hooks", () => {
       vi.restoreAllMocks();
     });
 
-    test("returns empty data given unexpected response shapes", async () => {
-      const checkEmpty = (actual: ReturnType<Hooks["useCardsData"]>) =>
-        expect(actual).toHaveLength(0);
-
-      await useCardsDataTestHelper(undefined, checkEmpty);
-      await useCardsDataTestHelper(["unexpected"], checkEmpty);
-      await useCardsDataTestHelper({ test: "unexpected" }, checkEmpty);
-      await useCardsDataTestHelper({ test: ["unexpected"] }, checkEmpty);
+    test("returns empty index given error calling API", async () => {
+      await useCardsDataTestHelper(new Error("failure"), (index) =>
+        expect(index.isEmpty()).toBeTruthy(),
+      );
     });
 
-    test("returns transformed data given expected response shape", async () => {
-      await useCardsDataTestHelper(
-        {
-          "0": {},
-          "1": {
-            name: "test",
-            rarity: "1",
+    test("returns index given successful API call", async () => {
+      const card: Card = {
+        name: "test",
+        rarity: "common",
 
-            card_type: "character",
-            type: "1",
+        type: "character",
+        show: "american dad",
 
-            id: "1",
-            set: "1",
-          },
+        id: "1",
+        set: {
+          id: "1",
+          desc: "test set",
         },
-        (actual) => {
-          expect(actual).toStrictEqual([
-            {
-              name: "undefined",
-              rarity: "unknown",
-              traits: undefined,
-
-              attack: undefined,
-              health: undefined,
-
-              skills: undefined,
-
-              type: "unknown",
-              show: "unknown",
-
-              id: "undefined",
-              set: {
-                id: "undefined",
-                desc: undefined,
-              },
-
-              character: undefined,
-
-              comboId: undefined,
-
-              commander: undefined,
-              defenseId: undefined,
-
-              linkedId: undefined,
-              hidden: undefined,
-            },
-            {
-              name: "test",
-              rarity: "common",
-              traits: undefined,
-
-              attack: undefined,
-              health: undefined,
-
-              skills: undefined,
-
-              type: "character",
-              show: "family guy",
-
-              id: "1",
-              set: {
-                id: "1",
-                desc: "characters and objects",
-              },
-
-              character: undefined,
-
-              comboId: undefined,
-
-              commander: undefined,
-              defenseId: undefined,
-
-              linkedId: undefined,
-              hidden: undefined,
-            },
-          ]);
-        },
+      };
+      const index = CardsIndex.empty().add(card);
+      await useCardsDataTestHelper(index, (index) =>
+        expect(index.get("1")).toStrictEqual(card),
       );
     });
   });
 
-  describe("useCombosData", () => {
-    const mockFetchCardsData = vi.fn();
-    const mockFetchCombosData = vi.fn();
+  describe("useComboCardsIndex", () => {
+    const mockFetchComboCardsIndex = vi.fn();
     const api = {
-      fetchCardsData: mockFetchCardsData,
+      fetchCardsIndex: () => Promise.reject(new Error("should not be called")),
+      fetchComboCardsIndex: mockFetchComboCardsIndex,
+    } satisfies AnimationThrowdownApi;
+    const mockFetchCombosData = vi.fn();
+    const rawApi = {
+      fetchCardsData: () => Promise.reject(new Error("should not be called")),
       fetchCombosData: mockFetchCombosData,
     } satisfies RawAnimationThrowdownApi;
 
     const useCombosDataTestHelper = async (
-      mockValue: ApiResult,
-      expectations: (r: ReturnType<Hooks["useCombosData"]>) => void,
+      mockComboCardsIndex: CardsIndex | Error,
+      mockCombosData: ApiResult,
+      expectations: (
+        r: Exclude<ReturnType<Hooks["useComboCardsIndex"]>, undefined>,
+      ) => void,
     ) => {
-      mockFetchCardsData.mockResolvedValueOnce({
-        "1": { id: "1", card_type: "character" },
-        "2": { id: "2", card_type: "object" },
-        "3": { id: "3", card_type: "combo" },
-        "4": { id: "4", card_type: "object" },
-        "5": { id: "5", card_type: "object" },
-      });
-      mockFetchCombosData.mockResolvedValueOnce(mockValue);
+      if (mockComboCardsIndex instanceof Error) {
+        mockFetchComboCardsIndex.mockRejectedValueOnce(mockComboCardsIndex);
+      } else {
+        mockFetchComboCardsIndex.mockResolvedValueOnce(mockComboCardsIndex);
+      }
+      mockFetchCombosData.mockResolvedValueOnce(mockCombosData);
 
-      const { result } = renderHook(HOOKS.useCombosData, { initialProps: api });
+      const useTestHook = (
+        args: Parameters<(typeof HOOKS)["useComboCardsIndex"]>,
+      ) => HOOKS.useComboCardsIndex(...args);
+      const { result } = renderHook(useTestHook, {
+        initialProps: [api, rawApi],
+      });
 
       // intially undefined while loading
       expect(result.current).toBeUndefined();
@@ -155,18 +116,16 @@ describe("hooks", () => {
       await waitFor(() => {
         expect(result.current).not.toBeUndefined();
       });
+
+      if (!result.current) {
+        assert.fail("Expected mock result to be defined.");
+      }
       expectations(result.current);
     };
 
     const recipeIngredientTestHelper = (id: Card["id"]): RecipeIngredient => ({
-      name: "undefined",
-      rarity: "unknown",
-      traits: undefined,
-
-      attack: undefined,
-      health: undefined,
-
-      skills: undefined,
+      name: `test${id}`,
+      rarity: "common",
 
       id,
     });
@@ -176,68 +135,168 @@ describe("hooks", () => {
     });
 
     test("returns empty data given unexpected response shapes", async () => {
-      const checkEmpty = (actual: ReturnType<Hooks["useCombosData"]>) =>
-        expect(actual).toHaveLength(0);
+      const checkEmpty = (
+        actual: Exclude<ReturnType<Hooks["useComboCardsIndex"]>, undefined>,
+      ) => expect(actual.size).toEqual(0);
 
-      await useCombosDataTestHelper(undefined, checkEmpty);
-      await useCombosDataTestHelper(["unexpected"], checkEmpty);
-      await useCombosDataTestHelper({ test: ["unexpected"] }, checkEmpty);
+      await useCombosDataTestHelper(CardsIndex.empty(), undefined, checkEmpty);
+      await useCombosDataTestHelper(
+        CardsIndex.empty(),
+        ["unexpected"],
+        checkEmpty,
+      );
+      await useCombosDataTestHelper(
+        CardsIndex.empty(),
+        { test: ["unexpected"] },
+        checkEmpty,
+      );
     });
 
-    test("returns transformed data given expected response shape", async () => {
+    test("returns transformed data with missing metadata given error calling API", async () => {
       await useCombosDataTestHelper(
+        new Error("failure"),
+        {
+          "1~2": "3",
+        },
+        (index) =>
+          expect(index.get("3")).toStrictEqual({
+            name: "unknown",
+            traits: undefined,
+
+            skills: undefined,
+
+            type: "unknown",
+            show: "unknown",
+
+            recipes: [],
+
+            id: "3",
+            set: {
+              id: "unknown",
+              desc: "unknown",
+            },
+          }),
+      );
+    });
+
+    test("returns transformed data given expected response shape and successful API call", async () => {
+      await useCombosDataTestHelper(
+        CardsIndex.empty()
+          .add({
+            name: "test1",
+            rarity: "common",
+
+            type: "character",
+            show: "american dad",
+
+            id: "1",
+            set: {
+              id: "1",
+              desc: "test set",
+            },
+          })
+          .add({
+            name: "test2",
+            rarity: "common",
+
+            type: "object",
+            show: "american dad",
+
+            id: "2",
+            set: {
+              id: "1",
+              desc: "test set",
+            },
+          })
+          .add({
+            name: "test3",
+            rarity: "common",
+
+            type: "combo",
+            show: "american dad",
+
+            id: "3",
+            set: {
+              id: "1",
+              desc: "test set",
+            },
+          })
+          .add({
+            name: "test4",
+            rarity: "common",
+
+            type: "object",
+            show: "american dad",
+
+            id: "4",
+            set: {
+              id: "1",
+              desc: "test set",
+            },
+          })
+          .add({
+            name: "test5",
+            rarity: "common",
+
+            type: "object",
+            show: "american dad",
+
+            id: "5",
+            set: {
+              id: "1",
+              desc: "test set",
+            },
+          }),
         {
           "1~2": "3",
           "1~4": "3",
           // invalid combo
           "1": "incomplete",
         },
-        (actual) => {
-          expect(actual).toStrictEqual([
-            {
-              name: "unknown",
-              traits: undefined,
+        (index) => {
+          expect(index.get("incomplete")).toStrictEqual({
+            name: "unknown",
+            traits: undefined,
 
-              skills: undefined,
+            skills: undefined,
 
-              type: "unknown",
-              show: "unknown",
+            type: "unknown",
+            show: "unknown",
 
-              recipes: [],
+            recipes: [],
 
-              id: "incomplete",
-              set: {
-                id: "unknown",
-                desc: "unknown",
-              },
+            id: "incomplete",
+            set: {
+              id: "unknown",
+              desc: "unknown",
             },
-            {
-              name: "undefined",
-              traits: undefined,
+          });
+          expect(index.get("3")).toStrictEqual({
+            name: "test3",
+            traits: undefined,
 
-              skills: undefined,
+            skills: undefined,
 
-              type: "unknown",
-              show: "unknown",
+            type: "combo",
+            show: "american dad",
 
-              recipes: [
-                {
-                  character: recipeIngredientTestHelper("1"),
-                  object: recipeIngredientTestHelper("2"),
-                },
-                {
-                  character: recipeIngredientTestHelper("1"),
-                  object: recipeIngredientTestHelper("4"),
-                },
-              ],
-
-              id: "3",
-              set: {
-                id: "undefined",
-                desc: undefined,
+            recipes: [
+              {
+                character: recipeIngredientTestHelper("1"),
+                object: recipeIngredientTestHelper("2"),
               },
+              {
+                character: recipeIngredientTestHelper("1"),
+                object: recipeIngredientTestHelper("4"),
+              },
+            ],
+
+            id: "3",
+            set: {
+              id: "1",
+              desc: "test set",
             },
-          ]);
+          });
         },
       );
     });

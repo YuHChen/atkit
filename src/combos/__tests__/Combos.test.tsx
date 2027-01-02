@@ -1,68 +1,77 @@
 import "@testing-library/jest-dom/vitest";
 import { render, screen, within } from "@testing-library/react";
-import Combos, { CombosProps } from "../Combos";
+import { CardType } from "../../data/core/cardType";
+import { CombosIndex } from "../../data/core/combo";
+import { Rarity } from "../../data/core/rarity";
+import { Show } from "../../data/core/show";
+import Combos from "../Combos";
 
 describe("Combos", () => {
-  const combos = [
-    {
-      name: "combo 1",
+  const type: CardType = "combo";
+  const show: Show = "american dad";
+  const rarity: Rarity = "common";
+  const combos = new Map(
+    [
+      {
+        name: "combo 1",
 
-      type: "combo",
-      show: "american dad",
+        type,
+        show,
 
-      recipes: [
-        {
-          character: {
-            name: "char 11",
-            rarity: "common",
+        recipes: [
+          {
+            character: {
+              name: "char 11",
+              rarity,
 
-            id: "11",
+              id: "11",
+            },
+            object: {
+              name: "obj 12",
+              rarity,
+
+              id: "12",
+            },
           },
-          object: {
-            name: "obj 12",
-            rarity: "common",
+        ],
 
-            id: "12",
-          },
+        id: "1",
+        set: {
+          id: "test",
+          desc: "test set",
         },
-      ],
-
-      id: "1",
-      set: {
-        id: "test",
-        desc: "test set",
       },
-    },
-    {
-      name: "combo 2",
+      {
+        name: "combo 2",
 
-      type: "combo",
-      show: "american dad",
+        type,
+        show,
 
-      recipes: [
-        {
-          character: {
-            name: "foo",
-            rarity: "common",
+        recipes: [
+          {
+            character: {
+              name: "foo",
+              rarity,
 
-            id: "13",
+              id: "13",
+            },
+            object: {
+              name: "bar",
+              rarity,
+
+              id: "14",
+            },
           },
-          object: {
-            name: "bar",
-            rarity: "common",
+        ],
 
-            id: "14",
-          },
+        id: "2",
+        set: {
+          id: "test",
+          desc: "test set",
         },
-      ],
-
-      id: "2",
-      set: {
-        id: "test",
-        desc: "test set",
       },
-    },
-  ] satisfies CombosProps["combos"];
+    ].map((combo) => [combo.id, combo]),
+  ) satisfies CombosIndex;
 
   test("renders as expected given combos", () => {
     render(<Combos combos={combos} />);
